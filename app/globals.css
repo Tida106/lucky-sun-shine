@@ -339,3 +339,15 @@ select:focus-visible,
 .prose-article figure.photo figcaption a {
   text-decoration: underline;
 }
+
+/* ヒーロー見出し：金色に光り輝くグラデーション文字 */
+.gold-shine {
+  display: inline-block;
+  background-image: linear-gradient(180deg, #fffbd0 0%, #ffe55c 38%, #ffc400 62%, #ffeb70 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 0.6px #d98e00) drop-shadow(0.8px 0.8px 0 #e09a00) drop-shadow(-0.8px -0.8px 0 #e09a00)
+    drop-shadow(0 0 10px rgba(255, 214, 0, 0.95)) drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
+}

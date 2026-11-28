@@ -172,10 +172,10 @@ export default function EnHomePage() {
             <span>LUCKY SUN SHINE</span>
             <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
           </p>
-          <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight drop-shadow-[0_1px_1px_rgba(255,255,255,0.6)]">
+          <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight">
             <span className="inline-flex items-center justify-center gap-3 md:gap-5">
               <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
-              <span>
+              <span className="gold-shine">
                 Brighten your days <br className="md:hidden" />
                 like the sun.
               </span>

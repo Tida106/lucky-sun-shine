@@ -205,10 +205,10 @@ export default function HomePage() {
             <span>LUCKY SUN SHINE</span>
             <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
           </p>
-          <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight drop-shadow-[0_1px_1px_rgba(255,255,255,0.6)]">
+          <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight">
             <span className="inline-flex items-center justify-center gap-3 md:gap-5">
               <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
-              <span>
+              <span className="gold-shine">
                 太陽のように<br className="md:hidden" />
                 明るい毎日を。
               </span>
@@ -225,8 +225,8 @@ export default function HomePage() {
               alt="太陽ちゃん（GOOD MORNING!）"
             />
             <div className="space-y-2 font-display font-black text-[#4a2c00] leading-snug text-left">
-              <p className="text-lg md:text-3xl">気分が上がれば、運気も上がる！</p>
-              <p className="text-lg md:text-3xl">あなたは、絶対運がいい！</p>
+              <p className="text-base md:text-3xl">気分が上がれば、運気も上がる！</p>
+              <p className="text-base md:text-3xl">あなたは、絶対運がいい！</p>
             </div>
           </div>
           </div>
