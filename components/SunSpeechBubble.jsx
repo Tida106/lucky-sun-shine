@@ -10,6 +10,7 @@ export default function SunSpeechBubble({
   align = 'left',
   size = 48,
   className = '',
+  mascotSrc,
 }) {
   const isRight = align === 'right';
   return (
@@ -18,7 +19,7 @@ export default function SunSpeechBubble({
         isRight ? 'flex-row-reverse justify-end' : ''
       } ${className}`}
     >
-      <SunMascot size={size} className="shrink-0 drop-shadow-sm" alt="" />
+      <SunMascot size={size} className="shrink-0 drop-shadow-sm" alt="" {...(mascotSrc ? { src: mascotSrc } : {})} />
       <div
         className="relative rounded-2xl bg-rose-50 border-2 border-amber-300 px-4 py-2 md:px-5 md:py-2.5 shadow-[0_2px_10px_rgba(245,158,11,0.10)] font-display text-sm md:text-base text-ink-900 leading-snug"
       >
