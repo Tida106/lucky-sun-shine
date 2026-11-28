@@ -106,6 +106,7 @@ export default function SpotTop5({ locale, tight = false }) {
   const hubs = HUBS.filter((h) => t.hubLabels[h.slug]);
   const groups = [hubs.slice(0, 2), hubs.slice(2)].filter((g) => g.length > 0);
   return (
+    <div className="bg-[#EAF3FB] [box-shadow:0_0_0_100vmax_#EAF3FB] [clip-path:inset(0_-100vmax)]">
     <ScrollReveal as="section" className={`max-w-6xl mx-auto px-4 pt-2 md:pt-4 ${tight ? 'pb-2' : 'pb-8 md:pb-12'}`}>
       <div className="flex justify-center mb-3">
         <RotatingSpeechBubble messages={t.bubbles} />
@@ -170,5 +171,6 @@ export default function SpotTop5({ locale, tight = false }) {
         </Link>
       </div>
     </ScrollReveal>
+    </div>
   );
 }
