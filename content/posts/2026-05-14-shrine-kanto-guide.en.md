@@ -13,7 +13,7 @@ viatorSpots:
     query: "Enoshima"
   - name: "Mitsumine Shrine"
     query: "Mitsumine Shrine Chichibu"
-cardImage: "/images/cards/shrine-kanto-guide-wide.webp"
+cardImage: "/images/cards/shrine-kanto-guide-wide-en.webp"
 ---
 
 ## Introduction

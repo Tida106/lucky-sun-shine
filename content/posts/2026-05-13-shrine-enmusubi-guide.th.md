@@ -13,7 +13,7 @@ viatorSpots:
     query: "Meiji Jingu Tokyo"
   - name: "Itsukushima Shrine (Miyajima)"
     query: "Miyajima Itsukushima Shrine"
-cardImage: "/images/cards/shrine-enmusubi-guide-wide.webp"
+cardImage: "/images/cards/shrine-enmusubi-guide-wide-th.webp"
 ---
 
 ## บทนำ

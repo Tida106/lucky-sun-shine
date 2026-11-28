@@ -17,7 +17,7 @@ tags:
   - 總合指南
 slug: shrine-kansai-guide
 draft: false
-cardImage: "/images/cards/shrine-kansai-guide-wide.webp"
+cardImage: "/images/cards/shrine-kansai-guide-wide-zh-tw.webp"
 ---
 
 ## 前言

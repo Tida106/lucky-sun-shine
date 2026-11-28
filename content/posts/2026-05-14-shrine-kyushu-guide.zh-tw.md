@@ -15,7 +15,7 @@ tags:
   - 總合指南
 slug: shrine-kyushu-guide
 draft: false
-cardImage: "/images/cards/shrine-kyushu-guide-wide.webp"
+cardImage: "/images/cards/shrine-kyushu-guide-wide-zh-tw.webp"
 ---
 
 ## 前言

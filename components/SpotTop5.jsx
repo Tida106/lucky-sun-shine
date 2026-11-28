@@ -148,7 +148,7 @@ export default function SpotTop5({ locale }) {
               {group.map((h) => (
                 <Link prefetch={false} key={h.slug} href={`${t.prefix}/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300`}>
                   <img
-                    src={`/images/cards/${h.slug}-wide.webp`}
+                    src={`/images/cards/${h.slug}-wide-${locale}.webp`}
                     alt={t.hubLabels[h.slug].replace(/^\S+\s/, '')}
                     width="1290"
                     height="600"

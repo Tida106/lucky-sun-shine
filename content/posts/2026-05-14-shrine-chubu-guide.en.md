@@ -13,7 +13,7 @@ viatorSpots:
     query: "Fujisan Sengen Taisha"
   - name: "Togakushi Shrine"
     query: "Togakushi Nagano"
-cardImage: "/images/cards/shrine-chubu-guide-wide.webp"
+cardImage: "/images/cards/shrine-chubu-guide-wide-en.webp"
 ---
 
 ## Introduction
