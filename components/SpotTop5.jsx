@@ -114,14 +114,14 @@ export default function SpotTop5({ locale, tight = false }) {
         <h2 className="mt-1 font-display text-2xl md:text-3xl font-extrabold text-ink-900">{t.heading}</h2>
         <p className="mt-2 text-sm md:text-base text-ink-700">{t.sub}</p>
       </div>
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-12 lg:items-stretch">
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12 lg:items-stretch">
         <ol className="grid gap-3">
           {SPOTS.map((spot, i) => {
             const st = RANK_STYLES[i];
             return (
               <li key={spot.slug}>
-                <Link prefetch={false} href={`${t.prefix}/blog/${spot.slug}/`} className={`group flex items-center gap-4 rounded-2xl border-2 bg-gradient-to-br ${st.box} px-4 py-3 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300`}>
-                  <span className="text-3xl shrink-0 w-9 text-center drop-shadow-sm" aria-hidden="true">{BADGE[i]}</span>
+                <Link prefetch={false} href={`${t.prefix}/blog/${spot.slug}/`} className={`group flex items-center gap-4 rounded-2xl border-2 bg-gradient-to-br ${st.box} px-4 py-3 md:px-5 md:py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300`}>
+                  <span className="text-3xl md:text-4xl shrink-0 w-9 md:w-10 text-center drop-shadow-sm" aria-hidden="true">{BADGE[i]}</span>
                   <img
                     src={`/images/ranking/${spot.img}.webp`}
                     alt={t.alt(t.spots[i].name)}
@@ -129,12 +129,12 @@ export default function SpotTop5({ locale, tight = false }) {
                     height="320"
                     loading="lazy"
                     decoding="async"
-                    className={`w-16 h-16 rounded-xl object-cover shrink-0 border ${st.img}`}
+                    className={`w-16 h-16 md:w-20 md:h-20 rounded-xl object-cover shrink-0 border ${st.img}`}
                   />
                   <div className="min-w-0">
-                    <div className={`text-xs font-extrabold ${st.text}`}>{t.rank(i + 1)}</div>
-                    <h3 className={`font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug ${st.hover} transition-colors`}>{t.spots[i].name}</h3>
-                    <p className="text-xs md:text-sm text-ink-700 leading-snug">{t.spots[i].hook}</p>
+                    <div className={`text-xs md:text-sm font-extrabold ${st.text}`}>{t.rank(i + 1)}</div>
+                    <h3 className={`font-display text-lg md:text-2xl font-extrabold text-ink-900 leading-snug ${st.hover} transition-colors`}>{t.spots[i].name}</h3>
+                    <p className="text-xs md:text-base text-ink-700 leading-snug">{t.spots[i].hook}</p>
                   </div>
                 </Link>
               </li>
