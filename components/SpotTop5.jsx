@@ -114,7 +114,7 @@ export default function SpotTop5({ locale, tight = false }) {
         <h2 className="mt-1 font-display text-2xl md:text-3xl font-extrabold text-ink-900">{t.heading}</h2>
         <p className="mt-2 text-sm md:text-base text-ink-700">{t.sub}</p>
       </div>
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12 lg:items-stretch">
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,455px)_minmax(0,530px)] lg:justify-between lg:gap-8 lg:items-stretch">
         <ol className="grid gap-3">
           {SPOTS.map((spot, i) => {
             const st = RANK_STYLES[i];

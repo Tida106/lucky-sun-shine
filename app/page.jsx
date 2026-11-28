@@ -423,7 +423,7 @@ export default function HomePage() {
             縁結びや心を整えたい日に。行きやすい神社を、編集部が選びました。
           </p>
         </div>
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12 lg:items-stretch">
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,455px)_minmax(0,530px)] lg:justify-between lg:gap-8 lg:items-stretch">
           <ol className="grid gap-3">
             {SPOT_TOP5.map((spot, i) => {
               const st = SPOT_RANK_STYLES[i];
