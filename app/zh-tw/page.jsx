@@ -1,9 +1,18 @@
+import ReactDOM from 'react-dom';
 import Link from 'next/link';
 import { getAllPosts } from '@/lib/posts';
+import { mainCategories as categories } from '@/lib/categories';
 import PostCard from '@/components/PostCard';
-import SunMascot from '@/components/SunMascot';
+import PopularPosts from '@/components/PopularPosts';
+import CategoryIcon from '@/components/CategoryIcon';
 import SunOrnament from '@/components/icons/SunOrnament';
+import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
+import ScrollReveal from '@/components/ScrollReveal';
+import PositiveBanner from '@/components/PositiveBanner';
+import SunMascot from '@/components/SunMascot';
+import SunSpeechBubble from '@/components/SunSpeechBubble';
+import DailyMessage from '@/components/DailyMessage';
 import SpotTop5 from '@/components/SpotTop5';
 
 export const metadata = {
@@ -13,116 +22,690 @@ export const metadata = {
   alternates: { canonical: '/zh-tw/' },
 };
 
-export default function ZhTwTopPage() {
+// カテゴリ名の英語変換用辞書
+const categoryEnMap = {
+  'パワーストーン': { title: '能量石', tagline: '一次看懂各種石頭與它們的意義。' },
+  'パワースポット': { title: '能量景點', tagline: '充滿大自然能量的神聖場所。' },
+  '開運グッズ': { title: '開運小物', tagline: '為日常帶來好運的小物。' },
+  '運気アップ習慣': { title: '提升運氣的習慣', tagline: '讓生活更明亮的每日小習慣。' },
+};
+
+const WORRY_PICKS = [
+  {
+    slug: 'powerstone-broken-meaning',
+    emoji: '💔',
+    headline: '石頭裂開了…',
+    body: '也許是替你擋災？溫柔整理它的意義與下一步。',
+  },
+  {
+    slug: 'bad-combination-stones',
+    emoji: '⚠️',
+    headline: 'NG組合是真的嗎？',
+    body: '冷靜看待「相剋」傳聞的真相。',
+  },
+  {
+    slug: 'fake-stone-identification',
+    emoji: '🔍',
+    headline: '辨別假貨的方法',
+    body: '仿製、優化、合成的差別，以及外行人也能用的辨別重點。',
+  },
+  {
+    slug: 'left-right-hand-powerstone',
+    emoji: '🤲',
+    headline: '戴左手？右手？',
+    body: '戴的手不同，意義也會改變？依目的選擇的正確指南。',
+  },
+];
+
+const PURPOSE_PICKS = [
+  { slug: 'purpose-money-stones',      label: '財運',       emoji: '💰', tone: 'from-amber-50 via-yellow-50 to-orange-50',   accent: 'text-amber-700',  border: 'border-amber-300'   },
+  { slug: 'purpose-love-stones',       label: '愛情運',         emoji: '💗', tone: 'from-rose-50 via-pink-50 to-amber-50',      accent: 'text-rose-600',   border: 'border-rose-300'    },
+  { slug: 'purpose-work-stones',       label: '事業運',       emoji: '💼', tone: 'from-sky-50 via-indigo-50 to-amber-50',      accent: 'text-sky-700',    border: 'border-sky-300'     },
+  { slug: 'purpose-health-stones',     label: '健康運',       emoji: '🌿', tone: 'from-emerald-50 via-lime-50 to-amber-50',    accent: 'text-emerald-700', border: 'border-emerald-300' },
+  { slug: 'purpose-relation-stones',   label: '人際運',    emoji: '🤝', tone: 'from-orange-50 via-amber-50 to-yellow-50',   accent: 'text-orange-700',  border: 'border-orange-300'  },
+  { slug: 'purpose-protection-stones', label: '避邪',   emoji: '🛡️', tone: 'from-violet-50 via-purple-50 to-amber-50',   accent: 'text-violet-700',  border: 'border-violet-300'  },
+];
+
+const FENGSHUI_PICKS = [
+  {
+    slug: 'fengshui-direction-stones',
+    label: '依方位',
+    headline: '依方位選風水石',
+    body: '東西南北加中央，整頓氣流的各方位守護石。',
+  },
+  {
+    slug: 'fengshui-room-stones',
+    label: '依房間',
+    headline: '依房間選風水石',
+    body: '客廳、臥室、廚房。整理各個場所的合適搭配。',
+  },
+  {
+    slug: 'genkan-powerstone-guide',
+    label: '玄關',
+    headline: '適合放在玄關的石頭',
+    body: '迎進好氣、擋住壞氣。玄關風水入門。',
+  },
+  {
+    slug: 'fengshui-desk-stones',
+    label: '書桌',
+    headline: '放在工作桌的石頭',
+    body: '專注力、人際運、財運。用書桌風水提升事業運。',
+  },
+];
+
+const GIFT_PICKS = [
+  {
+    slug: 'powerstone-gift-guide',
+    label: '送禮指南',
+    headline: '能量石送禮指南',
+    body: '依對象與預算挑選的方法，以及可以附上的訊息靈感。',
+  },
+  {
+    slug: 'birthday-gift-stones',
+    label: '生日',
+    headline: '生日送的石頭',
+    body: '從誕生石與生日月份的意義，挑選特別的一顆石頭。',
+  },
+  {
+    slug: 'christmas-stones',
+    label: '聖誕節',
+    headline: '聖誕節送的石頭',
+    body: '適合冬季聖誕夜、傳遞溫暖的石頭們。',
+  },
+];
+
+const FEATURED_SLUGS = [
+  'powerstone-broken-meaning',
+  'bad-combination-stones',
+  'fake-stone-identification',
+  'left-right-hand-powerstone',
+  'fengshui-room-stones',
+  'powerstone-gift-guide',
+];
+
+const STAMPS = [
+  { f: 'cheer', a: 'CHEER UP!' },
+  { f: 'good', a: 'GOOD!' },
+  { f: 'good-morning', a: 'GOOD MORNING!' },
+  { f: 'hello', a: 'HELLO!' },
+  { f: 'believe', a: 'I BELIEVE U!' },
+  { f: 'see-you', a: 'SEE YOU!' },
+  { f: 'thank-you', a: 'THANK YOU!' },
+  { f: 'yay', a: 'YAY!' },
+];
+
+export default function ZhTwHomePage() {
+  ReactDOM.preload('/images/hero-crystals-480.webp', { as: 'image', fetchPriority: 'high', media: '(max-width: 480px)' });
+  ReactDOM.preload('/images/hero-crystals-640.webp', { as: 'image', fetchPriority: 'high', media: '(min-width: 481px) and (max-width: 640px)' });
+  ReactDOM.preload('/images/hero-crystals-960.webp', { as: 'image', fetchPriority: 'high', media: '(min-width: 641px) and (max-width: 960px)' });
+  ReactDOM.preload('/images/hero-crystals.webp',     { as: 'image', fetchPriority: 'high', media: '(min-width: 961px)' });
+
   const posts = getAllPosts('zh-tw');
+  const zhSlugs = new Set(posts.map((p) => p.slug));
+  const zhCats = new Set(posts.map((p) => p.category));
+  const bl = (slug) => (zhSlugs.has(slug) ? `/zh-tw/blog/${slug}/` : `/en/blog/${slug}/`);
+  const cl = (slug) => (zhCats.has(slug) ? `/zh-tw/category/${slug}/` : `/en/category/${slug}/`);
+  const latest = posts.slice(0, 10);
+  const featured = FEATURED_SLUGS
+    .map((slug) => posts.find((p) => p.slug === slug))
+    .filter(Boolean);
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-12">
-      {/* ヒーロー: 太陽醬の紹介 */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-amber-50 via-rose-50 to-yellow-50 border-2 border-amber-300 px-6 py-10 md:px-12 md:py-14 text-center shadow-[0_6px_24px_rgba(245,158,11,0.12)]">
-        <span aria-hidden="true" className="pointer-events-none absolute -top-6 -left-6 text-4xl opacity-60">✨</span>
-        <span aria-hidden="true" className="pointer-events-none absolute -bottom-6 -right-6 text-4xl opacity-60">✨</span>
-        <div className="flex justify-center">
-          <SunMascot
-            size={140}
-            priority
-            alt="太陽醬 — Lucky Sun Shine 的官方吉祥物"
-            className="drop-shadow-[0_4px_12px_rgba(245,158,11,0.25)]"
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden isolate">
+        <picture aria-hidden="true" className="absolute inset-0 -z-10 pointer-events-none opacity-80">
+          <source media="(max-width: 480px)"  srcSet="/images/hero-crystals-480.webp" type="image/webp" />
+          <source media="(max-width: 640px)"  srcSet="/images/hero-crystals-640.webp" type="image/webp" />
+          <source media="(max-width: 960px)"  srcSet="/images/hero-crystals-960.webp" type="image/webp" />
+          <img
+            src="/images/hero-crystals.webp"
+            alt=""
+            width={1376}
+            height={768}
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
+            className="w-full h-full object-cover object-center select-none"
           />
-        </div>
-        <p className="mt-4 text-amber-700 text-xs font-bold tracking-widest">LUCKY SUN SHINE ・ 繁體中文版</p>
-        <h1 className="mt-2 font-display text-3xl md:text-4xl font-extrabold text-ink-900">
-          哈囉！我是太陽醬☀️
-        </h1>
-        <p className="mt-4 max-w-2xl mx-auto text-base md:text-lg text-ink-800 leading-relaxed">
-          Lucky Sun Shine 是一個介紹水晶能量石、日本能量景點與開運生活習慣的日本網站。
-          這裡先為台灣的朋友準備了幾篇精選文章——從《鬼滅之刃》《你的名字》《神隱少女》《犬夜叉》等動漫背後的真實聖地，
-          到 365 天誕生石、生肖守護石、水晶禁忌搭配與居家風水方位的開運指南，歡迎慢慢閱讀！
-        </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <Link prefetch={false}
-            href="/zh-tw/about-mascot/"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 font-bold hover:bg-amber-200 hover:shadow-[0_0_14px_rgba(245,158,11,0.45)] transition-all"
-          >
-            <span aria-hidden="true">☀️</span>
-            認識太陽醬，還有 LINE 貼圖！
-            <span aria-hidden="true">→</span>
-          </Link>
-          <Link prefetch={false}
-            href="/zh-tw/omikuji/"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 text-white font-bold hover:bg-amber-600 hover:shadow-[0_0_14px_rgba(245,158,11,0.45)] transition-all"
-          >
-            <span aria-hidden="true">🎋</span>
-            抽太陽醬的運勢籤
-            <span aria-hidden="true">→</span>
-          </Link>
+        </picture>
+        <div className="max-w-6xl mx-auto px-4 pt-6 pb-10 md:pt-10 md:pb-14 text-center">
+          <div className="mx-auto max-w-[840px] rounded-[18px] bg-white/70 px-3 md:px-4 pt-4 pb-1">
+          <p className="inline-flex items-center justify-center gap-3 text-[#7a4a00] tracking-[0.3em] text-base md:text-xl font-extrabold">
+            <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
+            <span>LUCKY SUN SHINE</span>
+            <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
+          </p>
+          <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight">
+            <span className="inline-flex items-center justify-center gap-3 md:gap-5">
+              <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
+              <span className="gold-shine">
+                像太陽一般<br className="md:hidden" />
+                照亮每一天。
+              </span>
+              <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
+            </span>
+          </h1>
+          <div className="mt-6 mx-auto max-w-[780px] flex items-center justify-center gap-3 md:gap-5 rounded-[28px] bg-white border-[3px] border-[#e0a82e] px-4 py-2 md:px-10 md:py-3 shadow-[0_8px_22px_rgba(120,70,0,0.25)]">
+            <SunMascot
+              size={112}
+              src="/images/mascot-sun-morning.png"
+              className="shrink-0 md:!w-52 md:!h-52 drop-shadow-[0_3px_6px_rgba(120,70,0,0.3)]"
+              priority
+              alt="太陽醬（GOOD MORNING!）"
+            />
+            <div className="space-y-2 font-display font-black text-[#4a2c00] leading-snug text-left">
+              <p className="text-lg md:text-2xl">心情變好，運氣也會變好！</p>
+              <p className="text-lg md:text-2xl">你一定是幸運的！</p>
+            </div>
+          </div>
+          </div>
+          <div className="mt-6 mx-auto max-w-[840px] rounded-[18px] bg-white/70 px-3 md:px-4 pt-3 pb-4">
+          <div className="flex justify-center">
+            <SunSpeechBubble>歡迎☀️ 我等你好久囉！</SunSpeechBubble>
+          </div>
+          <p className="mt-6 max-w-2xl mx-auto text-ink-700 text-sm md:text-base leading-relaxed">
+            能量石、能量景點、開運小物、提升運氣的習慣。<br />
+            為你的日常生活帶來「一點好兆頭」的媒體。
+          </p>
+          <div className="mt-7 flex flex-wrap justify-center gap-3">
+            {categories.map((c) => {
+              const catInfo = categoryEnMap[c.title] || { title: c.title };
+              return (
+                <Link prefetch={false}
+                  key={c.slug}
+                  href={cl(c.slug)}
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#f5b73b] to-[#e08e0b] border-2 border-[#b45f06] text-sm font-bold text-white shadow-[0_4px_10px_rgba(146,64,14,0.35)] hover:from-[#f0a825] hover:to-[#c97806] hover:-translate-y-0.5 transition-all"
+                >
+                  <CategoryIcon slug={c.slug} className="w-4 h-4 text-white" />
+                  {catInfo.title}
+                </Link>
+              );
+            })}
+          </div>
+          </div>
+          <div className="mt-6 md:mt-8 flex justify-center" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              className="scroll-cue w-6 h-6 text-amber-600"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </div>
         </div>
       </section>
 
-      {/* LINE貼圖 導流橫幅（精簡版，置於Hero下方・文章列表上方） */}
-      <div className="max-w-5xl mx-auto px-4 mt-6">
-        <div className="rounded-2xl bg-gradient-to-r from-green-50 via-emerald-50 to-green-50 border border-green-200 px-4 py-3 shadow-sm flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
-          <div className="flex items-center gap-3 w-full sm:w-auto sm:flex-1">
-            <picture>
-              <source srcSet="/images/mascot-sun-good-160.webp" type="image/webp" />
-              <img
-                src="/images/mascot-sun-good-160.png"
-                alt="太陽醬 LINE 貼圖"
-                width={40}
-                height={40}
-                loading="lazy"
-                decoding="async"
-                className="w-10 h-10 shrink-0 object-contain select-none"
-              />
-            </picture>
-            <p className="text-sm text-ink-700 leading-snug">
-              太陽醬的 LINE 貼圖上架囉！☀️ 每天傳給朋友，一起把好運傳出去✨
-            </p>
+      <SunDivider />
+
+      <DailyMessage locale="zh-tw" />
+
+      {/* LINE Stickers */}
+      <div className="max-w-3xl mx-auto px-4 mt-10 md:mt-12 mb-8 md:mb-10">
+        <div className="rounded-2xl bg-gradient-to-r from-green-300 via-emerald-200 to-green-300 p-[3px] shadow-sm hover:shadow-md transition-all duration-300">
+          <div className="rounded-[13px] bg-white/95 px-4 py-4 md:px-6 text-center">
+            <div className="min-w-0">
+              <h2 className="text-base sm:text-lg font-extrabold text-amber-500 leading-snug">
+                <span className="inline-block align-middle rounded-full bg-[#06C755] px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-white mr-2 shadow-sm">NEW</span>
+                太陽醬的 LINE 貼圖登場囉！
+              </h2>
+              <p className="mt-2 text-xs sm:text-sm text-ink-600 leading-relaxed">
+                「GOOD MORNING!」「THANK YOU!」等，每天都能用的開運設計。
+              </p>
+              <ul className="mt-3 grid grid-cols-4 sm:flex sm:flex-wrap justify-center gap-1.5 sm:gap-2" aria-label="太陽醬 LINE 貼圖">
+                {STAMPS.map((n) => (
+                  <li key={n.f}><img src={`/images/stamps/${n.f}.webp`} alt={n.a} width={160} height={160} loading="lazy" className="w-14 h-14 sm:w-[60px] sm:h-[60px] object-contain" /></li>
+                ))}
+              </ul>
+              <a
+                href="https://store.line.me/stickershop/product/31602987/zh-Hant"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center justify-center bg-[#06C755] text-white font-bold text-sm py-2 px-6 rounded-full shadow-sm hover:bg-green-600 hover:shadow-md transition-all duration-300"
+              >
+                到 LINE STORE 看看
+              </a>
+            </div>
           </div>
-          <a
-            href="https://store.line.me/stickershop/product/31602987/ja"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center w-full sm:w-auto shrink-0 bg-[#06C755] text-white text-sm font-bold px-5 py-2 rounded-full shadow-sm hover:bg-green-600 transition-colors whitespace-nowrap"
-          >
-            到 LINE STORE 看看
-          </a>
         </div>
       </div>
 
-      <div className="mt-10">
-        <SunDivider />
-        <SpotTop5 locale="zh-tw" />
-      </div>
-
-      {/* 記事一覧 */}
-      <section className="mt-14">
-        <div className="mb-6">
-          <h2 className="font-display text-xl md:text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-500 shrink-0" />
-            <span>精選文章</span>
+      {/* Trending */}
+      <div className="bg-white">
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-8 md:py-12">
+        <div className="flex justify-center mb-4">
+          <SunSpeechBubble>一定要先讀的經典文章喔✨</SunSpeechBubble>
+        </div>
+        <div className="text-center mb-8">
+          <h2 className="mt-2 font-display text-2xl md:text-3xl font-extrabold text-ink-900">
+            ✨ 經典人氣文章
           </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-8" />
+          <p className="mt-3 text-sm md:text-base text-ink-700">
+            編輯部精選的 Lucky Sun Shine 經典文章！
+          </p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((post) => (
-            <PostCard key={post.slug} post={post} locale="zh-tw" />
+        <div className="grid gap-4 md:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          {/* 🥇 #1 */}
+          <Link prefetch={false} href={bl('birthday-stone-365')} className="group block rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥇</span><span className="text-sm font-extrabold text-amber-700">第1名</span></div>
+            <div className="text-[11px] font-bold tracking-widest text-amber-700 mb-1">首先必讀的經典！</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+              365天誕生石一覽
+            </h3>
+            <p className="mt-3 text-sm text-ink-700 leading-relaxed">
+              找到生日當天的「守護石」，招來好運吧。
+            </p>
+          </Link>
+
+          {/* 🥈 #2 */}
+          <Link prefetch={false} href={bl('sazare-ishi-guide')} className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">第2名</span></div>
+            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">淨化的經典道具</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
+              碎石（Sazare-ishi）使用完全指南
+            </h3>
+            <p className="mt-3 text-sm text-ink-700 leading-relaxed">
+              從能量石淨化到室內裝飾，延長石頭壽命的必備物品。
+            </p>
+          </Link>
+
+          {/* 🥉 #3 */}
+          <Link prefetch={false} href={bl('bad-combination-stones')} className="group block rounded-2xl border-2 border-slate-300 bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥉</span><span className="text-sm font-extrabold text-orange-700">第3名</span></div>
+            <div className="text-[11px] font-bold tracking-widest text-slate-600 mb-1">必知的基礎知識</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-slate-700 transition-colors">
+              NG的搭配組合？
+            </h3>
+            <p className="mt-3 text-sm text-ink-700 leading-relaxed">
+              傳說「相剋」的石頭真相，以及不降低運氣的正確知識。
+            </p>
+          </Link>
+
+          {/* 🏅 #4 */}
+          <Link prefetch={false} href={bl('fengshui-room-stones')} className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-emerald-700">第4名</span></div>
+            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">居家布置的經典</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
+              依房間擺放的風水能量石
+            </h3>
+            <p className="mt-3 text-sm text-ink-700 leading-relaxed">
+              客廳、臥室、廚房。7個空間與精選石頭的擺放速查表。
+            </p>
+          </Link>
+
+          {/* 🏅 #5 */}
+          <Link prefetch={false} href={bl('genkan-powerstone-guide')} className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-sky-700">第5名</span></div>
+            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">玄關布置的經典</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-orange-700 transition-colors">
+              玄關能量石完全指南
+            </h3>
+            <p className="mt-3 text-sm text-ink-700 leading-relaxed">
+              迎進好氣、擋住壞氣。從依目的挑選到擺放方式。
+            </p>
+          </Link>
+        </div>
+      </ScrollReveal>
+      </div>
+
+      <SunDivider />
+
+      <SpotTop5 locale="zh-tw" />
+
+      <SunDivider />
+
+      {/* Categories */}
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
+        <div className="mb-5">
+          <SunSpeechBubble>想在哪方面提升運氣呢？</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>今天想在哪方面提升運氣呢？</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {categories.map((c) => {
+            const catInfo = categoryEnMap[c.title] || { title: c.title, tagline: c.tagline };
+            return (
+              <Link prefetch={false}
+                key={c.slug}
+                href={cl(c.slug)}
+                className={`group block rounded-2xl p-5 overflow-hidden border border-white/60 ${c.pastel.bg} shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out`}
+              >
+                <CategoryIcon
+                  slug={c.slug}
+                  className={`w-10 h-10 mb-3 ${c.pastel.accent} transition-transform duration-500 ease-out group-hover:scale-105`}
+                />
+                <h3 className={`font-display font-bold text-lg ${c.pastel.accent} transition-colors`}>{catInfo.title}</h3>
+                <p className="mt-1 text-xs text-[#5A5A5A] leading-relaxed">{catInfo.tagline}</p>
+              </Link>
+            );
+          })}
+        </div>
+      </ScrollReveal>
+
+      <PositiveBanner
+        tone="pink"
+        message="你超棒的！"
+        mascotSrc="/images/mascot-sun-yay.png"
+      />
+
+      {/* Troubleshooting Guides */}
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
+        <div className="mb-5">
+          <SunSpeechBubble>一起解開煩惱吧☀️</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>煩惱解決</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            為「這樣可以嗎？」的不安，提供直接的答案。
+          </p>
+        </div>
+        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {WORRY_PICKS.map((pick) => (
+            <Link prefetch={false}
+              key={pick.slug}
+              href={bl(pick.slug)}
+              className="group block rounded-2xl border border-amber-200 bg-white p-5 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-amber-400 transition-all duration-300 ease-out"
+            >
+              <div className="text-3xl" aria-hidden="true">{pick.emoji}</div>
+              <h3 className="mt-3 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+                {pick.headline}
+              </h3>
+              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
+                {pick.body}
+              </p>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-amber-700 group-hover:underline">
+                閱讀
+                <span aria-hidden="true">→</span>
+              </span>
+            </Link>
           ))}
         </div>
-      </section>
+      </ScrollReveal>
 
-      {/* 提醒：目前僅繁體中文精選內容 */}
-      <section className="mt-14 text-center text-sm text-ink-500">
-        <p>
-          目前繁體中文版僅提供精選文章。想閱讀更多內容嗎？
-          <br />
-          歡迎瀏覽
-          <a href="https://lucky-sun-shine.com/" className="mx-1 underline hover:text-amber-700">日文版</a>
-          或
-          <a href="https://lucky-sun-shine.com/en/" className="mx-1 underline hover:text-amber-700">英文版</a>
-          網站。
-        </p>
-      </section>
-    </div>
+      {/* Find by Purpose */}
+      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 pb-16">
+        <div className="mb-5">
+          <SunSpeechBubble>依想要的運氣來挑選✨</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>依目的尋找</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            財運、愛情運、事業運、健康運、人際運、避邪。找出現在最需要的那顆石頭。
+          </p>
+        </div>
+        <div className="grid gap-3 md:gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
+          {PURPOSE_PICKS.map((pick) => (
+            <Link prefetch={false}
+              key={pick.slug}
+              href={bl(pick.slug)}
+              className={`group block rounded-2xl border ${pick.border} bg-gradient-to-br ${pick.tone} p-4 md:p-5 text-center shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out`}
+            >
+              <div className="text-3xl md:text-4xl" aria-hidden="true">{pick.emoji}</div>
+              <h3 className={`mt-2 font-display text-sm md:text-base font-extrabold ${pick.accent}`}>
+                {pick.label}
+              </h3>
+              <span className="mt-1 block text-[10px] md:text-xs text-ink-500 group-hover:underline">
+                查看石頭 →
+              </span>
+            </Link>
+          ))}
+        </div>
+      </ScrollReveal>
+
+      <PositiveBanner tone="peach" message="感謝今天這一天！" />
+
+      {/* Latest posts + sidebar popular */}
+      <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0">
+          <div className="mb-5">
+            <SunSpeechBubble>為你蒐集了這些文章✨</SunSpeechBubble>
+          </div>
+          <div className="flex items-end justify-between mb-8">
+            <div>
+              <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+                <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+                <span>最新文章</span>
+              </h2>
+              <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+            </div>
+            <span className="text-sm text-ink-500">{posts.length} 篇文章</span>
+          </div>
+          {latest.length === 0 ? (
+            <p className="text-ink-500 text-sm">文章準備中。</p>
+          ) : (
+            <>
+              <div className="grid gap-5 sm:grid-cols-2">
+                {latest.map((p) => (
+                  <PostCard locale="zh-tw" key={p.slug} post={p} />
+                ))}
+              </div>
+              <div className="mt-8 text-center">
+                <Link prefetch={false}
+                  href="/zh-tw/blog/"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amber-500 text-white font-bold text-sm shadow-[0_4px_14px_rgba(245,158,11,0.35)] hover:bg-amber-600 hover:shadow-[0_8px_22px_rgba(245,158,11,0.45)] transition-all"
+                >
+                  查看所有文章
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </>
+          )}
+        </div>
+        <div className="space-y-6">
+          <PopularPosts limit={5} locale="zh-tw" />
+        </div>
+      </ScrollReveal>
+
+      {/* Feng Shui */}
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+        <div className="mb-5">
+          <SunSpeechBubble>一起整頓氣的流動🌬️</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>用風水開運</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            方位、房間、玄關、書桌。整頓住家與工作空間的氣流。
+          </p>
+        </div>
+        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {FENGSHUI_PICKS.map((pick) => (
+            <Link prefetch={false}
+              key={pick.slug}
+              href={bl(pick.slug)}
+              className="group block rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-amber-50 to-yellow-50 p-5 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-emerald-400 transition-all duration-300 ease-out"
+            >
+              <div className="text-[11px] font-bold tracking-widest text-emerald-700">
+                {pick.label}
+              </div>
+              <h3 className="mt-2 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
+                {pick.headline}
+              </h3>
+              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
+                {pick.body}
+              </p>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:underline">
+                閱讀
+                <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </ScrollReveal>
+
+      {/* Seasonal Feature */}
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+        <Link prefetch={false}
+          href={bl('autumn-stones')}
+          className="group block rounded-2xl overflow-hidden border border-orange-200 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+        >
+          <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
+            <div className="flex items-center justify-center">
+              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
+                🍁
+              </div>
+            </div>
+            <div>
+              <p className="inline-flex items-center gap-2 text-orange-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-orange-600" />
+                <span>SEASONAL</span>
+              </p>
+              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-orange-700 transition-colors">
+                適合秋天的能量石
+              </h3>
+              <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
+                重置夏日的疲憊、豐收的季節、心情的轉換期。沉穩深邃的石頭們，輕輕貼近秋天的空氣。
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-orange-700 group-hover:underline">
+                閱讀秋季特輯
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </Link>
+      </ScrollReveal>
+
+      {/* Gift Guide */}
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+        <div className="mb-5">
+          <SunSpeechBubble>送給重要的人🎁</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>送禮指南</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            生日、聖誕節、紀念日。挑選真正能傳達心意的石頭。
+          </p>
+        </div>
+        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {GIFT_PICKS.map((pick) => (
+            <Link prefetch={false}
+              key={pick.slug}
+              href={bl(pick.slug)}
+              className="group block rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 via-pink-50 to-amber-50 p-5 md:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-rose-400 transition-all duration-300 ease-out"
+            >
+              <div className="text-[11px] font-bold tracking-widest text-rose-700">
+                {pick.label}
+              </div>
+              <h3 className="mt-2 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-rose-700 transition-colors">
+                {pick.headline}
+              </h3>
+              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
+                {pick.body}
+              </p>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-rose-700 group-hover:underline">
+                閱讀
+                <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </ScrollReveal>
+
+      {/* Editor's Picks */}
+      <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16">
+        <div className="mb-5">
+          <SunSpeechBubble>強力推薦！來看看吧☀️</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>編輯部精選分享</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            編輯部依目前熱門主題精選的推薦文章。
+          </p>
+        </div>
+        {featured.length === 0 ? (
+          <p className="text-ink-500 text-sm">內容準備中。</p>
+        ) : (
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {featured.slice(0, 6).map((p) => (
+              <PostCard locale="zh-tw" key={p.slug} post={p} />
+            ))}
+          </div>
+        )}
+      </ScrollReveal>
+
+      <PositiveBanner
+        tone="cream"
+        message="一切都會順利的！"
+        mascotSrc="/images/mascot-sun-good.png"
+      />
+
+      {/* YouTube channel intro */}
+      <ScrollReveal as="section" delay={100} className="cv-section max-w-6xl mx-auto px-4 py-16">
+        <div className="mb-5">
+          <SunSpeechBubble>來坐坐吧！</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>推薦給你</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+        </div>
+        <Link prefetch={false}
+          href="/recommend-youtube/"
+          className="group block rounded-2xl overflow-hidden border border-amber-200 bg-gradient-to-br from-amber-50 via-rose-50 to-orange-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+        >
+          <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
+            <div className="flex items-center justify-center">
+              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner">
+                <svg viewBox="0 0 24 24" className="w-10 h-10 md:w-12 md:h-12 text-rose-500" fill="currentColor" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6a3 3 0 0 0-2.1 2.1C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <p className="inline-flex items-center gap-2 text-amber-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-amber-600" />
+                <span>RECOMMEND</span>
+              </p>
+              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+                開運推薦 YouTube 頻道
+              </h3>
+              <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
+                神社、能量景點、占卜、能量石。有些氛圍與熱情，只有透過影片才能真正感受到。這裡是 Lucky Sun Shine 嚴選、真心值得一看的4個頻道。
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-amber-700 group-hover:underline">
+                查看推薦頻道
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </Link>
+      </ScrollReveal>
+
+      <PositiveBanner
+        tone="gold"
+        message="享受人生！"
+        mascotSrc="/images/mascot-sun-cheer.png"
+      />
+    </>
   );
 }

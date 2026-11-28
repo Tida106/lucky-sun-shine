@@ -144,11 +144,11 @@ export default function Header({
 
   return (
     <header lang={isTh ? 'th' : undefined} className="sticky top-0 z-30 backdrop-blur bg-white/80 border-b border-amber-200">
-      <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <div className="max-w-6xl mx-auto px-3 md:px-4 py-3 flex items-center justify-between gap-2 md:gap-4">
         <Link prefetch={false} href={t.home} className="group inline-flex items-center shrink-0" aria-label={t.logoAria}>
           <Logo
             size={28}
-            wordmarkClassName="text-base md:text-lg group-hover:text-amber-700 transition-colors"
+            wordmarkClassName="text-sm sm:text-base md:text-lg group-hover:text-amber-700 transition-colors"
             className="transition-transform group-hover:[&_svg]:rotate-12 [&_svg]:transition-transform [&_svg]:duration-500"
           />
         </Link>
@@ -206,13 +206,13 @@ export default function Header({
             </Link>
           )}
         </nav>
-        <div className="flex items-center gap-2 shrink-0">
-          <div className="inline-flex items-center rounded-full bg-sky-100 border border-sky-300 overflow-hidden mr-1 text-xs font-bold">
+        <div className="flex items-center gap-1.5 md:gap-2 shrink-0">
+          <div className="inline-flex items-center rounded-full bg-sky-100 border border-sky-300 overflow-hidden mr-0 md:mr-1 text-xs font-bold">
             {LANG_OPTIONS.map((opt) => (
               <Link prefetch={false}
                 key={opt.locale}
                 href={langHref(pathname, locale, opt.locale, slugSets, staticRoutes, localizedCategories)}
-                className={`inline-flex items-center justify-center h-9 px-2.5 whitespace-nowrap transition-colors ${
+                className={`inline-flex items-center justify-center h-9 px-1.5 sm:px-2.5 whitespace-nowrap transition-colors ${
                   locale === opt.locale
                     ? 'bg-sky-300 text-sky-900'
                     : 'text-sky-700 hover:bg-sky-200'
@@ -227,7 +227,7 @@ export default function Header({
           <Link prefetch={false}
             href={t.search}
             aria-label={t.searchTitle}
-            className="inline-flex items-center justify-center w-9 h-9 rounded-full border border-amber-200 hover:bg-amber-50 transition-colors text-[#C9A96E] hover:text-[#9C7A47]"
+            className="inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 rounded-full border border-amber-200 hover:bg-amber-50 transition-colors text-[#C9A96E] hover:text-[#9C7A47]"
             title={t.searchTitle}
           >
             <SearchIcon className="w-[18px] h-[18px]" />
@@ -238,7 +238,7 @@ export default function Header({
             rel="noopener noreferrer"
             aria-label="Lucky Sun Shine の Instagram を開く"
             title="Instagram"
-            className="inline-flex items-center justify-center w-9 h-9 rounded-full border border-amber-200 hover:bg-amber-50 transition-colors text-[#C9A96E] hover:text-[#9C7A47]"
+            className="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-amber-200 hover:bg-amber-50 transition-colors text-[#C9A96E] hover:text-[#9C7A47]"
           >
             <InstagramIcon className="w-[18px] h-[18px]" />
           </a>
