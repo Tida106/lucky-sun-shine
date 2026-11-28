@@ -11,6 +11,7 @@ export default function SunSpeechBubble({
   size = 48,
   className = '',
   mascotSrc,
+  large = false,
 }) {
   const isRight = align === 'right';
   return (
@@ -21,7 +22,7 @@ export default function SunSpeechBubble({
     >
       <SunMascot size={size} className="shrink-0 drop-shadow-sm" alt="" {...(mascotSrc ? { src: mascotSrc } : {})} />
       <div
-        className="relative rounded-2xl bg-rose-50 border-2 border-amber-300 px-4 py-2 md:px-5 md:py-2.5 shadow-[0_2px_10px_rgba(245,158,11,0.10)] font-display text-sm md:text-base text-ink-900 leading-snug"
+        className={`relative rounded-2xl bg-rose-50 border-2 border-amber-300 ${large ? 'px-5 py-3 md:px-7 md:py-3.5 text-base md:text-[1.4rem]' : 'px-4 py-2 md:px-5 md:py-2.5 text-sm md:text-base'} shadow-[0_2px_10px_rgba(245,158,11,0.10)] font-display text-ink-900 leading-snug`}
       >
         {/* 吹き出しの三角（45°回転した正方形で枠と一体化させる） */}
         <span

@@ -412,11 +412,11 @@ export default function HomePage() {
 
       {/* ⛩️ まず行きたいパワースポット（左: ランキング5位 / 右: 目的・エリア別ハブ） */}
       <div className="bg-[#EAF3FB] [box-shadow:0_0_0_100vmax_#EAF3FB] [clip-path:inset(0_-100vmax)]">
-      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 pt-2 md:pt-4 pb-2 md:pb-2">
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
         <div className="flex justify-center mb-3">
           <RotatingSpeechBubble messages={SPOT_BUBBLES} />
         </div>
-        <div className="text-center mb-5">
+        <div className="text-center mb-8 md:mb-[50px]">
           <h2 className="mt-1 font-display text-2xl md:text-3xl font-extrabold text-ink-900">
             ⛩️ まず行きたいパワースポット
           </h2>
@@ -476,8 +476,8 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-        <div className="mt-5 text-center">
-          <Link prefetch={false} href="/category/powerspots/" className="inline-flex items-center gap-1 text-sm md:text-base font-bold text-emerald-700 hover:underline">
+        <div className="mt-12 pb-14 text-center">
+          <Link prefetch={false} href="/category/powerspots/" className="inline-flex items-center gap-2 rounded-full bg-white border-[3px] border-[#E0A82E] px-8 md:px-10 py-3 md:py-3.5 text-base md:text-lg font-extrabold text-[#5a3a00] shadow-[0_6px_16px_rgba(180,120,0,0.25)] hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(180,120,0,0.3)] transition-all">
             パワースポットをもっと見る
             <span aria-hidden="true">→</span>
           </Link>
@@ -489,8 +489,8 @@ export default function HomePage() {
 
       {/* 🔮 九星気学 本命星診断への導線 */}
       <div className="max-w-6xl mx-auto px-4 mb-10 md:mb-14">
-        <div className="flex justify-center mb-4">
-          <SunSpeechBubble mascotSrc="/images/mascot-sun-good.png">あなたの事を知るのに役に立つかも</SunSpeechBubble>
+        <div className="flex justify-center mb-8 md:mb-11">
+          <SunSpeechBubble mascotSrc="/images/mascot-sun-good.png" size={80} large>あなたの事を知るのに役に立つかも</SunSpeechBubble>
         </div>
         <Link prefetch={false}
           href="/kyusei/"

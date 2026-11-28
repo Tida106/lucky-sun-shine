@@ -101,17 +101,17 @@ const T = {
   },
 };
 
-export default function SpotTop5({ locale, tight = false }) {
+export default function SpotTop5({ locale }) {
   const t = T[locale];
   const hubs = HUBS.filter((h) => t.hubLabels[h.slug]);
   const groups = [hubs.slice(0, 2), hubs.slice(2)].filter((g) => g.length > 0);
   return (
     <div className="bg-[#EAF3FB] [box-shadow:0_0_0_100vmax_#EAF3FB] [clip-path:inset(0_-100vmax)]">
-    <ScrollReveal as="section" className={`max-w-6xl mx-auto px-4 pt-2 md:pt-4 ${tight ? 'pb-2' : 'pb-8 md:pb-12'}`}>
+    <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
       <div className="flex justify-center mb-3">
         <RotatingSpeechBubble messages={t.bubbles} />
       </div>
-      <div className="text-center mb-5">
+      <div className="text-center mb-8 md:mb-[50px]">
         <h2 className="mt-1 font-display text-2xl md:text-3xl font-extrabold text-ink-900">{t.heading}</h2>
         <p className="mt-2 text-sm md:text-base text-ink-700">{t.sub}</p>
       </div>
@@ -165,8 +165,8 @@ export default function SpotTop5({ locale, tight = false }) {
           ))}
         </div>
       </div>
-      <div className="mt-5 text-center">
-        <Link prefetch={false} href={`${t.prefix}/category/powerspots/`} className="inline-flex items-center gap-1 text-sm md:text-base font-bold text-emerald-700 hover:underline">
+      <div className="mt-12 pb-14 text-center">
+        <Link prefetch={false} href={`${t.prefix}/category/powerspots/`} className="inline-flex items-center gap-2 rounded-full bg-white border-[3px] border-[#E0A82E] px-8 md:px-10 py-3 md:py-3.5 text-base md:text-lg font-extrabold text-[#5a3a00] shadow-[0_6px_16px_rgba(180,120,0,0.25)] hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(180,120,0,0.3)] transition-all">
           {t.more}
         </Link>
       </div>

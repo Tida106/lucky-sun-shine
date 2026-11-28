@@ -271,6 +271,7 @@ export default function EnHomePage() {
       </div>
 
       {/* Trending */}
+      <div className="bg-white">
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-8 md:py-12">
         <div className="flex justify-center mb-4">
           <SunSpeechBubble>Our go-to reads, picked for you!✨</SunSpeechBubble>
@@ -345,15 +346,19 @@ export default function EnHomePage() {
           </Link>
         </div>
       </ScrollReveal>
+      </div>
 
       <SunDivider />
 
-      <SpotTop5 locale="en" tight />
+      <SpotTop5 locale="en" />
 
       <SunDivider />
 
       {/* 🔮 Nine Star Ki Calculator entry point */}
       <div className="max-w-6xl mx-auto px-4 mb-10 md:mb-14">
+        <div className="flex justify-center mb-8 md:mb-11">
+          <SunSpeechBubble mascotSrc="/images/mascot-sun-good.png" size={80} large>This might help you get to know yourself</SunSpeechBubble>
+        </div>
         <Link prefetch={false}
           href="/en/kyusei/"
           className="group block rounded-2xl overflow-hidden border border-violet-200 bg-gradient-to-br from-violet-50 via-white to-amber-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
@@ -382,23 +387,6 @@ export default function EnHomePage() {
             </div>
           </div>
         </Link>
-      </div>
-
-      {/* 365 Birthstones Banner */}
-      <div className="max-w-6xl mx-auto px-4 mt-6 md:mt-8 mb-16 md:mb-20">
-        <div className="rounded-2xl bg-gradient-to-r from-amber-300 via-orange-200 to-amber-300 p-1 shadow-sm hover:shadow-md transition-all">
-          <Link prefetch={false} href="/en/blog/birthday-stone-365" className="block rounded-xl bg-white/80 px-4 py-10 md:py-12 text-center backdrop-blur-sm transition-colors hover:bg-white/95 sm:px-6">
-            <span className="inline-block rounded-full bg-orange-500 px-3 py-1 text-xs font-bold tracking-wider text-white mb-4">
-              🔥 Trending Now! Most Read Article
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-ink-900 mb-3">
-              365 Days of Birthstones 💎
-            </h2>
-            <p className="text-sm md:text-base font-medium text-ink-600">
-              Find your birth date's guardian stone and invite good fortune!
-            </p>
-          </Link>
-        </div>
       </div>
 
       <SunDivider />
