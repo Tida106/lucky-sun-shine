@@ -519,23 +519,6 @@ export default function HomePage() {
         </Link>
       </div>
 
-      {/* 🌟 3. 365日誕生石 特大バナー（下層への新たなフックとして配置） */}
-      <div className="max-w-6xl mx-auto px-4 mt-6 md:mt-8 mb-16 md:mb-20">
-        <div className="rounded-2xl bg-gradient-to-r from-amber-300 via-orange-200 to-amber-300 p-1 shadow-sm hover:shadow-md transition-all">
-          <Link prefetch={false} href="/blog/birthday-stone-365" className="block rounded-xl bg-white/80 px-4 py-10 md:py-12 text-center backdrop-blur-sm transition-colors hover:bg-white/95 sm:px-6">
-            <span className="inline-block rounded-full bg-orange-500 px-3 py-1 text-xs font-bold tracking-wider text-white mb-4">
-              🔥 アクセス急上昇！今一番読まれています
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-ink-900 mb-3">
-              365日の誕生石一覧 💎
-            </h2>
-            <p className="text-sm md:text-base font-medium text-ink-600">
-              あなたの誕生日の「守り石」を見つけて、運気を呼び込もう！
-            </p>
-          </Link>
-        </div>
-      </div>
-
       <SunDivider />
 
       {/* Categories */}
