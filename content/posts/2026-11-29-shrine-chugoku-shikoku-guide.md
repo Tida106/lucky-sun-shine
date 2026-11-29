@@ -129,6 +129,58 @@ draft: true
 - **ポイント**: 山頂の頂上社へは登山になり、鎖場もあります。初めての方は、本社と成就社の参拝から始めると安心です
 - **行事**: 毎年7月1日〜10日の「御山開き大祭」が知られています
 
+<figure class="photo">
+<img src="/images/posts/ishizuchi-torii-1200.webp" srcset="/images/posts/ishizuchi-torii-640.webp 640w, /images/posts/ishizuchi-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="石鎚神社の参道に立つ花表（とりい）と石段">
+<figcaption>参道に立つ花表（とりい）。石の柱に竹の横木としめ縄を渡した、素朴な形です。奥には石段が続きます。 写真：小池 隆／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-shinmon-1200.webp" srcset="/images/posts/ishizuchi-shinmon-640.webp 640w, /images/posts/ishizuchi-shinmon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="石鎚神社の神門と狛犬">
+<figcaption>二層の神門。両脇に狛犬が控え、扁額には「石鎚神社」の文字が掲げられています。 写真：小池 隆／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-honsha-1200.webp" srcset="/images/posts/ishizuchi-honsha-640.webp 640w, /images/posts/ishizuchi-honsha-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="石鎚神社本社の社殿">
+<figcaption>本社の社殿。大きなしめ縄と、「石」の字を染めた紫の幕が目を引きます。 写真：小池 隆／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-honden-1200.webp" srcset="/images/posts/ishizuchi-honden-640.webp 640w, /images/posts/ishizuchi-honden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="899" loading="lazy" decoding="async" alt="朱塗りの石鎚神社本社の社殿を正面から見た様子">
+<figcaption>朱塗りの柱と、反りのある屋根が印象的な社殿を、石段の下から見上げたところです。 写真：Dokudami／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-honden-sea-1200.webp" srcset="/images/posts/ishizuchi-honden-sea-640.webp 640w, /images/posts/ishizuchi-honden-sea-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="588" loading="lazy" decoding="async" alt="青空の下に立つ石鎚神社本社の社殿">
+<figcaption>青空の下の社殿。境内からは、遠くに海の広がりも望めます。 写真：Araiyasushige／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-soreiden-1200.webp" srcset="/images/posts/ishizuchi-soreiden-640.webp 640w, /images/posts/ishizuchi-soreiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="石鎚神社の祖霊殿">
+<figcaption>境内にある祖霊殿。左右の石灯籠と狛犬に守られるように建っています。 写真：小池 隆／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-tengu-1200.webp" srcset="/images/posts/ishizuchi-tengu-640.webp 640w, /images/posts/ishizuchi-tengu-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="884" loading="lazy" decoding="async" alt="石鎚神社の大天狗と小天狗の木像">
+<figcaption>大天狗と小天狗の木像。石鎚山は、天狗の信仰でも知られています。 写真：Dokudami／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+山頂の頂上社まで足をのばす場合は、天候と装備をよく確認してから出かけましょう。
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-chojosha-1200.webp" srcset="/images/posts/ishizuchi-chojosha-640.webp 640w, /images/posts/ishizuchi-chojosha-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="878" loading="lazy" decoding="async" alt="石鎚山山頂の頂上社と山小屋">
+<figcaption>山頂の頂上社と山小屋。ここまでは登山道を歩いて登ります。 写真：Dokudami／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-misen-1200.webp" srcset="/images/posts/ishizuchi-misen-640.webp 640w, /images/posts/ishizuchi-misen-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="936" loading="lazy" decoding="async" alt="石鎚山弥山の山頂に立つ石鎚神社の鳥居と祠">
+<figcaption>弥山の山頂にたたずむ石鎚神社の鳥居と祠。まわりを木の柵が囲んでいます。 写真：Dokudami／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/ishizuchi-gohei-1200.webp" srcset="/images/posts/ishizuchi-gohei-640.webp 640w, /images/posts/ishizuchi-gohei-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="899" loading="lazy" decoding="async" alt="御幣の向こうに雪をまとった石鎚山の山頂を望む">
+<figcaption>御幣の向こうに、雪をまとった石鎚山の山頂を望みます（12月撮影）。 写真：Dokudami／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
 ## 中国・四国を巡るモデルコース
 
 地域が広いので、テーマ別に分けて計画します。
