@@ -91,7 +91,34 @@ draft: true
 - **アクセス**: JR琴平駅から石段の上り口まで、徒歩10〜15分ほどです
 - **お守り**: 御本宮の「幸福の黄色いお守り」が知られています
 
+<figure class="photo">
+<img src="/images/posts/kotohira-daimon-1200.webp" srcset="/images/posts/kotohira-daimon-640.webp 640w, /images/posts/kotohira-daimon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="金刀比羅宮の大門と参拝者">
+<figcaption>参道の途中にそびえる大門。軒先には、金の字を丸で囲んだ金刀比羅宮の紋の提灯が下がります。 写真：baggio4ever／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kotohira-sando-1200.webp" srcset="/images/posts/kotohira-sando-640.webp 640w, /images/posts/kotohira-sando-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="477" loading="lazy" decoding="async" alt="緑に包まれた金刀比羅宮の石段の参道">
+<figcaption>木々に包まれて続く石段の参道。両脇の石柱には奉納者の名前が刻まれています。 写真：z tanuki／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 石段の途中に休める場所もあるので、無理のないペースで上りましょう。履き慣れた靴で出かけるのが安心です。
+
+<figure class="photo">
+<img src="/images/posts/kotohira-honden-1200.webp" srcset="/images/posts/kotohira-honden-640.webp 640w, /images/posts/kotohira-honden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="金刀比羅宮の御本宮の社殿">
+<figcaption>御本宮の社殿。差し込む日差しの中、多くの参拝者が石段を上がっていきます。 写真：Kanchi1979／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+御本宮から先、さらに石段を上った先に奥社があります。時間と体力に余裕があれば、足をのばしてみてください。
+
+<figure class="photo">
+<img src="/images/posts/kotohira-okusha-1200.webp" srcset="/images/posts/kotohira-okusha-640.webp 640w, /images/posts/kotohira-okusha-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="514" loading="lazy" decoding="async" alt="金刀比羅宮の奥社（厳魂神社）の拝殿">
+<figcaption>奥社（厳魂神社）の拝殿。朱塗りの社殿が、岩肌と深い緑の中に映えます。 写真：Araiyasushige／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kotohira-tengu-1200.webp" srcset="/images/posts/kotohira-tengu-640.webp 640w, /images/posts/kotohira-tengu-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="803" loading="lazy" decoding="async" alt="金刀比羅宮の奥社の断崖に取り付けられた天狗の面">
+<figcaption>奥社の断崖には、天狗と烏天狗の大きな面が取り付けられています。 写真：Maarten Heerlien／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="ishizuchi"></span>石鎚神社（愛媛県）— 西日本最高峰を御神体とする霊山
 
