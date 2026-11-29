@@ -392,37 +392,39 @@ export default function EnHomePage() {
       <SunDivider />
 
       {/* Categories */}
-      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
-        <div className="mb-5">
-          <SunSpeechBubble>Where to boost your luck?</SunSpeechBubble>
-        </div>
-        <div className="mb-8">
-          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-            <span>Where should we boost your luck today?</span>
-          </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {categories.map((c) => {
-            const catInfo = categoryEnMap[c.title] || { title: c.title, tagline: c.tagline };
-            return (
-              <Link prefetch={false}
-                key={c.slug}
-                href={`/category/${c.slug}/`}
-                className={`group block rounded-2xl p-5 overflow-hidden border border-white/60 ${c.pastel.bg} shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out`}
-              >
-                <CategoryIcon
-                  slug={c.slug}
-                  className={`w-10 h-10 mb-3 ${c.pastel.accent} transition-transform duration-500 ease-out group-hover:scale-105`}
-                />
-                <h3 className={`font-display font-bold text-lg ${c.pastel.accent} transition-colors`}>{catInfo.title}</h3>
-                <p className="mt-1 text-xs text-[#5A5A5A] leading-relaxed">{catInfo.tagline}</p>
-              </Link>
-            );
-          })}
-        </div>
-      </ScrollReveal>
+      <div className="bg-[#F3EEFB] [box-shadow:0_0_0_100vmax_#F3EEFB] [clip-path:inset(0_-100vmax)]">
+        <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-10 md:py-12">
+          <div className="mb-5">
+            <SunSpeechBubble>Where to boost your luck?</SunSpeechBubble>
+          </div>
+          <div className="mb-8">
+            <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+              <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+              <span>Where should we boost your luck today?</span>
+            </h2>
+            <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {categories.map((c) => {
+              const catInfo = categoryEnMap[c.title] || { title: c.title, tagline: c.tagline };
+              return (
+                <Link prefetch={false}
+                  key={c.slug}
+                  href={`/category/${c.slug}/`}
+                  className={`group block rounded-2xl p-5 overflow-hidden border border-white/60 ${c.pastel.bg} shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out`}
+                >
+                  <CategoryIcon
+                    slug={c.slug}
+                    className={`w-10 h-10 mb-3 ${c.pastel.accent} transition-transform duration-500 ease-out group-hover:scale-105`}
+                  />
+                  <h3 className={`font-display font-bold text-lg ${c.pastel.accent} transition-colors`}>{catInfo.title}</h3>
+                  <p className="mt-1 text-xs text-[#5A5A5A] leading-relaxed">{catInfo.tagline}</p>
+                </Link>
+              );
+            })}
+          </div>
+        </ScrollReveal>
+      </div>
 
       <PositiveBanner
         tone="pink"
