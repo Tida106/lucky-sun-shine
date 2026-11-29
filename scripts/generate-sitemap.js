@@ -97,6 +97,7 @@ function build() {
   entries.push(urlEntry(`${SITE_URL}${BASE}/zh-tw/`, today, 'daily', '0.9'));
   entries.push(urlEntry(`${SITE_URL}${BASE}/zh-tw/about-mascot/`, today, 'monthly', '0.5'));
   entries.push(urlEntry(`${SITE_URL}${BASE}/zh-tw/omikuji/`, today, 'monthly', '0.6'));
+  entries.push(urlEntry(`${SITE_URL}${BASE}/zh-tw/kyusei/`, today, 'monthly', '0.8'));
 
   // タイ語版ルート — app/th/ 配下に実在するページのみ(パイロット: トップ・記事・カテゴリ)
   entries.push(urlEntry(`${SITE_URL}${BASE}/th/`, today, 'daily', '0.9'));

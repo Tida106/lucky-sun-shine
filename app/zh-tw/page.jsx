@@ -358,6 +358,43 @@ export default function ZhTwHomePage() {
 
       <SunDivider />
 
+      {/* 🔮 九星氣學本命星查詢入口 */}
+      <div className="max-w-6xl mx-auto px-4 mb-10 md:mb-14">
+        <div className="flex justify-center mb-8 md:mb-11">
+          <SunSpeechBubble mascotSrc="/images/mascot-sun-good.png" size={80} large>這可能有助於你更認識自己</SunSpeechBubble>
+        </div>
+        <Link prefetch={false}
+          href="/zh-tw/kyusei/"
+          className="group block rounded-2xl overflow-hidden border border-violet-200 bg-gradient-to-br from-violet-50 via-white to-amber-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+        >
+          <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
+            <div className="flex items-center justify-center">
+              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
+                🔮
+              </div>
+            </div>
+            <div>
+              <p className="inline-flex items-center gap-2 text-violet-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-violet-600" />
+                <span>NEW</span>
+              </p>
+              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-violet-700 transition-colors">
+                九星氣學本命星查詢
+              </h3>
+              <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
+                輸入生日，就能查出你的本命星、性格、幸運水晶與今年的吉方位 ☀️
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-violet-700 group-hover:underline">
+                查詢我的本命星
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </Link>
+      </div>
+
+      <SunDivider />
+
       {/* Categories */}
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
         <div className="mb-5">

@@ -103,10 +103,10 @@ export default function Header({
     omikujiLink: isZhTw ? '/zh-tw/omikuji/' : isEn ? '/en/omikuji/' : '/omikuji/',
     omikujiText: isZhTw ? '抽籤' : isEn ? 'Fortune' : 'おみくじ',
     omikujiTitle: isZhTw ? '抽太陽醬的運勢籤' : isEn ? 'Draw a fortune slip' : '太陽ちゃんのおみくじを引く',
-    // /kyusei/ は ja・en のみ実在する(繁体中文は未対応)
-    kyuseiLink: isEn ? '/en/kyusei/' : '/kyusei/',
-    kyuseiText: isEn ? 'Nine Star Ki' : '九星気学',
-    kyuseiTitle: isEn ? 'Find your main star from your birth date' : '生年月日から本命星をチェック',
+    // /kyusei/ /en/kyusei/ /zh-tw/kyusei/ は実在する
+    kyuseiLink: isZhTw ? '/zh-tw/kyusei/' : isEn ? '/en/kyusei/' : '/kyusei/',
+    kyuseiText: isZhTw ? '九星氣學' : isEn ? 'Nine Star Ki' : '九星気学',
+    kyuseiTitle: isZhTw ? '輸入生日查看你的本命星' : isEn ? 'Find your main star from your birth date' : '生年月日から本命星をチェック',
     searchTitle: isZhTw ? '站內搜尋' : isEn ? 'Search' : 'サイト内検索',
     logoAria: isZhTw ? '回到 Lucky Sun Shine 首頁' : isEn ? 'To Lucky Sun Shine Top' : 'Lucky Sun Shine トップへ',
   };
@@ -195,7 +195,7 @@ export default function Header({
             <span aria-hidden="true">🎋</span>
             <span>{t.omikujiText}</span>
           </Link>)}
-          {!isZhTw && !isTh && (
+          {!isTh && (
             <Link prefetch={false}
               href={t.kyuseiLink}
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-100 border border-violet-300 text-violet-800 hover:bg-violet-200 hover:text-violet-900 transition-all whitespace-nowrap font-bold"
@@ -283,7 +283,7 @@ export default function Header({
             <span aria-hidden="true">🎋</span>
             <span>{t.omikujiText}</span>
           </Link>)}
-          {!isZhTw && !isTh && (
+          {!isTh && (
             <Link prefetch={false}
               href={t.kyuseiLink}
               className="inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-full bg-violet-100 border border-violet-300 text-violet-800 hover:bg-violet-200 font-bold"
