@@ -790,32 +790,6 @@ export default function HomePage() {
         </div>
       </ScrollReveal>
 
-      {/* Pickup featured pillar/hub articles */}
-      <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16">
-        <div className="mb-5">
-          <SunSpeechBubble>おすすめだよ！読んでみてね☀️</SunSpeechBubble>
-        </div>
-        <div className="mb-8">
-          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-            <span>お日さまのおすそわけ</span>
-          </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
-          <p className="mt-3 ml-9 text-sm text-ink-500">
-            最近の人気テーマから、編集部がいま読んでほしい記事をピックアップ。
-          </p>
-        </div>
-        {featured.length === 0 ? (
-          <p className="text-ink-500 text-sm">準備中です。</p>
-        ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.slice(0, 6).map((p) => (
-              <PostCard key={p.slug} post={p} />
-            ))}
-          </div>
-        )}
-      </ScrollReveal>
-
       <PositiveBanner
         tone="cream"
         message="大丈夫、うまくいく！"

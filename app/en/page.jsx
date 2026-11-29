@@ -660,32 +660,6 @@ export default function EnHomePage() {
         </div>
       </ScrollReveal>
 
-      {/* Editor's Picks */}
-      <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16">
-        <div className="mb-5">
-          <SunSpeechBubble>Highly recommended! Take a look☀️</SunSpeechBubble>
-        </div>
-        <div className="mb-8">
-          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-            <span>Editor's Shared Picks</span>
-          </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
-          <p className="mt-3 ml-9 text-sm text-ink-500">
-            Hand-picked recommendations from our editorial team based on current popular themes.
-          </p>
-        </div>
-        {featured.length === 0 ? (
-          <p className="text-ink-500 text-sm">Preparing content.</p>
-        ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.slice(0, 6).map((p) => (
-              <PostCard locale="en" key={p.slug} post={p} />
-            ))}
-          </div>
-        )}
-      </ScrollReveal>
-
       <PositiveBanner
         tone="cream"
         message="Everything will be alright!"

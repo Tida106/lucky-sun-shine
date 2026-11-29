@@ -664,32 +664,6 @@ export default function ZhTwHomePage() {
         </div>
       </ScrollReveal>
 
-      {/* Editor's Picks */}
-      <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16">
-        <div className="mb-5">
-          <SunSpeechBubble>強力推薦！來看看吧☀️</SunSpeechBubble>
-        </div>
-        <div className="mb-8">
-          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-            <span>編輯部精選分享</span>
-          </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
-          <p className="mt-3 ml-9 text-sm text-ink-500">
-            編輯部依目前熱門主題精選的推薦文章。
-          </p>
-        </div>
-        {featured.length === 0 ? (
-          <p className="text-ink-500 text-sm">內容準備中。</p>
-        ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.slice(0, 6).map((p) => (
-              <PostCard locale="zh-tw" key={p.slug} post={p} />
-            ))}
-          </div>
-        )}
-      </ScrollReveal>
-
       <PositiveBanner
         tone="cream"
         message="一切都會順利的！"
