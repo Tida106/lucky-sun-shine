@@ -504,6 +504,46 @@ export default function EnHomePage() {
         </div>
       </ScrollReveal>
 
+      {/* Feng Shui */}
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E4F5EC] [box-shadow:0_0_0_100vmax_#E4F5EC] [clip-path:inset(0_-100vmax)]">
+        <div className="mb-5">
+          <SunSpeechBubble>Let's align the energy flow🌬️</SunSpeechBubble>
+        </div>
+        <div className="mb-8">
+          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
+            <span>Feng Shui for Good Luck</span>
+          </h2>
+          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
+          <p className="mt-3 ml-9 text-sm text-ink-500">
+            Directions, rooms, entrances, and desks. Optimize the energy pathways in your home and workspace.
+          </p>
+        </div>
+        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {FENGSHUI_PICKS.map((pick) => (
+            <Link prefetch={false}
+              key={pick.slug}
+              href={`/en/blog/${pick.slug}/`}
+              className="group block rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-amber-50 to-yellow-50 p-5 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-emerald-400 transition-all duration-300 ease-out"
+            >
+              <div className="text-[11px] font-bold tracking-widest text-emerald-700">
+                {pick.label}
+              </div>
+              <h3 className="mt-2 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
+                {pick.headline}
+              </h3>
+              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
+                {pick.body}
+              </p>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:underline">
+                Read
+                <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </ScrollReveal>
+
       <PositiveBanner tone="peach" message="Thankful for today!" />
 
       {/* Latest posts + sidebar popular */}
@@ -545,46 +585,6 @@ export default function EnHomePage() {
         </div>
         <div className="space-y-6">
           <PopularPosts limit={5} locale="en" />
-        </div>
-      </ScrollReveal>
-
-      {/* Feng Shui */}
-      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
-        <div className="mb-5">
-          <SunSpeechBubble>Let's align the energy flow🌬️</SunSpeechBubble>
-        </div>
-        <div className="mb-8">
-          <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
-            <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-            <span>Feng Shui for Good Luck</span>
-          </h2>
-          <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
-          <p className="mt-3 ml-9 text-sm text-ink-500">
-            Directions, rooms, entrances, and desks. Optimize the energy pathways in your home and workspace.
-          </p>
-        </div>
-        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {FENGSHUI_PICKS.map((pick) => (
-            <Link prefetch={false}
-              key={pick.slug}
-              href={`/en/blog/${pick.slug}/`}
-              className="group block rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-amber-50 to-yellow-50 p-5 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-emerald-400 transition-all duration-300 ease-out"
-            >
-              <div className="text-[11px] font-bold tracking-widest text-emerald-700">
-                {pick.label}
-              </div>
-              <h3 className="mt-2 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
-                {pick.headline}
-              </h3>
-              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
-                {pick.body}
-              </p>
-              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:underline">
-                Read
-                <span aria-hidden="true">→</span>
-              </span>
-            </Link>
-          ))}
         </div>
       </ScrollReveal>
 
