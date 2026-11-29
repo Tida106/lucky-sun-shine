@@ -96,8 +96,8 @@ draft: true
 </figure>
 
 <figure class="photo">
-<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黒山の参道に架かる朱塗りの橋">
-<figcaption>参道の途中で渓流に架かる朱塗りの橋。深い緑の中で、鮮やかな朱色が映えます（2022年10月撮影）。 写真：くろふね／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黒山の祓川に架かる朱塗りの神橋">
+<figcaption>随神門をくぐって石段を下りた谷底、祓川に架かる朱塗りの神橋。ここから先が、霊域の山上とされています（2022年10月撮影）。 写真：くろふね／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
 </figure>
 
 <figure class="photo">

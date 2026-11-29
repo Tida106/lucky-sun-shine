@@ -96,8 +96,8 @@ draft: true
 </figure>
 
 <figure class="photo">
-<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黑山參道上的朱紅色橋">
-<figcaption>參道途中橫跨山間溪流的朱紅色橋。鮮豔的朱紅色在深綠之中格外醒目（2022年10月拍攝）。 照片：くろふね／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-tw" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黑山祓川上的朱紅色神橋">
+<figcaption>走下隨神門後的石階、來到谷底，橫跨祓川的朱紅色神橋。過了橋之後，就是被視為靈域的山上（2022年10月拍攝）。 照片：くろふね／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-tw" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
 </figure>
 
 <figure class="photo">

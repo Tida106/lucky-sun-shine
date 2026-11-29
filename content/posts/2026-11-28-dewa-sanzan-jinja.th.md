@@ -96,8 +96,8 @@ draft: true
 </figure>
 
 <figure class="photo">
-<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="สะพานสีแดงบนทางเดินสักการะภูเขาฮากุโระ">
-<figcaption>สะพานสีแดงชาดข้ามลำธารกลางทางเดินสักการะ สีแดงสดตัดกับสีเขียวเข้มของป่าอย่างโดดเด่น (ถ่ายเมื่อเดือนตุลาคม 2022) ภาพ: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="สะพานชินเคียวสีแดงชาดข้ามแม่น้ำฮาไรกาวะที่ภูเขาฮากุโระ">
+<figcaption>สะพานชินเคียวสีแดงชาดข้ามแม่น้ำฮาไรกาวะ ที่ก้นหุบเขาหลังจากเดินลงบันไดหินใต้ประตูซุยชินมง เลยสะพานไปคือเขตภูเขาศักดิ์สิทธิ์ (ถ่ายเมื่อเดือนตุลาคม 2022) ภาพ: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
 </figure>
 
 <figure class="photo">

@@ -96,8 +96,8 @@ Here is the flow if you walk.
 </figure>
 
 <figure class="photo">
-<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Red-lacquered bridge on the Mt. Haguro approach">
-<figcaption>A red-lacquered bridge crossing a mountain stream along the approach. The vivid red stands out against the deep green (photographed in October 2022). Photo: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The red-lacquered Shinkyo bridge over the Haraigawa River on Mt. Haguro">
+<figcaption>The red-lacquered Shinkyo bridge over the Haraigawa River, at the bottom of the stone steps below the Zuishinmon gate. Beyond it lies the sacred mountain (photographed in October 2022). Photo: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
 </figure>
 
 <figure class="photo">
