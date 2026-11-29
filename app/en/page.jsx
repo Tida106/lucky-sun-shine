@@ -433,7 +433,7 @@ export default function EnHomePage() {
       />
 
       {/* Troubleshooting Guides */}
-      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FFF3E6] [box-shadow:0_0_0_100vmax_#FFF3E6] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>Let's untangle those worries☀️</SunSpeechBubble>
         </div>
@@ -471,7 +471,7 @@ export default function EnHomePage() {
       </ScrollReveal>
 
       {/* Find by Purpose */}
-      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 pb-16">
+      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E8F3FB] [box-shadow:0_0_0_100vmax_#E8F3FB] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>Choose by the luck you want✨</SunSpeechBubble>
         </div>

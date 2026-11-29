@@ -6,6 +6,7 @@ import CategoryIcon from '@/components/CategoryIcon';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Sidebar from '@/components/Sidebar';
 import CategoryGuideNav from '@/components/CategoryGuideNav';
+import PurposeMiniNav from '@/components/PurposeMiniNav';
 import LoadMoreGrid from '@/components/LoadMoreGrid';
 import { categories, getCategory, categorySlugs } from '@/lib/categories';
 import { getPostsByCategory } from '@/lib/posts';
@@ -116,6 +117,8 @@ export default async function CategoryPage({ params }) {
               </div>
             </Link>
           )}
+
+          {slug === 'powerstones' && <PurposeMiniNav />}
 
           <CategoryGuideNav slug={slug} />
 

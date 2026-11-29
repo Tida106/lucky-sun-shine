@@ -437,7 +437,7 @@ export default function ZhTwHomePage() {
       />
 
       {/* Troubleshooting Guides */}
-      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-16">
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FFF3E6] [box-shadow:0_0_0_100vmax_#FFF3E6] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>一起解開煩惱吧☀️</SunSpeechBubble>
         </div>
@@ -475,7 +475,7 @@ export default function ZhTwHomePage() {
       </ScrollReveal>
 
       {/* Find by Purpose */}
-      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 pb-16">
+      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E8F3FB] [box-shadow:0_0_0_100vmax_#E8F3FB] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>依想要的運氣來挑選✨</SunSpeechBubble>
         </div>
