@@ -56,6 +56,11 @@ The shrine buildings burned in the wars of the Sengoku period, and for a long ti
 
 The most famous sight is the **Kamiiso Torii**, which stands on a rock by the shore, outside the shrine grounds. It is said to mark the spot where the deities descended, and many people are drawn by its mysterious look as waves wash around it.
 
+<figure class="photo">
+<img src="/images/posts/oarai-kamiiso-1200.webp" srcset="/images/posts/oarai-kamiiso-640.webp 640w, /images/posts/oarai-kamiiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="A stone torii standing on rocks in rough surf, with the horizon behind">
+<figcaption>The Kamiiso Torii standing on the rocks as waves crash around it, with the horizon behind. Photo: Saigen Jiro / Wikimedia Commons, public domain (resized)</figcaption>
+</figure>
+
 Things to know when you see it:
 
 - **The rock is forbidden to enter.** It is sacred ground, so please view it from the seawall or viewing areas.

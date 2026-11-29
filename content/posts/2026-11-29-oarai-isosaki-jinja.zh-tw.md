@@ -56,6 +56,11 @@ draft: true
 
 大洗磯前神社最有名的，是位於境內之外、立在海岸岩礁上的**神磯鳥居**。相傳是神明降臨之處，海浪沖刷下仍屹立的身影十分神祕，吸引許多人前來。
 
+<figure class="photo">
+<img src="/images/posts/oarai-kamiiso-1200.webp" srcset="/images/posts/oarai-kamiiso-640.webp 640w, /images/posts/oarai-kamiiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="立在浪濤拍打的岩礁上的石造鳥居，後方是海平線">
+<figcaption>立在巨浪拍打的岩礁上的「神磯鳥居」，後方是廣闊的海平線。 照片：Saigen Jiro／Wikimedia Commons，公有領域（已調整尺寸）</figcaption>
+</figure>
+
 欣賞時的重點如下：
 
 - **岩礁是禁止進入的「禁足地」。** 因為屬於神域，無法登上，請在堤防或展望處等指定地點欣賞。

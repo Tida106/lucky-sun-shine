@@ -56,6 +56,11 @@ draft: true
 
 大洗磯前神社でいちばん有名なのが、境内の外、海岸の岩礁に立つ **神磯の鳥居** です。ご祭神が降り立った場所と伝わり、荒波に洗われながら立つ姿が神秘的だと人気を集めています。
 
+<figure class="photo">
+<img src="/images/posts/oarai-kamiiso-1200.webp" srcset="/images/posts/oarai-kamiiso-640.webp 640w, /images/posts/oarai-kamiiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="荒波が打ち寄せる岩礁に立つ石の鳥居と、水平線の広がる海">
+<figcaption>荒波が打ち寄せる岩礁に立つ「神磯の鳥居」。背後には水平線が広がります。 写真：Saigen Jiro／Wikimedia Commons、パブリックドメイン（サイズ変更あり）</figcaption>
+</figure>
+
 見るときの大切なポイントは次のとおりです。
 
 - **岩礁は「禁足地」です。** 神域にあたるため、立ち入ることはできません。堤防や展望所など、決められた場所から眺めます。
