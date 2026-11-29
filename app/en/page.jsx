@@ -640,7 +640,7 @@ export default function EnHomePage() {
             <Link prefetch={false}
               key={pick.slug}
               href={`/en/blog/${pick.slug}/`}
-              className="group block rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 via-pink-50 to-amber-50 p-5 md:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-rose-400 transition-all duration-300 ease-out"
+              className="group block rounded-2xl border border-rose-200 bg-white p-5 md:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-rose-400 transition-all duration-300 ease-out"
             >
               <div className="text-[11px] font-bold tracking-widest text-rose-700">
                 {pick.label}
