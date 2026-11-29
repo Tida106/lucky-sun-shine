@@ -68,6 +68,11 @@ draft: true
 
 走訪三山的旅程被稱為「重生之旅」。江戶時代有「西有伊勢參拜，東有奧參」的說法，據說有許多人前來參拜。
 
+<figure class="photo">
+<img src="/images/posts/dewa-mountains-1200.webp" srcset="/images/posts/dewa-mountains-640.webp 640w, /images/posts/dewa-mountains-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="從山形自動車道遠眺的湯殿山、姥岳與月山">
+<figcaption>從山形自動車道遠眺的湯殿山、姥岳與月山山脈（2015年9月拍攝）。三山之中的月山與湯殿山，就位在這樣的深山之中。 照片：Koda6029／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-tw" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已調整尺寸）（以相同授權條款提供）</figcaption>
+</figure>
+
 ## <span id="benefit"></span>造訪的意義（相傳的庇佑）
 
 相傳的庇佑包括生意興隆、良緣、交通安全、家內平安、消災解厄、安產祈願、健康長壽等。這些是傳統上的介紹，並非保證效果。
@@ -84,6 +89,21 @@ draft: true
 4. **二之坂茶屋**：位於二之坂過後的休息處。許多人會在這裡吃名物力餅休息。
 5. **三神合祭殿**：山頂上茅草屋頂的大型社殿。屋頂厚度約2.1公尺，內部為全漆塗裝。三座山的神明一起供奉在此。
 6. **鏡池・鐘樓**：殿前的鏡池自古被視為神祕之池，受到信仰。東側的鐘樓與大鐘也值得一看。
+
+<figure class="photo">
+<img src="/images/posts/dewa-zuishinmon-1200.webp" srcset="/images/posts/dewa-zuishinmon-640.webp 640w, /images/posts/dewa-zuishinmon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黑山的隨神門">
+<figcaption>立在羽黑山入口的朱紅色隨神門。出羽三山的神域從這裡開始（2022年10月拍攝）。 照片：くろふね／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-tw" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黑山參道上的朱紅色橋">
+<figcaption>參道途中橫跨山間溪流的朱紅色橋。鮮豔的朱紅色在深綠之中格外醒目（2022年10月拍攝）。 照片：くろふね／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-tw" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-gojunto-1200.webp" srcset="/images/posts/dewa-gojunto-640.webp 640w, /images/posts/dewa-gojunto-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="羽黑山的國寶五重塔">
+<figcaption>被杉木巨樹環繞、高聳矗立的國寶五重塔。石板路筆直地通向塔前。 照片：Crown of Lenten rose／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/3.0/deed.zh-tw" rel="noopener" target="_blank">CC BY 3.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## <span id="omamori"></span>御朱印・御守與年度活動
 
@@ -124,6 +144,18 @@ draft: true
 - **出羽文化紀念館**：展示出羽三山的歷史與文化。登山前先參觀，據說更容易了解重點。
 - **宿坊的精進料理**：羽黑山周邊有可以在宿坊享用精進料理的地方。是能一併體驗山伏文化的難得機會。
 - **月山・湯殿山**：三山中的另外兩座。許多人會依時期與體力，另外安排一天。
+
+湯殿山神社本宮以立在山間的朱紅色大鳥居為標誌。
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-1200.webp" srcset="/images/posts/yudonosan-torii-640.webp 640w, /images/posts/yudonosan-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="855" loading="lazy" decoding="async" alt="湯殿山神社本宮的大鳥居">
+<figcaption>立在湯殿山神社本宮入口的朱紅色大鳥居，以群山為背景，姿態令人印象深刻（2016年8月拍攝）。 照片：Hiroaki Kaneko／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-tw" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已調整尺寸）（以相同授權條款提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-autumn-1200.webp" srcset="/images/posts/yudonosan-torii-autumn-640.webp 640w, /images/posts/yudonosan-torii-autumn-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="803" loading="lazy" decoding="async" alt="以紅葉山巒為背景的湯殿山大鳥居">
+<figcaption>以紅葉山巒為背景的湯殿山大鳥居，鳥居周圍排列著白色的奉納旗幟（2005年10月拍攝）。 照片：<a href="https://www.flickr.com/photos/hyougushi/60812400/" rel="noopener" target="_blank">Hideyuki KAMON</a>／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-tw" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）（以相同授權條款提供）</figcaption>
+</figure>
 
 ## <span id="stones"></span>推薦的天然石
 

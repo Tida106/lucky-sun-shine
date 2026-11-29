@@ -68,6 +68,11 @@ Each mountain is said to carry its own meaning:
 
 Visiting all three is called a "journey of rebirth." In the Edo period it was said, "Ise in the west, Oku-mairi in the east," and many people are said to have made the pilgrimage.
 
+<figure class="photo">
+<img src="/images/posts/dewa-mountains-1200.webp" srcset="/images/posts/dewa-mountains-640.webp 640w, /images/posts/dewa-mountains-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Mt. Yudono, Ubagatake and Mt. Gassan seen from the Yamagata Expressway">
+<figcaption>The peaks of Mt. Yudono, Ubagatake and Mt. Gassan, seen from the Yamagata Expressway (photographed in September 2015). Of the three mountains, Gassan and Yudono lie deep in terrain like this. Photo: Koda6029 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized) (shared under the same license)</figcaption>
+</figure>
+
 ## <span id="benefit"></span>What people visit for
 
 Blessings listed for the shrine include business prosperity, good relationships, traffic safety, family well-being, protection from misfortune, safe childbirth and long life. These are traditional introductions and not a promise of results.
@@ -84,6 +89,21 @@ Here is the flow if you walk.
 4. **Ninosaka tea house**: a rest stop just past the Second Slope. Many people stop for its famous chikara-mochi rice cakes.
 5. **Sanshin Gosaiden**: a large thatched-roof shrine hall at the summit. The roof is introduced as about 2.1 m thick, and the interior is fully lacquered. The deities of all three mountains are enshrined together.
 6. **Kagami-ike pond and the bell tower**: the pond in front of the hall has long been revered as a mysterious pond. The bell tower and great bell on the east side are also worth a look.
+
+<figure class="photo">
+<img src="/images/posts/dewa-zuishinmon-1200.webp" srcset="/images/posts/dewa-zuishinmon-640.webp 640w, /images/posts/dewa-zuishinmon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Zuishinmon gate on Mt. Haguro">
+<figcaption>The red-lacquered Zuishinmon gate at the entrance to Mt. Haguro. The sacred precinct of Dewa Sanzan begins here (photographed in October 2022). Photo: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Red-lacquered bridge on the Mt. Haguro approach">
+<figcaption>A red-lacquered bridge crossing a mountain stream along the approach. The vivid red stands out against the deep green (photographed in October 2022). Photo: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-gojunto-1200.webp" srcset="/images/posts/dewa-gojunto-640.webp 640w, /images/posts/dewa-gojunto-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="National Treasure five-storied pagoda on Mt. Haguro">
+<figcaption>The National Treasure five-storied pagoda rising among giant cedars. A stone-paved path leads straight to it. Photo: Crown of Lenten rose / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/deed.en" rel="noopener" target="_blank">CC BY 3.0</a> (resized)</figcaption>
+</figure>
 
 ## <span id="omamori"></span>Goshuin, charms and annual events
 
@@ -124,6 +144,18 @@ Parking is near the summit past the toll road, and spaces are said to be limited
 - **Ideha Cultural Museum**: exhibits the history and culture of Dewa Sanzan. Visiting before you climb is said to make the highlights easier to follow.
 - **Shojin ryori at a shukubo**: around Mt. Haguro, some temple lodgings serve shojin ryori (Buddhist vegetarian cuisine). It is known as a rare chance to taste yamabushi culture.
 - **Mt. Gassan and Mt. Yudono**: the other two mountains. Many people plan them for another day, according to season and stamina.
+
+Yudonosan Shrine Hongu is recognizable by its huge red-lacquered torii standing in the mountains.
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-1200.webp" srcset="/images/posts/yudonosan-torii-640.webp 640w, /images/posts/yudonosan-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="855" loading="lazy" decoding="async" alt="Great torii of Yudonosan Shrine Hongu">
+<figcaption>The red-lacquered great torii at the entrance to Yudonosan Shrine Hongu, standing against the mountains (photographed in August 2016). Photo: Hiroaki Kaneko / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized) (shared under the same license)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-autumn-1200.webp" srcset="/images/posts/yudonosan-torii-autumn-640.webp 640w, /images/posts/yudonosan-torii-autumn-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="803" loading="lazy" decoding="async" alt="Great torii of Yudonosan against autumn mountains">
+<figcaption>The great torii of Yudonosan against autumn-colored mountains, with white votive banners lined up around it (photographed in October 2005). Photo: <a href="https://www.flickr.com/photos/hyougushi/60812400/" rel="noopener" target="_blank">Hideyuki KAMON</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized) (shared under the same license)</figcaption>
+</figure>
 
 ## <span id="stones"></span>Recommended crystals
 

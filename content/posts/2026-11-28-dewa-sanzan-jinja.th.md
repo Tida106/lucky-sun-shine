@@ -68,6 +68,11 @@ draft: true
 
 การไหว้ครบทั้งสามภูเขาเรียกว่า "การเดินทางแห่งการเกิดใหม่" ในสมัยเอโดะมีคำกล่าวว่า "ทางตะวันตกคืออิเซะ ทางตะวันออกคือโอกุมาอิริ" และกล่าวกันว่ามีผู้คนมาแสวงบุญมากมาย
 
+<figure class="photo">
+<img src="/images/posts/dewa-mountains-1200.webp" srcset="/images/posts/dewa-mountains-640.webp 640w, /images/posts/dewa-mountains-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="ภูเขายูโดโนะ อุบากาทาเกะ และกัสซังที่มองจากทางด่วนยามางาตะ">
+<figcaption>แนวเขายูโดโนะ อุบากาทาเกะ และกัสซัง มองจากทางด่วนยามางาตะ (ถ่ายเมื่อเดือนกันยายน 2015) กัสซังและยูโดโนะซึ่งเป็นสองในสามภูเขา ตั้งอยู่ท่ามกลางภูเขาลึกเช่นนี้ ภาพ: Koda6029 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (ปรับขนาด) (เผยแพร่ภายใต้สัญญาอนุญาตเดียวกัน)</figcaption>
+</figure>
+
 ## <span id="benefit"></span>สิ่งที่คนมักมาขอพร
 
 พรที่กล่าวถึงของศาลเจ้า ได้แก่ กิจการเจริญรุ่งเรือง ความสัมพันธ์ที่ดี ความปลอดภัยในการเดินทาง ความสุขของครอบครัว ปัดเป่าเคราะห์ การคลอดบุตรปลอดภัย และอายุยืน นี่เป็นการแนะนำตามที่เล่าสืบกันมา ไม่ได้รับประกันผลลัพธ์
@@ -84,6 +89,21 @@ draft: true
 4. **ร้านชาโนะซากะ**: จุดพักหลังผ่านทางลาดที่สอง หลายคนแวะพักกินเมนูขึ้นชื่ออย่างชิการะโมจิ
 5. **ศาลาซันชินโงไซเด็น**: ศาลาหลังคามุงจากขนาดใหญ่บนยอดเขา หลังคาหนาราว 2.1 เมตร ภายในทาแล็กเกอร์ทั้งหลัง เป็นที่สถิตของเทพทั้งสามภูเขารวมกัน
 6. **สระคางามิอิเกะและหอระฆัง**: สระหน้าศาลาได้รับการเคารพมาแต่โบราณว่าเป็นสระลึกลับ หอระฆังและระฆังใหญ่ทางด้านตะวันออกก็น่าชม
+
+<figure class="photo">
+<img src="/images/posts/dewa-zuishinmon-1200.webp" srcset="/images/posts/dewa-zuishinmon-640.webp 640w, /images/posts/dewa-zuishinmon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="ประตูซุยชินมงที่ภูเขาฮากุโระ">
+<figcaption>ประตูซุยชินมงสีแดงชาดที่ทางเข้าภูเขาฮากุโระ เขตศักดิ์สิทธิ์ของเดวะซันซันเริ่มต้นที่นี่ (ถ่ายเมื่อเดือนตุลาคม 2022) ภาพ: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="สะพานสีแดงบนทางเดินสักการะภูเขาฮากุโระ">
+<figcaption>สะพานสีแดงชาดข้ามลำธารกลางทางเดินสักการะ สีแดงสดตัดกับสีเขียวเข้มของป่าอย่างโดดเด่น (ถ่ายเมื่อเดือนตุลาคม 2022) ภาพ: くろふね / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-gojunto-1200.webp" srcset="/images/posts/dewa-gojunto-640.webp 640w, /images/posts/dewa-gojunto-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="เจดีย์ห้าชั้นสมบัติของชาติที่ภูเขาฮากุโระ">
+<figcaption>เจดีย์ห้าชั้นสมบัติของชาติที่ตั้งตระหง่านท่ามกลางต้นซีดาร์ยักษ์ ทางเดินปูหินทอดตรงไปยังเจดีย์ ภาพ: Crown of Lenten rose / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/deed.en" rel="noopener" target="_blank">CC BY 3.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## <span id="omamori"></span>โกชูอิน เครื่องราง และงานประจำปี
 
@@ -124,6 +144,18 @@ draft: true
 - **พิพิธภัณฑ์วัฒนธรรมอิเดะ**: จัดแสดงประวัติศาสตร์และวัฒนธรรมของเดวะซันซัน กล่าวกันว่าแวะก่อนขึ้นจะช่วยให้เข้าใจจุดชมได้ง่ายขึ้น
 - **อาหารเจโชจินเรียวริที่ชูคุโบ**: รอบภูเขาฮากุโระมีที่พักของวัดที่ให้ลองอาหารเจแบบโชจินเรียวริ เป็นโอกาสหายากที่จะได้สัมผัสวัฒนธรรมยามาบุชิ
 - **ภูเขากัสซังและยูโดโนะ**: อีกสองภูเขา หลายคนวางแผนไปอีกวันตามช่วงเวลาและแรง
+
+ศาลเจ้ายูโดโนะซังฮงกูมีโทริอิใหญ่สีแดงชาดที่ตั้งอยู่กลางหุบเขาเป็นสัญลักษณ์
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-1200.webp" srcset="/images/posts/yudonosan-torii-640.webp 640w, /images/posts/yudonosan-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="855" loading="lazy" decoding="async" alt="โทริอิใหญ่ของศาลเจ้ายูโดโนะซังฮงกู">
+<figcaption>โทริอิใหญ่สีแดงชาดที่ทางเข้าศาลเจ้ายูโดโนะซังฮงกู ตั้งตระหง่านโดยมีภูเขาเป็นฉากหลัง (ถ่ายเมื่อเดือนสิงหาคม 2016) ภาพ: Hiroaki Kaneko / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (ปรับขนาด) (เผยแพร่ภายใต้สัญญาอนุญาตเดียวกัน)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-autumn-1200.webp" srcset="/images/posts/yudonosan-torii-autumn-640.webp 640w, /images/posts/yudonosan-torii-autumn-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="803" loading="lazy" decoding="async" alt="โทริอิใหญ่ยูโดโนะซังกับภูเขาใบไม้เปลี่ยนสี">
+<figcaption>โทริอิใหญ่ของยูโดโนะซังกับภูเขาใบไม้เปลี่ยนสี มีธงถวายสีขาวเรียงรายรอบโทริอิ (ถ่ายเมื่อเดือนตุลาคม 2005) ภาพ: <a href="https://www.flickr.com/photos/hyougushi/60812400/" rel="noopener" target="_blank">Hideyuki KAMON</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด) (เผยแพร่ภายใต้สัญญาอนุญาตเดียวกัน)</figcaption>
+</figure>
 
 ## <span id="stones"></span>หินพลังงานที่แนะนำ
 

@@ -68,6 +68,11 @@ draft: true
 
 三山をめぐる旅は「生まれ変わりの旅」と呼ばれ、江戸時代には「西の伊勢参り、東の奥参り」と言われるほど、多くの人が訪れたとされています。
 
+<figure class="photo">
+<img src="/images/posts/dewa-mountains-1200.webp" srcset="/images/posts/dewa-mountains-640.webp 640w, /images/posts/dewa-mountains-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="山形自動車道から望む湯殿山・姥ヶ岳・月山">
+<figcaption>山形自動車道から望む、湯殿山・姥ヶ岳・月山の山並み（2015年9月撮影）。三山のうち月山と湯殿山は、このような深い山の中にあります。 写真：Koda6029／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
 ## <span id="benefit"></span>訪れて得られるもの（ご利益とされること）
 
 ご利益としては、商売繁盛・縁結び・交通安全・家内安全・厄除け・安産祈願・健康長寿などがあげられています。ただし、これは「そうされている」という紹介で、効果を約束するものではありません。
@@ -84,6 +89,21 @@ draft: true
 4. **二の坂茶屋**：二の坂を過ぎたあたりにある休憩どころです。名物の力餅で、ひと休みする方が多いとされています。
 5. **三神合祭殿**：山頂にある、茅葺き屋根の大きな社殿です。屋根の厚さは約2.1mと紹介され、内部は総漆塗りです。出羽三山の神様がまとめて祀られています。
 6. **鏡池・鐘楼**：社殿の前にある鏡池は、古くから神秘の池として信仰を集めてきました。東側の鐘楼と大鐘も、見どころです。
+
+<figure class="photo">
+<img src="/images/posts/dewa-zuishinmon-1200.webp" srcset="/images/posts/dewa-zuishinmon-640.webp 640w, /images/posts/dewa-zuishinmon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黒山の随神門">
+<figcaption>羽黒山の入口に立つ朱塗りの随神門。ここから出羽三山の神域が始まります（2022年10月撮影）。 写真：くろふね／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-bridge-1200.webp" srcset="/images/posts/dewa-bridge-640.webp 640w, /images/posts/dewa-bridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="羽黒山の参道に架かる朱塗りの橋">
+<figcaption>参道の途中で渓流に架かる朱塗りの橋。深い緑の中で、鮮やかな朱色が映えます（2022年10月撮影）。 写真：くろふね／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/dewa-gojunto-1200.webp" srcset="/images/posts/dewa-gojunto-640.webp 640w, /images/posts/dewa-gojunto-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="羽黒山の国宝・五重塔">
+<figcaption>杉の巨木に囲まれてそびえる国宝・五重塔。石畳の道がまっすぐ塔へとのびています。 写真：Crown of Lenten rose／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" rel="noopener" target="_blank">CC BY 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="omamori"></span>御朱印・お守りと年間行事
 
@@ -124,6 +144,18 @@ draft: true
 - **いでは文化記念館**：出羽三山の歴史や文化を展示しています。登る前に立ち寄ると、見どころが分かりやすくなるとされています。
 - **宿坊の精進料理**：羽黒山の周辺には、宿坊で精進料理をいただける場所があります。山伏の文化と一緒に味わえる、貴重な体験として知られています。
 - **月山・湯殿山**：三山の残り2つです。時期や体力に合わせて、別の日に計画する方も多いです。
+
+湯殿山神社本宮は、山あいに立つ朱塗りの大鳥居が目印です。
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-1200.webp" srcset="/images/posts/yudonosan-torii-640.webp 640w, /images/posts/yudonosan-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="855" loading="lazy" decoding="async" alt="湯殿山神社本宮の大鳥居">
+<figcaption>湯殿山神社本宮の入口に立つ、朱塗りの大鳥居。山を背にした大きな姿が印象的です（2016年8月撮影）。 写真：Hiroaki Kaneko／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/yudonosan-torii-autumn-1200.webp" srcset="/images/posts/yudonosan-torii-autumn-640.webp 640w, /images/posts/yudonosan-torii-autumn-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="803" loading="lazy" decoding="async" alt="紅葉の山を背にした湯殿山の大鳥居">
+<figcaption>紅葉の山を背に立つ湯殿山の大鳥居。鳥居の周りには、白い奉納のぼりが並んでいます（2005年10月撮影）。 写真：<a href="https://www.flickr.com/photos/hyougushi/60812400/" rel="noopener" target="_blank">Hideyuki KAMON</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
 
 ## <span id="stones"></span>おすすめのパワーストーン
 
