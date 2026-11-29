@@ -621,7 +621,7 @@ export default function EnHomePage() {
       </ScrollReveal>
 
       {/* Gift Guide */}
-      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FDEEF2] [box-shadow:0_0_0_100vmax_#FDEEF2] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>Gifts for your loved ones🎁</SunSpeechBubble>
         </div>

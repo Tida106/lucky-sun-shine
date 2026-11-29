@@ -625,7 +625,7 @@ export default function ZhTwHomePage() {
       </ScrollReveal>
 
       {/* Gift Guide */}
-      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FDEEF2] [box-shadow:0_0_0_100vmax_#FDEEF2] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>送給重要的人🎁</SunSpeechBubble>
         </div>
