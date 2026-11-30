@@ -40,6 +40,11 @@ draft: true
 | 拝観時間 | 境内は自由（授与所・ご祈祷受付は時間が限られます） |
 | アクセス | JR鹿島線・鹿島臨海鉄道「鹿島神宮駅」から徒歩約10分 |
 
+<figure class="photo">
+<img src="/images/posts/kashima-torii-1200.webp" srcset="/images/posts/kashima-torii-640.webp 640w, /images/posts/kashima-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="社号標が立つ木の大きな鳥居">
+<figcaption>「鹿島神宮」と刻まれた社号標が立つ、木の大きな鳥居。両脇の石灯籠と緑の木立が、参道の雰囲気をつくります。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_13.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ## <span id="history"></span>歴史と由緒
 
 鹿島神宮は、**伊勢神宮・香取神宮と並び、平安時代の『延喜式』で「神宮」の名を持つ数少ない神社** の一つです。御祭神の武甕槌大神は、国譲り神話で出雲に赴き、大国主神との交渉を進めた神とされ、**「日本建国の功神」「武道の神」** として崇敬されてきました。
@@ -47,6 +52,11 @@ draft: true
 奈良の **春日大社** を創建する際には、御分霊を鹿の背に乗せて奈良へ遷したという伝承があり、鹿は鹿島の神使、春日の神使として大切にされています。鎌倉時代以降は、**源頼朝や徳川家康など武将たちの崇敬** を受けました。現在の本殿・拝殿などは、1619年に徳川秀忠が奉納したものと伝えられ、国の重要文化財に指定されています。
 
 > 出典: 鹿島神宮公式資料、各種観光・歴史資料。
+
+<figure class="photo">
+<img src="/images/posts/kashima-haiden-1200.webp" srcset="/images/posts/kashima-haiden-640.webp 640w, /images/posts/kashima-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="788" loading="lazy" decoding="async" alt="石の鳥居の奥の拝殿">
+<figcaption>石の鳥居の奥に建つ拝殿。深い緑の木々に囲まれ、正面には紋の入った白い幕が掛かります。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima-jingu_haiden-1.jpg" rel="noopener" target="_blank">Saigen Jiro</a>／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="benefit"></span>ご利益
 
@@ -67,12 +77,28 @@ draft: true
 - **奥宮**：1605年に徳川家康が奉納した旧本殿を移したもの。森に囲まれた静かな社です
 - **奥参道**：樹叢（鹿島の森）の中を歩く参道で、茨城県の天然記念物に指定されています
 - **御手洗池**：古くから禊の場とされてきた清らかな池です
+- **西の一の鳥居**：湖の水面に朱色の鳥居が立つ景観で知られます
+
+<figure class="photo">
+<img src="/images/posts/kashima-romon-1200.webp" srcset="/images/posts/kashima-romon-640.webp 640w, /images/posts/kashima-romon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="朱塗りの楼門">
+<figcaption>朱塗りの楼門。扁額には「鹿島神宮」の文字があり、門の奥へ参道が続きます。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_05.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-okumiya-800.webp" srcset="/images/posts/kashima-okumiya-640.webp 640w, /images/posts/kashima-okumiya-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="木立の中の奥宮">
+<figcaption>木立の中にひっそりと建つ奥宮。厚みのある屋根と、周囲の木々が静かな空気をつくります。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashimajingu_okumiya.jpg" rel="noopener" target="_blank">Mikahosi</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（同じライセンスで提供）（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="kanameishi"></span>要石と鹿の信仰
 
 **要石（かなめいし）** は、**地中深くまで続くとされる石** で、地震を起こす大ナマズを押さえているという伝承で知られます。水戸藩の徳川光圀が7日7晩掘らせても、全貌が見えなかったと伝えられています。
 
 **鹿園** では、神使である鹿を間近に見られます。奈良の春日大社の鹿の起源が鹿島の神鹿に由来するとされ、サッカーJリーグの鹿島アントラーズの名も、この鹿に由来するといわれます。
+
+<figure class="photo">
+<img src="/images/posts/kashima-sazare-1200.webp" srcset="/images/posts/kashima-sazare-640.webp 640w, /images/posts/kashima-sazare-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="886" loading="lazy" decoding="async" alt="しめ縄が掛かるさざれ石">
+<figcaption>柵に囲まれたさざれ石。しめ縄と紙垂が掛けられ、背後には深い木立が広がります。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_sazareishi_-_sept_22_2015.jpg" rel="noopener" target="_blank">Nesnad</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（同じライセンスで提供）（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="point"></span>参拝のポイント
 
@@ -81,6 +107,16 @@ draft: true
 - **服装と靴**：奥参道は森の中の砂利や土の道です。歩きやすい靴で
 - **時期**：正月や、1月の白馬祭など、年間を通して多くの行事があります
 - **お守り**：勝負運に関わる授与品もあります。内容は公式の案内で確認してください
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi1-1200.webp" srcset="/images/posts/kashima-nishi1-640.webp 640w, /images/posts/kashima-nishi1-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="湖の水面に立つ朱色の鳥居">
+<figcaption>湖の水面に立つ朱色の「西の一の鳥居」。穏やかな水面に、鳥居の姿が映り込みます。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_31.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi2-1200.webp" srcset="/images/posts/kashima-nishi2-640.webp 640w, /images/posts/kashima-nishi2-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="正面から見た朱色の鳥居">
+<figcaption>正面から見た「西の一の鳥居」。青空と静かな水面を背景に、朱色の柱が際立ちます。 写真：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_30.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## <span id="access"></span>アクセス
 

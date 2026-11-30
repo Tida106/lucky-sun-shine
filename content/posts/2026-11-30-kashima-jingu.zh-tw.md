@@ -29,11 +29,21 @@ draft: true
 | 參拜時間 | 境內可自由參拜（授與所與祈禱受理有時間限制） |
 | 交通 | 從鹿島神宮站（JR鹿島線、鹿島臨海鐵道）步行約10分鐘 |
 
+<figure class="photo">
+<img src="/images/posts/kashima-torii-1200.webp" srcset="/images/posts/kashima-torii-640.webp 640w, /images/posts/kashima-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="社號標旁的木造大鳥居">
+<figcaption>刻有「鹿島神宮」的社號標旁，矗立著木造大鳥居。兩側的石燈籠與綠樹，營造出參道的氣氛。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_13.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 ## 歷史與由來
 
 鹿島神宮是平安時代《延喜式》中，**與伊勢神宮、香取神宮並列**、被稱為「神宮」的少數神社之一。武甕槌大神相傳在讓國神話中前往出雲，與大國主神談判，被奉為 **建國功臣與武道之神**。
 
 據傳創建奈良的春日大社時，神靈是由鹿背負而遷往奈良，因此鹿在兩處神社都被視為神使。鎌倉時代以後，**源賴朝、德川家康** 等武將也都崇敬此地。現存本殿等建築相傳為德川秀忠於1619年奉獻，被指定為重要文化財。
+
+<figure class="photo">
+<img src="/images/posts/kashima-haiden-1200.webp" srcset="/images/posts/kashima-haiden-640.webp 640w, /images/posts/kashima-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="788" loading="lazy" decoding="async" alt="石鳥居後方的拜殿">
+<figcaption>石鳥居後方的拜殿，被深綠的樹木環繞，正面掛著繪有家紋的白色布幕。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima-jingu_haiden-1.jpg" rel="noopener" target="_blank">Saigen Jiro</a>／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh_TW" rel="noopener" target="_blank">CC0 1.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## 神明庇佑
 
@@ -54,12 +64,28 @@ draft: true
 - **奧宮**：1605年德川家康奉獻的舊本殿，坐落於寧靜的森林中
 - **奧參道**：穿越鹿島之森的參道，為茨城縣天然紀念物
 - **御手洗池**：自古作為淨身之處的清澈水池
+- **西之一之鳥居**：以朱紅色鳥居矗立於湖水中的景觀聞名
+
+<figure class="photo">
+<img src="/images/posts/kashima-romon-1200.webp" srcset="/images/posts/kashima-romon-640.webp 640w, /images/posts/kashima-romon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="朱紅色的樓門">
+<figcaption>朱漆的樓門。匾額上寫著「鹿島神宮」，門後的參道繼續延伸。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_05.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-okumiya-800.webp" srcset="/images/posts/kashima-okumiya-640.webp 640w, /images/posts/kashima-okumiya-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="樹林中的奧宮">
+<figcaption>靜靜坐落於樹林中的奧宮。厚實的屋頂與周圍樹木，營造出寧靜的氣息。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashimajingu_okumiya.jpg" rel="noopener" target="_blank">Mikahosi</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 3.0</a>（以相同授權條款提供）（已調整尺寸）</figcaption>
+</figure>
 
 ## 要石與神鹿
 
 **要石** 相傳深入地底，壓制著會引發地震的大鯰魚。據說水戶藩的德川光圀曾命人連挖七天七夜，仍看不到石頭的全貌。
 
 在 **鹿園** 可以近距離看到神使鹿。據說奈良春日大社的鹿源自鹿島的神鹿，日本職業足球隊鹿島鹿角的名稱也來自於此。
+
+<figure class="photo">
+<img src="/images/posts/kashima-sazare-1200.webp" srcset="/images/posts/kashima-sazare-640.webp 640w, /images/posts/kashima-sazare-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="886" loading="lazy" decoding="async" alt="掛著注連繩的細石">
+<figcaption>圍著柵欄的細石（さざれ石），掛著注連繩與紙垂，背後是茂密的樹林。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_sazareishi_-_sept_22_2015.jpg" rel="noopener" target="_blank">Nesnad</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>（以相同授權條款提供）（已調整尺寸）</figcaption>
+</figure>
 
 ## 參拜重點
 
@@ -68,6 +94,16 @@ draft: true
 - **鞋子**：奧參道是森林中的碎石與泥土路，建議穿好走的鞋
 - **時期**：全年有許多活動，例如1月7日的白馬祭
 - **御守**：請至官方資訊確認授與品項
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi1-1200.webp" srcset="/images/posts/kashima-nishi1-640.webp 640w, /images/posts/kashima-nishi1-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="矗立在湖水中的朱紅色鳥居">
+<figcaption>矗立在湖水中的朱紅色「西之一之鳥居」，倒影映在平靜的水面上。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_31.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi2-1200.webp" srcset="/images/posts/kashima-nishi2-640.webp 640w, /images/posts/kashima-nishi2-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="正面所見的朱紅色鳥居">
+<figcaption>正面所見的「西之一之鳥居」，朱紅色的柱子在藍天與靜謐水面的襯托下格外醒目。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_30.jpg" rel="noopener" target="_blank">Σ64</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## 交通
 

@@ -29,11 +29,21 @@ draft: true
 | เวลาเปิด | เข้าชมบริเวณศาลเจ้าได้อย่างอิสระ (ที่รับเครื่องรางและพิธีขอพรมีเวลาจำกัด) |
 | การเดินทาง | เดินจากสถานีคาชิมะจิงงู (สาย JR คาชิมะ / รถไฟคาชิมะรินไค) ประมาณ 10 นาที |
 
+<figure class="photo">
+<img src="/images/posts/kashima-torii-1200.webp" srcset="/images/posts/kashima-torii-640.webp 640w, /images/posts/kashima-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="โทริอิไม้ใหญ่ข้างป้ายชื่อศาลเจ้า">
+<figcaption>โทริอิไม้ใหญ่ข้างป้ายหินที่สลักชื่อ "ศาลเจ้าคาชิมะ" โคมหินสองข้างและแมกไม้เขียวสร้างบรรยากาศให้ทางเดิน ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_13.jpg" rel="noopener" target="_blank">Σ64</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ## ประวัติและที่มา
 
 ศาลเจ้าคาชิมะเป็นหนึ่งในไม่กี่แห่งที่ถูกเรียกว่า **"จิงงู" ใน "เอนงิชิกิ" สมัยเฮอัน ร่วมกับศาลเจ้าอิเสะและศาลเจ้าคาโตริ** เทพทาเคมิคาซึจิเล่าว่าเดินทางไปอิซุโมะในตำนานการยกแผ่นดินเพื่อเจรจากับเทพโอคุนินูชิ และได้รับการเคารพเป็น **ผู้มีคุณูปการต่อการสร้างชาติและเทพแห่งยุทธวิถี**
 
 เล่ากันว่าเมื่อก่อตั้งศาลเจ้าคาซุกะไทฉะที่นารา วิญญาณของเทพถูกอัญเชิญไปบนหลังกวาง กวางจึงเป็นผู้สื่อสารของเทพทั้งสองศาลเจ้า ตั้งแต่สมัยคามาคุระ เหล่านักรบอย่าง **มินาโมโตะ โนะ โยริโตโมะ และโทกุงาวะ อิเอยาสึ** ก็ศรัทธาที่นี่ อาคารหลักปัจจุบันเล่าว่าโทกุงาวะ ฮิเดตาดะถวายในปี 1619 และเป็นทรัพย์สินทางวัฒนธรรมสำคัญ
+
+<figure class="photo">
+<img src="/images/posts/kashima-haiden-1200.webp" srcset="/images/posts/kashima-haiden-640.webp 640w, /images/posts/kashima-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="788" loading="lazy" decoding="async" alt="ศาลาไหว้หลังโทริอิหิน">
+<figcaption>ศาลาไหว้หลังโทริอิหิน ล้อมรอบด้วยต้นไม้เขียวเข้ม ด้านหน้าแขวนม่านสีขาวที่มีตราประจำศาลเจ้า ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima-jingu_haiden-1.jpg" rel="noopener" target="_blank">Saigen Jiro</a> / Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.th" rel="noopener" target="_blank">CC0 1.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## พรที่เชื่อกัน
 
@@ -54,12 +64,28 @@ draft: true
 - **โอกุมิยะ**: อาคารหลักเดิมที่โทกุงาวะ อิเอยาสึถวายในปี 1605 ตั้งอยู่ในป่าอันเงียบสงบ
 - **ทางเดินด้านใน**: ทางผ่านป่าคาชิมะ ซึ่งเป็นอนุสรณ์ธรรมชาติของจังหวัด
 - **สระมิตะราชิ**: สระน้ำใสที่ใช้ชำระกายมาแต่โบราณ
+- **โทริอิแรกด้านตะวันตก**: ขึ้นชื่อเรื่องภาพโทริอิสีแดงชาดที่ตั้งอยู่กลางน้ำในทะเลสาบ
+
+<figure class="photo">
+<img src="/images/posts/kashima-romon-1200.webp" srcset="/images/posts/kashima-romon-640.webp 640w, /images/posts/kashima-romon-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="ประตูหอคอยสีแดงชาด">
+<figcaption>ประตูหอคอยสีแดงชาด ป้ายชื่อเขียนว่า "ศาลเจ้าคาชิมะ" และทางเดินต่อไปหลังประตู ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_05.jpg" rel="noopener" target="_blank">Σ64</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-okumiya-800.webp" srcset="/images/posts/kashima-okumiya-640.webp 640w, /images/posts/kashima-okumiya-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="โอกุมิยะท่ามกลางแมกไม้">
+<figcaption>โอกุมิยะที่ตั้งอยู่เงียบ ๆ ท่ามกลางแมกไม้ หลังคาหนาและต้นไม้รอบข้างสร้างบรรยากาศสงบ ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashimajingu_okumiya.jpg" rel="noopener" target="_blank">Mikahosi</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.th" rel="noopener" target="_blank">CC BY-SA 3.0</a> (เผยแพร่ภายใต้ใบอนุญาตเดียวกัน) (ปรับขนาด)</figcaption>
+</figure>
 
 ## หินคานาเมะอิชิและกวางศักดิ์สิทธิ์
 
 **คานาเมะอิชิ** เล่าว่าหยั่งลึกลงใต้ดินและกดปลาดุกยักษ์ที่ทำให้เกิดแผ่นดินไหวไว้ เล่ากันว่าโทกุงาวะ มิทสึคุนิให้ขุดเจ็ดวันเจ็ดคืนก็ยังไม่เห็นก้นหิน
 
 ที่ **สวนกวาง** ดูกวางผู้สื่อสารของเทพได้ใกล้ ๆ เล่ากันว่ากวางของศาลเจ้าคาซุกะมีต้นกำเนิดจากกวางของคาชิมะ และชื่อสโมสรฟุตบอลคาชิมะ แอนต์เลอร์สก็มาจากกวางนี้
+
+<figure class="photo">
+<img src="/images/posts/kashima-sazare-1200.webp" srcset="/images/posts/kashima-sazare-640.webp 640w, /images/posts/kashima-sazare-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="886" loading="lazy" decoding="async" alt="หินซาซาเรอิชิที่พันเชือกชิเมนาวะ">
+<figcaption>หินซาซาเรอิชิที่ล้อมด้วยรั้ว แขวนเชือกชิเมนาวะและกระดาษชิเดะ มีป่าไม้หนาแน่นเป็นฉากหลัง ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_sazareishi_-_sept_22_2015.jpg" rel="noopener" target="_blank">Nesnad</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.th" rel="noopener" target="_blank">CC BY-SA 4.0</a> (เผยแพร่ภายใต้ใบอนุญาตเดียวกัน) (ปรับขนาด)</figcaption>
+</figure>
 
 ## เคล็ดลับการไหว้
 
@@ -68,6 +94,16 @@ draft: true
 - **รองเท้า**: ทางด้านในเป็นกรวดและดินในป่า ควรสวมรองเท้าที่เดินสบาย
 - **ช่วงเวลา**: มีงานตลอดปี เช่น เทศกาลม้าขาววันที่ 7 มกราคม
 - **เครื่องราง**: ตรวจสอบรายการจากข้อมูลทางการของศาลเจ้า
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi1-1200.webp" srcset="/images/posts/kashima-nishi1-640.webp 640w, /images/posts/kashima-nishi1-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="โทริอิสีแดงชาดกลางน้ำในทะเลสาบ">
+<figcaption>"โทริอิแรกด้านตะวันตก" สีแดงชาดที่ตั้งอยู่กลางน้ำในทะเลสาบ เงาสะท้อนบนผิวน้ำสงบ ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_31.jpg" rel="noopener" target="_blank">Σ64</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/kashima-nishi2-1200.webp" srcset="/images/posts/kashima-nishi2-640.webp 640w, /images/posts/kashima-nishi2-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="โทริอิสีแดงชาดมองจากด้านหน้า">
+<figcaption>"โทริอิแรกด้านตะวันตก" มองจากด้านหน้า เสาสีแดงชาดโดดเด่นกับท้องฟ้าสีฟ้าและผิวน้ำเงียบสงบ ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kashima_Shrine_30.jpg" rel="noopener" target="_blank">Σ64</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## การเดินทาง
 
