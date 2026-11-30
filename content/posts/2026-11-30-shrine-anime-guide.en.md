@@ -79,10 +79,71 @@ Rather than a literal pilgrimage site, we recommend enjoying it as **a place tha
 
 **Omi Jingu** (Otsu, Shiga) is the shrine that appears in *Chihayafuru*, the series about competitive karuta. It enshrines Emperor Tenji and was founded in 1940. Because Emperor Tenji is credited with the opening poem of the Ogura Hyakunin Isshu, the shrine is known as the **home of karuta**, and the annual title matches for the top men's and women's players are held here.
 
-The grounds also hold the Clock Museum, linked to the tradition that Emperor Tenji built Japan's first water clock (rokoku). The vermilion tower gate and the quiet foot of the hills on the west shore of Lake Biwa give the place a calm atmosphere.
+The grounds also hold the Clock Museum, linked to the tradition that Emperor Tenji built Japan's first water clock (rokoku). The shrine stands at the quiet foot of the hills on the west shore of Lake Biwa.
+
+<figure class="photo">
+<img src="/images/posts/omijingu-stairs-1200.webp" srcset="/images/posts/omijingu-stairs-640.webp 640w, /images/posts/omijingu-stairs-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="The stone steps and vermilion tower gate of Omi Jingu">
+<figcaption>A long flight of stone steps rises through green trees to the vermilion tower gate, with stone lanterns on both sides. Photo: Higa4 / Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener" target="_blank">CC0 1.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-below-1200.webp" srcset="/images/posts/omijingu-gate-below-640.webp 640w, /images/posts/omijingu-gate-below-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="757" loading="lazy" decoding="async" alt="The tower gate of Omi Jingu seen from below">
+<figcaption>The tower gate seen from the foot of the steps. Curtains with a flower crest hang along the eaves. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-front-1200.webp" srcset="/images/posts/omijingu-gate-front-640.webp 640w, /images/posts/omijingu-gate-front-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="935" loading="lazy" decoding="async" alt="The front of the tower gate at Omi Jingu">
+<figcaption>The gate seen head-on. Its vermilion, white and yellow fittings stand out against the green behind. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+Climb the steps and you reach the vermilion tower gate. Beyond it, the main hall at the heart of the grounds comes into view.
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-frame-1200.webp" srcset="/images/posts/omijingu-gate-frame-640.webp 640w, /images/posts/omijingu-gate-frame-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="The shrine hall seen through the vermilion pillars of the tower gate">
+<figcaption>Looking through the vermilion pillars of the tower gate toward the hall at the top of the steps. Photo: 663highland / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.5/deed.en" rel="noopener" target="_blank">CC BY 2.5</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-shaden-1200.webp" srcset="/images/posts/omijingu-shaden-640.webp 640w, /images/posts/omijingu-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="877" loading="lazy" decoding="async" alt="The main hall at Omi Jingu">
+<figcaption>The hall beyond the tower gate. Its broad curved roof and the graceful central gable catch the eye. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-miko-1200.webp" srcset="/images/posts/omijingu-miko-640.webp 640w, /images/posts/omijingu-miko-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="Two shrine maidens walking toward the hall at Omi Jingu">
+<figcaption>Two shrine maidens walk the paved approach toward the hall. Their vermilion hakama stand out against the greens and grays. Photo: 663highland / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.5/deed.en" rel="noopener" target="_blank">CC BY 2.5</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-shaden-porch-1200.webp" srcset="/images/posts/omijingu-shaden-porch-640.webp 640w, /images/posts/omijingu-shaden-porch-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The hall at Omi Jingu seen from under a roof">
+<figcaption>From under the roof in front of the hall, the open-doored hall sits quietly beyond the stone steps. Photo: 663highland / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.5/deed.en" rel="noopener" target="_blank">CC BY 2.5</a> (resized)</figcaption>
+</figure>
+
+Around the hall, vermilion walkways and a small shrine deep among the trees continue.
+
+<figure class="photo">
+<img src="/images/posts/omijingu-corridor-curve-1200.webp" srcset="/images/posts/omijingu-corridor-curve-640.webp 640w, /images/posts/omijingu-corridor-curve-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="892" loading="lazy" decoding="async" alt="A vermilion covered walkway at Omi Jingu">
+<figcaption>A vermilion covered walkway follows the slope, alongside cedar trees and a moss-covered stone wall. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-corridor-door-1200.webp" srcset="/images/posts/omijingu-corridor-door-640.webp 640w, /images/posts/omijingu-corridor-door-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="945" loading="lazy" decoding="async" alt="A vermilion walkway seen through an open door at Omi Jingu">
+<figcaption>A row of vermilion pillars seen through an open door. A sign points the way to the prayer waiting room. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-small-shrine-1200.webp" srcset="/images/posts/omijingu-small-shrine-640.webp 640w, /images/posts/omijingu-small-shrine-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="890" loading="lazy" decoding="async" alt="A small shrine in the grounds of Omi Jingu">
+<figcaption>A small shrine stands quietly among the trees. Gold fittings shine on its doors, and a komainu guards its side. Photo: Zairon / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
+</figure>
+
+The grounds also show exhibits about time.
+
+<figure class="photo">
+<img src="/images/posts/omijingu-hidokei-1200.webp" srcset="/images/posts/omijingu-hidokei-640.webp 640w, /images/posts/omijingu-hidokei-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="The dragon-shaped ancient fire clock at Omi Jingu">
+<figcaption>The dragon-shaped "fire clock." In the grounds that hold the Clock Museum, it recalls Emperor Tenji's link with time. Photo: KENPEI / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
 
 - **Address**: 1-1 Jingu-cho, Otsu, Shiga
-- **Highlights**: The vermilion tower gate and shrine buildings, the Clock Museum, and Omi Kangakukan, where karuta tournaments are held
+- **Highlights**: The stone steps and vermilion tower gate, the main hall, the vermilion walkways, the dragon-shaped fire clock, the Clock Museum, and Omi Kangakukan, where karuta tournaments are held
 - **Benefits**: Worshipped as a god of good fortune, industry, culture and learning
 - **Access**: About 10 minutes on foot from Keihan Ishiyama-Sakamoto Line "Omijingu-mae Station"
 - **Good to know**: The Omi Jingu Karuta Festival, held around January each year, includes the title matches (viewing may require advance registration)

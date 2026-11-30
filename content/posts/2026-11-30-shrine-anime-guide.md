@@ -79,10 +79,71 @@ cardImage: "/images/cards/shrine-anime-guide-wide.webp"
 
 **近江神宮**（滋賀県大津市）は、競技かるたを題材にした作品『ちはやふる』に登場する神社です。天智天皇を祀り、1940年に創建されました。天智天皇は小倉百人一首の巻頭の歌の作者とされることから、**かるたの聖地** として知られ、競技かるたの名人位・クイーン位決定戦も毎年ここで開かれます。
 
-境内には、天智天皇が日本で初めて水時計（漏刻）をつくったことにちなむ時計館宝物館もあります。朱塗りの楼門から続く境内は、琵琶湖の西岸にある静かな山裾の空気を感じられる場所です。
+境内には、天智天皇が日本で初めて水時計（漏刻）をつくったことにちなむ時計館宝物館もあります。琵琶湖の西岸、静かな山裾に立つ神社です。
+
+<figure class="photo">
+<img src="/images/posts/omijingu-stairs-1200.webp" srcset="/images/posts/omijingu-stairs-640.webp 640w, /images/posts/omijingu-stairs-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="近江神宮の石段と朱塗りの楼門">
+<figcaption>緑の木々に包まれた石段の先に、朱塗りの楼門がそびえます。両脇には石灯籠が並びます。 写真：Higa4／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-below-1200.webp" srcset="/images/posts/omijingu-gate-below-640.webp 640w, /images/posts/omijingu-gate-below-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="757" loading="lazy" decoding="async" alt="石段の下から見上げた近江神宮の楼門">
+<figcaption>石段の下から見上げた楼門。花の紋をあしらった幕が、軒下に並んでいます。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-front-1200.webp" srcset="/images/posts/omijingu-gate-front-640.webp 640w, /images/posts/omijingu-gate-front-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="935" loading="lazy" decoding="async" alt="近江神宮の楼門の正面">
+<figcaption>正面から見た楼門。朱と白、黄の飾り金具の鮮やかな色合いが、背後の緑によく映えます。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+石段をのぼると、朱塗りの楼門に出ます。門をくぐると、境内の中心の社殿が見えてきます。
+
+<figure class="photo">
+<img src="/images/posts/omijingu-gate-frame-1200.webp" srcset="/images/posts/omijingu-gate-frame-640.webp 640w, /images/posts/omijingu-gate-frame-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="楼門の朱塗りの柱ごしに見える近江神宮の社殿">
+<figcaption>楼門の朱塗りの柱ごしに、石段の上の社殿を望みます。 写真：663highland／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.5/deed.ja" rel="noopener" target="_blank">CC BY 2.5</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-shaden-1200.webp" srcset="/images/posts/omijingu-shaden-640.webp 640w, /images/posts/omijingu-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="877" loading="lazy" decoding="async" alt="近江神宮の社殿">
+<figcaption>楼門の奥にそびえる社殿。大きく反った屋根と、中央の曲線を描く唐破風が目を引きます。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-miko-1200.webp" srcset="/images/posts/omijingu-miko-640.webp 640w, /images/posts/omijingu-miko-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="社殿へ向かう巫女と近江神宮の境内">
+<figcaption>石畳の参道を、社殿へ向かう二人の巫女。朱色の袴が、緑と石の色の中でひときわ映えます。 写真：663highland／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.5/deed.ja" rel="noopener" target="_blank">CC BY 2.5</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-shaden-porch-1200.webp" srcset="/images/posts/omijingu-shaden-porch-640.webp 640w, /images/posts/omijingu-shaden-porch-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="屋根の下から望む近江神宮の社殿">
+<figcaption>拝殿の手前の屋根の下から、社殿を正面に望みます。石段の奥に、扉を開けた社殿が静かに構えています。 写真：663highland／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.5/deed.ja" rel="noopener" target="_blank">CC BY 2.5</a>（サイズ変更あり）</figcaption>
+</figure>
+
+社殿のまわりには、朱塗りの廊下や、木立の奥の小さな社も続きます。
+
+<figure class="photo">
+<img src="/images/posts/omijingu-corridor-curve-1200.webp" srcset="/images/posts/omijingu-corridor-curve-640.webp 640w, /images/posts/omijingu-corridor-curve-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="892" loading="lazy" decoding="async" alt="近江神宮の朱塗りの回廊">
+<figcaption>斜面に沿って続く、屋根つきの朱塗りの廊下。杉の木立と苔むした石垣が並びます。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-corridor-door-1200.webp" srcset="/images/posts/omijingu-corridor-door-640.webp 640w, /images/posts/omijingu-corridor-door-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="945" loading="lazy" decoding="async" alt="扉の向こうに続く近江神宮の朱塗りの廊下">
+<figcaption>開け放たれた扉ごしに見える、朱塗りの柱が並ぶ廊下。「御祈祷待合所」の案内が貼られています。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/omijingu-small-shrine-1200.webp" srcset="/images/posts/omijingu-small-shrine-640.webp 640w, /images/posts/omijingu-small-shrine-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="890" loading="lazy" decoding="async" alt="近江神宮の境内にある小さな社">
+<figcaption>木立の中にひっそりと立つ小さな社。扉には金色の飾り金具が光り、傍らには狛犬が控えます。 写真：Zairon／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+境内には、時を伝える展示も見られます。
+
+<figure class="photo">
+<img src="/images/posts/omijingu-hidokei-1200.webp" srcset="/images/posts/omijingu-hidokei-640.webp 640w, /images/posts/omijingu-hidokei-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="近江神宮の龍をかたどった古代火時計">
+<figcaption>龍をかたどった「火時計」。時計館宝物館のある境内で、天智天皇と時の縁を伝えます。 写真：KENPEI／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
 
 - **所在地**: 滋賀県大津市神宮町1-1
-- **見どころ**: 朱塗りの楼門と社殿、時計館宝物館、競技かるたの大会が開かれる近江勧学館
+- **見どころ**: 石段と朱塗りの楼門、社殿、朱塗りの廊下、龍をかたどった火時計、時計館宝物館、競技かるたの大会が開かれる近江勧学館
 - **ご利益とされるもの**: 開運や、産業・文化・学問の神として信仰されています
 - **アクセス**: 京阪石山坂本線「近江神宮前駅」から徒歩約10分
 - **ひとこと**: 毎年1月ごろの「近江神宮かるた祭」では、名人位・クイーン位の決定戦が行われます（観覧は事前申込が必要な場合があります）
