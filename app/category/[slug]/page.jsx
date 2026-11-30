@@ -7,7 +7,6 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import Sidebar from '@/components/Sidebar';
 import CategoryGuideNav from '@/components/CategoryGuideNav';
 import PurposeMiniNav from '@/components/PurposeMiniNav';
-import LoadMoreGrid from '@/components/LoadMoreGrid';
 import { categories, getCategory, categorySlugs } from '@/lib/categories';
 import { getPostsByCategory } from '@/lib/posts';
 import { site } from '@/lib/site';
@@ -129,11 +128,11 @@ export default async function CategoryPage({ params }) {
           {posts.length === 0 ? (
             <p className="text-ink-500 text-sm">このカテゴリの記事は準備中です。</p>
           ) : (
-            <LoadMoreGrid className="grid gap-5 sm:grid-cols-2" initial={12} step={12}>
+            <div className="grid gap-5 sm:grid-cols-2">
               {posts.map((p) => (
                 <PostCard key={p.slug} post={p} />
               ))}
-            </LoadMoreGrid>
+            </div>
           )}
 
           {slug === 'luck-habits' && <RecommendSns />}
