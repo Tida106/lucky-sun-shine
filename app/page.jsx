@@ -128,6 +128,9 @@ const SPOT_HUBS = [
   { slug: 'shrine-kinun-guide', g: 0, label: '💰 金運アップ', box: 'border-orange-400 hover:border-orange-600', bar: 'bg-orange-100 group-hover:bg-orange-200 text-orange-900' },
   { slug: 'shrine-enmusubi-guide', g: 0, label: '💕 ご縁・縁結び', box: 'border-pink-400 hover:border-pink-600', bar: 'bg-pink-100 group-hover:bg-pink-200 text-pink-900' },
   { slug: 'shrine-gakugyo-guide', g: 0, label: '📚 学業成就', box: 'border-purple-400 hover:border-purple-600', bar: 'bg-purple-100 group-hover:bg-purple-200 text-purple-900' },
+  { slug: 'shrine-kenko-guide', g: 0, label: '🍑 健康・厄除け', box: 'border-green-400 hover:border-green-600', bar: 'bg-green-100 group-hover:bg-green-200 text-green-900' },
+  { slug: 'shrine-milestone-guide', g: 0, label: '🌅 人生の節目', box: 'border-rose-400 hover:border-rose-600', bar: 'bg-rose-100 group-hover:bg-rose-200 text-rose-900' },
+  { slug: 'shrine-shigoto-guide', g: 0, label: '🏹 仕事運・出世開運', box: 'border-blue-400 hover:border-blue-600', bar: 'bg-blue-100 group-hover:bg-blue-200 text-blue-900' },
   { slug: 'shrine-anime-guide', g: 0, label: '🎬 アニメ聖地', box: 'border-sky-300 hover:border-sky-500', bar: 'bg-sky-100 group-hover:bg-sky-200 text-sky-900' },
   { slug: 'shrine-tohoku-hokkaido-guide', g: 1, label: '❄️ 東北・北海道', box: 'border-cyan-500 hover:border-cyan-700', bar: 'bg-cyan-100 group-hover:bg-cyan-200 text-cyan-900' },
   { slug: 'shrine-kanto-guide', g: 1, label: '🗼 関東', box: 'border-violet-500 hover:border-violet-700', bar: 'bg-violet-100 group-hover:bg-violet-200 text-violet-900' },
@@ -469,8 +472,8 @@ export default function HomePage() {
                   <p className="text-xs md:text-sm text-ink-700">{g.sub}</p>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
-                  {SPOT_HUBS.filter((h) => h.g === gi).map((h) => (
-                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300`}>
+                  {SPOT_HUBS.filter((h) => h.g === gi).map((h, hi, arr) => (
+                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)]' : ''}`}>
                     <img
                       src={`/images/cards/${h.slug}-wide.webp`}
                       alt={`${h.label.replace(/^\S+\s/, '')}のパワースポット神社まとめ`}
