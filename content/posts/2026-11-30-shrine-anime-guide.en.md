@@ -1,6 +1,6 @@
 ---
-title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Girls und Panzer & Fruits Basket Locations"
-description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Oarai Isosaki Shrine (Girls und Panzer) and Nikko Toshogu (Fruits Basket), with highlights and visiting manners."
+title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Girls und Panzer, Fruits Basket & Chihayafuru Locations"
+description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Oarai Isosaki Shrine (Girls und Panzer), Nikko Toshogu (Fruits Basket) and Omi Jingu (Chihayafuru), with highlights and visiting manners."
 date: "2026-11-30"
 updated: "2026-11-30"
 category: powerspots
@@ -31,6 +31,7 @@ This page gathers the anime-related shrines and temples we cover on this site, *
 | *Your Name.* | [Keta Wakamiya Shrine & Suga Shrine](#kiminonawa) | Gifu / Tokyo | A stone-stairway shrine, and the staircase from the final scene |
 | *Girls und Panzer* | [Oarai Isosaki Shrine](#garupan) | Ibaraki | The Kamiiso Torii and the stairs from the movie |
 | *Fruits Basket* | [Nikko Toshogu](#fruba) | Tochigi | Zodiac carvings and the "Sleeping Cat" |
+| *Chihayafuru* | [Omi Jingu](#chihaya) | Shiga | The home of competitive karuta and its title matches |
 
 ---
 
@@ -73,6 +74,20 @@ Rather than a literal pilgrimage site, we recommend enjoying it as **a place tha
 - **Highlights**: the Sleeping Cat, the zodiac carvings on the pagoda, the three monkeys on the sacred stable, and Yomeimon gate
 - **Detailed guide**: [Fruits Basket and Nikko Toshogu](/blog/fruits-basket-nikko-toshogu/)
 
+## <span id="chihaya"></span>*Chihayafuru* — Omi Jingu (Shiga)
+
+**Omi Jingu** (Otsu, Shiga) is the shrine that appears in *Chihayafuru*, the series about competitive karuta. It enshrines Emperor Tenji and was founded in 1940. Because Emperor Tenji is credited with the opening poem of the Ogura Hyakunin Isshu, the shrine is known as the **home of karuta**, and the annual title matches for the top men's and women's players are held here.
+
+The grounds also hold the Clock Museum, linked to the tradition that Emperor Tenji built Japan's first water clock (rokoku). The vermilion tower gate and the quiet foot of the hills on the west shore of Lake Biwa give the place a calm atmosphere.
+
+- **Address**: 1-1 Jingu-cho, Otsu, Shiga
+- **Highlights**: The vermilion tower gate and shrine buildings, the Clock Museum, and Omi Kangakukan, where karuta tournaments are held
+- **Benefits**: Worshipped as a god of good fortune, industry, culture and learning
+- **Access**: About 10 minutes on foot from Keihan Ishiyama-Sakamoto Line "Omijingu-mae Station"
+- **Good to know**: The Omi Jingu Karuta Festival, held around January each year, includes the title matches (viewing may require advance registration)
+
+*An individual guide to this shrine will be added to this site in the future.*
+
 ---
 
 ## Manners for Anime Pilgrimages
@@ -105,12 +120,13 @@ A. Yes. Every place is appealing for its history and scenery as a shrine or temp
 - [Guide to Shrines for Love and Relationships](/blog/shrine-enmusubi-guide/) — choose shrines by purpose
 - [Kanto Region Power Spot Shrines Guide](/blog/shrine-kanto-guide/) — including shrines around Asakusa, Nikko and Oarai
 - [Kyushu Region Power Spot Shrines Guide](/blog/shrine-kyushu-guide/) — shrines in Kyushu, home of Kamado Shrine
+- [Kansai Region Power Spot Shrines Guide](/blog/shrine-kansai-guide/) — shrines across Kansai, including Shiga
 
 ## Summary
 
 - Shrines and temples that are anime pilgrimage spots are also **historic places of prayer**
 - *Demon Slayer*: **Kamado Shrine (Fukuoka) and Sensoji (Tokyo)**. *Your Name.*: **Suwa Taisha (Nagano), Keta Wakamiya Shrine (Gifu) and Suga Shrine (Tokyo)**
-- *Girls und Panzer*: **Oarai Isosaki Shrine (Ibaraki)**. *Fruits Basket*: **Nikko Toshogu (Tochigi)**
+- *Girls und Panzer*: **Oarai Isosaki Shrine (Ibaraki)**. *Fruits Basket*: **Nikko Toshogu (Tochigi)**. *Chihayafuru*: **Omi Jingu (Shiga)**
 - The keys to a good pilgrimage: **pray first, follow the photo rules, and check the latest information**
 
 Let your favorite series be the reason to visit a shrine, and enjoy the time you spend there.
