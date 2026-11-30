@@ -13,7 +13,6 @@ tags:
   - 東北
   - 修験道
 slug: "dewa-sanzan-jinja"
-draft: true
 cardImage: "/images/cards/dewa-sanzan-jinja-wide.webp"
 ---
 

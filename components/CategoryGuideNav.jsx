@@ -39,6 +39,7 @@ const NAV = {
         heading: '🗾 エリアから選ぶ',
         chip: 'bg-amber-50 text-amber-800 hover:bg-amber-100',
         items: [
+          ['東北・北海道', 'shrine-tohoku-hokkaido-guide'],
           ['関東', 'shrine-kanto-guide'],
           ['中部', 'shrine-chubu-guide'],
           ['関西', 'shrine-kansai-guide'],

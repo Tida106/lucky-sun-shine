@@ -13,7 +13,6 @@ tags:
   - Tohoku
   - Shugendo
 slug: "dewa-sanzan-jinja"
-draft: true
 cardImage: "/images/cards/dewa-sanzan-jinja-wide.webp"
 ---
 

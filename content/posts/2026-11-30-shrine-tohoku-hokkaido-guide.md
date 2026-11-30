@@ -10,7 +10,7 @@ tags:
   - 神社
   - 総合ガイド
 slug: shrine-tohoku-hokkaido-guide
-draft: true
+cardImage: "/images/cards/shrine-tohoku-hokkaido-guide-wide.webp"
 ---
 
 ## はじめに
@@ -143,3 +143,7 @@ A. 神社によって異なります。山間や湖畔の神社は、積雪や�
 - **冬の積雪や船の運航日** は、お出かけ前に必ず確認する
 
 広い東北・北海道は、1社ずつゆっくり巡るのが似合う地域です。気になる場所から、ぜひ訪ねてみてくださいね。
+
+---
+
+*カード画像の金華山黄金山神社は、ブルーノ・プラス氏の写真（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)）をもとに作成した翻案で、同じ CC BY-SA 4.0 で提供します。*

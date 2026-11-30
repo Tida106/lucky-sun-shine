@@ -125,15 +125,20 @@ const SPOT_RANK_STYLES = [
   { box: 'border-lime-400 hover:border-lime-600 from-lime-100 via-lime-50 to-white', text: 'text-lime-800', hover: 'group-hover:text-lime-800', img: 'border-lime-200' },
 ];
 const SPOT_HUBS = [
-  { slug: 'shrine-kinun-guide', label: '💰 金運アップ', box: 'border-orange-400 hover:border-orange-600', bar: 'bg-orange-100 group-hover:bg-orange-200 text-orange-900' },
-  { slug: 'shrine-enmusubi-guide', label: '💕 ご縁・縁結び', box: 'border-pink-400 hover:border-pink-600', bar: 'bg-pink-100 group-hover:bg-pink-200 text-pink-900' },
-  { slug: 'shrine-gakugyo-guide', label: '📚 学業成就', box: 'border-purple-400 hover:border-purple-600', bar: 'bg-purple-100 group-hover:bg-purple-200 text-purple-900' },
-  { slug: 'shrine-anime-guide', label: '🎬 アニメ聖地', box: 'border-red-500 hover:border-red-700', bar: 'bg-red-100 group-hover:bg-red-200 text-red-900' },
-  { slug: 'shrine-kanto-guide', label: '🗼 関東', box: 'border-indigo-400 hover:border-indigo-600', bar: 'bg-indigo-100 group-hover:bg-indigo-200 text-indigo-900' },
-  { slug: 'shrine-chubu-guide', label: '🏔️ 中部', box: 'border-emerald-400 hover:border-emerald-600', bar: 'bg-emerald-100 group-hover:bg-emerald-200 text-emerald-900' },
-  { slug: 'shrine-kansai-guide', label: '🏯 関西', box: 'border-blue-700 hover:border-blue-900', bar: 'bg-blue-200 group-hover:bg-blue-300 text-blue-900' },
-  { slug: 'shrine-chugoku-shikoku-guide', label: '🌊 中国・四国', box: 'border-teal-500 hover:border-teal-700', bar: 'bg-teal-100 group-hover:bg-teal-200 text-teal-900' },
-  { slug: 'shrine-kyushu-guide', label: '🌺 九州・沖縄', box: 'border-yellow-500 hover:border-yellow-700', bar: 'bg-yellow-200 group-hover:bg-yellow-300 text-yellow-900' },
+  { slug: 'shrine-kinun-guide', g: 0, label: '💰 金運アップ', box: 'border-orange-400 hover:border-orange-600', bar: 'bg-orange-100 group-hover:bg-orange-200 text-orange-900' },
+  { slug: 'shrine-enmusubi-guide', g: 0, label: '💕 ご縁・縁結び', box: 'border-pink-400 hover:border-pink-600', bar: 'bg-pink-100 group-hover:bg-pink-200 text-pink-900' },
+  { slug: 'shrine-gakugyo-guide', g: 0, label: '📚 学業成就', box: 'border-purple-400 hover:border-purple-600', bar: 'bg-purple-100 group-hover:bg-purple-200 text-purple-900' },
+  { slug: 'shrine-anime-guide', g: 0, label: '🎬 アニメ聖地', box: 'border-red-500 hover:border-red-700', bar: 'bg-red-100 group-hover:bg-red-200 text-red-900' },
+  { slug: 'shrine-tohoku-hokkaido-guide', g: 1, label: '❄️ 東北・北海道', box: 'border-sky-400 hover:border-sky-600', bar: 'bg-sky-100 group-hover:bg-sky-200 text-sky-900' },
+  { slug: 'shrine-kanto-guide', g: 1, label: '🗼 関東', box: 'border-indigo-400 hover:border-indigo-600', bar: 'bg-indigo-100 group-hover:bg-indigo-200 text-indigo-900' },
+  { slug: 'shrine-chubu-guide', g: 1, label: '🏔️ 中部', box: 'border-emerald-400 hover:border-emerald-600', bar: 'bg-emerald-100 group-hover:bg-emerald-200 text-emerald-900' },
+  { slug: 'shrine-kansai-guide', g: 1, label: '🏯 関西', box: 'border-blue-700 hover:border-blue-900', bar: 'bg-blue-200 group-hover:bg-blue-300 text-blue-900' },
+  { slug: 'shrine-chugoku-shikoku-guide', g: 1, label: '🌊 中国・四国', box: 'border-teal-500 hover:border-teal-700', bar: 'bg-teal-100 group-hover:bg-teal-200 text-teal-900' },
+  { slug: 'shrine-kyushu-guide', g: 1, label: '🌺 九州・沖縄', box: 'border-yellow-500 hover:border-yellow-700', bar: 'bg-yellow-200 group-hover:bg-yellow-300 text-yellow-900' },
+];
+const SPOT_GROUPS = [
+  { title: '🎯 目的から選ぶ', sub: '願いごとやテーマで探す', box: 'border-orange-300 bg-orange-50/70', chip: 'bg-orange-500' },
+  { title: '🗾 エリアから選ぶ', sub: '北から順に、行きたい地方で探す', box: 'border-sky-300 bg-sky-50/70', chip: 'bg-sky-600' },
 ];
 const SPOT_BUBBLES = [
   'あなたに会いたい神社が、きっとあるよ✨',
@@ -457,10 +462,15 @@ export default function HomePage() {
             })}
           </ol>
           <div className="flex flex-col gap-4 lg:gap-8 lg:justify-between">
-            {[SPOT_HUBS.slice(0, 4), SPOT_HUBS.slice(4)].map((group, gi) => (
-              <div key={gi} className="grid grid-cols-2 gap-3">
-                {group.map((h, hi) => (
-                  <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`${group.length % 2 === 1 && hi === group.length - 1 ? 'col-span-2 w-[calc(50%-0.375rem)] justify-self-center ' : ''}group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300`}>
+            {SPOT_GROUPS.map((g, gi) => (
+              <section key={gi} className={`rounded-3xl border-2 p-3 md:p-4 ${g.box}`}>
+                <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <h3 className={`rounded-full px-4 py-1 text-sm md:text-base font-extrabold text-white ${g.chip}`}>{g.title}</h3>
+                  <p className="text-xs md:text-sm text-ink-700">{g.sub}</p>
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  {SPOT_HUBS.filter((h) => h.g === gi).map((h) => (
+                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300`}>
                     <img
                       src={`/images/cards/${h.slug}-wide.webp`}
                       alt={`${h.label.replace(/^\S+\s/, '')}のパワースポット神社まとめ`}
@@ -474,8 +484,9 @@ export default function HomePage() {
                       {h.label} <span aria-hidden="true" className="ml-1">→</span>
                     </span>
                   </Link>
-                ))}
-              </div>
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         </div>
