@@ -12,6 +12,7 @@ tags:
   - 絕景
 slug: "takaya-jinja"
 draft: true
+cardImage: "/images/cards/takaya-jinja-wide.webp"
 ---
 
 ## 前言

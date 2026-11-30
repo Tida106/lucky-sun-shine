@@ -16,6 +16,7 @@ tags:
   - 総合ガイド
 slug: "shrine-chugoku-shikoku-guide"
 draft: true
+cardImage: "/images/cards/shrine-chugoku-shikoku-guide-wide.webp"
 ---
 
 ## はじめに

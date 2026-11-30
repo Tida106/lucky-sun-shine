@@ -13,6 +13,7 @@ tags:
   - 元旦日出
 slug: "oarai-isosaki-jinja"
 draft: true
+cardImage: "/images/cards/oarai-isosaki-jinja-wide.webp"
 ---
 
 ## 前言

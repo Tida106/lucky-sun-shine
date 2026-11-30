@@ -13,6 +13,7 @@ tags:
   - 初日の出
 slug: "oarai-isosaki-jinja"
 draft: true
+cardImage: "/images/cards/oarai-isosaki-jinja-wide.webp"
 ---
 
 ## はじめに

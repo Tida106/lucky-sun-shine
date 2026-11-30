@@ -13,6 +13,7 @@ tags:
   - พระอาทิตย์แรกของปี
 slug: "oarai-isosaki-jinja"
 draft: true
+cardImage: "/images/cards/oarai-isosaki-jinja-wide.webp"
 ---
 
 ## บทนำ

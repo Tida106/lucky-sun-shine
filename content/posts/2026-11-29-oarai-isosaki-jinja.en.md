@@ -13,6 +13,7 @@ tags:
   - New Year sunrise
 slug: "oarai-isosaki-jinja"
 draft: true
+cardImage: "/images/cards/oarai-isosaki-jinja-wide.webp"
 ---
 
 ## Introduction
