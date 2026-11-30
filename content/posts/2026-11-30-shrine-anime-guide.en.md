@@ -141,6 +141,10 @@ The grounds also show exhibits about time.
 <img src="/images/posts/omijingu-hidokei-1200.webp" srcset="/images/posts/omijingu-hidokei-640.webp 640w, /images/posts/omijingu-hidokei-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="The dragon-shaped ancient fire clock at Omi Jingu">
 <figcaption>The dragon-shaped "fire clock." In the grounds that hold the Clock Museum, it recalls Emperor Tenji's link with time. Photo: KENPEI / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
 </figure>
+<figure class="photo">
+<img src="/images/posts/omijingu-clock-museum-800.webp" srcset="/images/posts/omijingu-clock-museum-640.webp 640w, /images/posts/omijingu-clock-museum-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="The Clock Museum at Omi Jingu">
+<figcaption>The Clock Museum in the grounds: a two-story building with vermilion and white walls and layered verdigris-green roofs. A sign also marks a free rest area. Photo: Yuto (悠卯斗) / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
 
 - **Address**: 1-1 Jingu-cho, Otsu, Shiga
 - **Highlights**: The stone steps and vermilion tower gate, the main hall, the vermilion walkways, the dragon-shaped fire clock, the Clock Museum, and Omi Kangakukan, where karuta tournaments are held

@@ -141,6 +141,10 @@ cardImage: "/images/cards/shrine-anime-guide-wide.webp"
 <img src="/images/posts/omijingu-hidokei-1200.webp" srcset="/images/posts/omijingu-hidokei-640.webp 640w, /images/posts/omijingu-hidokei-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="近江神宮の龍をかたどった古代火時計">
 <figcaption>龍をかたどった「火時計」。時計館宝物館のある境内で、天智天皇と時の縁を伝えます。 写真：KENPEI／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
 </figure>
+<figure class="photo">
+<img src="/images/posts/omijingu-clock-museum-800.webp" srcset="/images/posts/omijingu-clock-museum-640.webp 640w, /images/posts/omijingu-clock-museum-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="近江神宮の時計館宝物館">
+<figcaption>境内にある時計館宝物館。朱と白の外壁に緑青色の屋根を重ねた二階建てで、「無料休憩所」の看板も掲げられています。 写真：悠卯斗／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
 
 - **所在地**: 滋賀県大津市神宮町1-1
 - **見どころ**: 石段と朱塗りの楼門、社殿、朱塗りの廊下、龍をかたどった火時計、時計館宝物館、競技かるたの大会が開かれる近江勧学館
