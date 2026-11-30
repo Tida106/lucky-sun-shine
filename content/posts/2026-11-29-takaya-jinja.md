@@ -11,7 +11,6 @@ tags:
   - 稲積山
   - 絶景
 slug: "takaya-jinja"
-draft: true
 cardImage: "/images/cards/takaya-jinja-wide.webp"
 ---
 

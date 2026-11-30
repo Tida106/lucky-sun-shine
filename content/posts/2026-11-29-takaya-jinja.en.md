@@ -11,7 +11,6 @@ tags:
   - Mt. Inazumi
   - scenic spot
 slug: "takaya-jinja"
-draft: true
 cardImage: "/images/cards/takaya-jinja-wide.webp"
 ---
 

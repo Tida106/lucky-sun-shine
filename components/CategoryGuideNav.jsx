@@ -32,6 +32,7 @@ const NAV = {
           ['💕 縁結び', 'shrine-enmusubi-guide'],
           ['💰 金運アップ', 'shrine-kinun-guide'],
           ['📚 学業成就', 'shrine-gakugyo-guide'],
+          ['🎬 アニメ聖地', 'shrine-anime-guide'],
         ],
       },
       {
@@ -39,8 +40,9 @@ const NAV = {
         chip: 'bg-amber-50 text-amber-800 hover:bg-amber-100',
         items: [
           ['関東', 'shrine-kanto-guide'],
-          ['関西', 'shrine-kansai-guide'],
           ['中部', 'shrine-chubu-guide'],
+          ['関西', 'shrine-kansai-guide'],
+          ['中国・四国', 'shrine-chugoku-shikoku-guide'],
           ['九州・沖縄', 'shrine-kyushu-guide'],
         ],
       },

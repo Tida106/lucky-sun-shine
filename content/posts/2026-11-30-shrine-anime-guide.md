@@ -11,7 +11,6 @@ tags:
   - 総合ガイド
 slug: shrine-anime-guide
 cardImage: "/images/cards/shrine-anime-guide-wide.webp"
-draft: true
 ---
 
 ## はじめに

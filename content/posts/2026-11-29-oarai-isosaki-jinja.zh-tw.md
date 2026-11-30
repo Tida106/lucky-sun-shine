@@ -12,7 +12,6 @@ tags:
   - 聖地巡禮
   - 元旦日出
 slug: "oarai-isosaki-jinja"
-draft: true
 cardImage: "/images/cards/oarai-isosaki-jinja-wide.webp"
 ---
 
