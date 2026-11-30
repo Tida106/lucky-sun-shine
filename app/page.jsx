@@ -116,6 +116,8 @@ const SPOT_TOP5 = [
   { slug: 'ise-jingu-power-spot', img: 'spot-ise-jingu', name: '伊勢神宮', hook: '日本人の心のふるさと。まず一度は' },
   { slug: 'meiji-jingu', img: 'spot-meiji-jingu', name: '明治神宮', hook: '都会の森で、心を整える' },
   { slug: 'itsukushima-jinja', img: 'spot-itsukushima', name: '厳島神社', hook: '祭神は三女神。海に立つ大鳥居が人気' },
+  { slug: 'kasuga-taisha', img: 'spot-kasuga-taisha', name: '春日大社', hook: '朱の回廊と3000基の燈籠が並ぶ世界遺産' },
+  { slug: 'enoshima-jinja', img: 'spot-enoshima', name: '江島神社', hook: '海に浮かぶ島の、金運・縁結びの社' },
 ];
 const SPOT_RANK_STYLES = [
   { box: 'border-yellow-400 hover:border-yellow-600 from-yellow-100 via-yellow-50 to-white', text: 'text-yellow-800', hover: 'group-hover:text-yellow-800', img: 'border-yellow-200' },
@@ -123,6 +125,8 @@ const SPOT_RANK_STYLES = [
   { box: 'border-sky-400 hover:border-sky-600 from-sky-100 via-sky-50 to-white', text: 'text-sky-800', hover: 'group-hover:text-sky-800', img: 'border-sky-200' },
   { box: 'border-violet-400 hover:border-violet-600 from-violet-100 via-violet-50 to-white', text: 'text-violet-800', hover: 'group-hover:text-violet-800', img: 'border-violet-200' },
   { box: 'border-lime-400 hover:border-lime-600 from-lime-100 via-lime-50 to-white', text: 'text-lime-800', hover: 'group-hover:text-lime-800', img: 'border-lime-200' },
+  { box: 'border-orange-400 hover:border-orange-600 from-orange-100 via-orange-50 to-white', text: 'text-orange-800', hover: 'group-hover:text-orange-800', img: 'border-orange-200' },
+  { box: 'border-teal-400 hover:border-teal-600 from-teal-100 via-teal-50 to-white', text: 'text-teal-800', hover: 'group-hover:text-teal-800', img: 'border-teal-200' },
 ];
 const SPOT_HUBS = [
   { slug: 'shrine-kinun-guide', g: 0, label: '💰 金運アップ', box: 'border-orange-400 hover:border-orange-600', bar: 'bg-orange-100 group-hover:bg-orange-200 text-orange-900' },
@@ -150,7 +154,7 @@ const SPOT_BUBBLES = [
   '行きたい場所があるって、もう素敵なこと⛩️',
   '気になった神社が、今日のあなたの正解だよ⛩️',
 ];
-const SPOT_RANK_BADGE = ['🥇', '🥈', '🥉', '🏅', '🏅'];
+const SPOT_RANK_BADGE = ['🥇', '🥈', '🥉', '🏅', '🏅', '🏅', '🏅'];
 
 // 「お日さまのおすそわけ」— 不安解消＆風水＆実用の最新ガイド6本。
 const FEATURED_SLUGS = [
