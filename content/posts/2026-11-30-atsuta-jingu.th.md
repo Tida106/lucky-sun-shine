@@ -28,9 +28,19 @@ draft: true
 | พื้นที่ | ประมาณ 190,000 ตารางเมตร |
 | การเดินทาง | เดินจากสถานีจิงงูมาเอะ (สายนาโกย่า เมเท็ตสึ) ประมาณ 3 นาที |
 
+<figure class="photo">
+<img src="/images/posts/atsuta-torii-1200.webp" srcset="/images/posts/atsuta-torii-640.webp 640w, /images/posts/atsuta-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="โทริอิไม้ท่ามกลางแมกไม้">
+<figcaption>โทริอิไม้บนทางเดินที่รายล้อมด้วยต้นไม้เขียว ด้านหลังเป็นลานกรวดกว้าง ภาพ: <a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+et03&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ## ประวัติและที่มา
 
 ดาบคุซานางิเล่าว่าปรากฏจากหางของงูแปดหัว และมีอีกชื่อว่าอาเมะโนะมุราคุโมะ เมื่อยามาโตะ ทาเครุถูกล้อมด้วยไฟ ดาบนี้ฟันหญ้ารอบตัวจนรอดพ้น จึงได้ชื่อว่า "คุซานางิ" (ตัดหญ้า) ยามาโตะ ทาเครุฝากดาบไว้กับพระชายา มิยาซุฮิเมะ ซึ่งต่อมาประดิษฐานดาบที่อัตสึตะ ถือเป็นจุดเริ่มต้นของศาลเจ้า นับแต่นั้นจึงได้รับการเคารพเป็น **ศาลเจ้าปกป้องชาติรองจากศาลเจ้าอิเสะ**
+
+<figure class="photo">
+<img src="/images/posts/atsuta-shaden-1200.webp" srcset="/images/posts/atsuta-shaden-640.webp 640w, /images/posts/atsuta-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="ด้านหน้าศาลาที่มีม่านสีน้ำเงินเข้ม">
+<figcaption>ด้านหน้าศาลาที่ตราสีขาวเด่นบนม่านสีน้ำเงินเข้ม และเครื่องประดับสีทองส่องประกายที่สันหลังคา ภาพ: <a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+kd01&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## พรที่เชื่อกัน
 
@@ -52,9 +62,24 @@ draft: true
 - **พิพิธภัณฑ์สมบัติ**: เก็บสิ่งของถวายกว่า 6,000 ชิ้น รวมดาบและสมบัติศักดิ์สิทธิ์โบราณ
 - **ทางเดินในป่า**: เส้นทางสงบที่ไม่รู้สึกว่าอยู่กลางเมือง
 
+<figure class="photo">
+<img src="/images/posts/atsuta-kusu-1200.webp" srcset="/images/posts/atsuta-kusu-640.webp 640w, /images/posts/atsuta-kusu-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="ต้นการบูรใหญ่ที่พันเชือกชิเมนาวะ">
+<figcaption>ต้นการบูรใหญ่ที่โคนพันเชือกชิเมนาวะ กิ่งก้านที่แผ่ออกรอบด้านและใบอ่อนให้ร่มเงาแก่บริเวณศาลเจ้า ภาพ: <a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+c07&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/atsuta-bunka-1200.webp" srcset="/images/posts/atsuta-bunka-640.webp 640w, /images/posts/atsuta-bunka-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="บุงกะเด็น (พิพิธภัณฑ์สมบัติ)">
+<figcaption>บุงกะเด็น (พิพิธภัณฑ์สมบัติ) ที่มีเอกลักษณ์เป็นแผ่นไม้แนวนอนซ้อนกัน เล่ากันว่าเก็บของถวายอย่างดาบ ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Bunka-Den_Treasure_Exhibition_Hall_in_Atsuta_Shrine_-_3.jpg" rel="noopener" target="_blank">KKPCW（Kyu3）</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.th" rel="noopener" target="_blank">CC BY-SA 4.0</a> (เผยแพร่ภายใต้ใบอนุญาตเดียวกัน) (ปรับขนาด)</figcaption>
+</figure>
+
 ## โนบุนางะกับศาลเจ้าอัตสึตะ
 
 เล่ากันว่า **โอดะ โนบุนางะ** แวะศาลเจ้าอัตสึตะระหว่างเดินทางไปศึกโอเกะฮาซามะในปี 1560 และขอพรให้ชนะ เล่าว่าเขาถวายกำแพงเพื่อขอบคุณ ซึ่งยังคงอยู่เป็น **กำแพงโนบุนางะ** ด้วยเรื่องเล่านี้ หลายคนจึงมาขอพรก่อน **การแข่งขันหรือช่วงสำคัญของการงาน**
+
+<figure class="photo">
+<img src="/images/posts/atsuta-kagura-1200.webp" srcset="/images/posts/atsuta-kagura-640.webp 640w, /images/posts/atsuta-kagura-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="ด้านหน้าศาลาที่มีม่านสีม่วง">
+<figcaption>ด้านหน้าศาลาที่มีม่านสีม่วง ตัดกับสีเขียวของต้นสนและกรวดสีขาวที่จัดเรียงอย่างเรียบร้อย ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Kagura-den_in_Atsuta_Jingu_Shrine_2014.jpg" rel="noopener" target="_blank">Tomio344456</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.th" rel="noopener" target="_blank">CC BY-SA 4.0</a> (เผยแพร่ภายใต้ใบอนุญาตเดียวกัน) (ปรับขนาด)</figcaption>
+</figure>
 
 ## เคล็ดลับการไหว้
 
@@ -62,6 +87,16 @@ draft: true
 - **ศาลอิจิโนะโกเซ็น**: อยู่หลังอาคารหลัก เดินตามทางสงบไป
 - **เครื่องราง**: ตรวจสอบรายการจากข้อมูลทางการของศาลเจ้า
 - **ช่วงเวลา**: ปีใหม่คนแน่นมาก ถ้าอยากไหว้สบาย ๆ แนะนำตอนเช้าหรือวันธรรมดา
+
+<figure class="photo">
+<img src="/images/posts/atsuta-kitou-1200.webp" srcset="/images/posts/atsuta-kitou-640.webp 640w, /images/posts/atsuta-kitou-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="อาคารที่มีป้ายพิธีขอพรและคางุระ">
+<figcaption>อาคารโปร่งที่มีป้าย "ขอพร" และ "คางุระ" ภาพบรรยากาศอันคึกคักในบริเวณศาลเจ้า ภาพ: <a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+at22&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/atsuta-saikan-1200.webp" srcset="/images/posts/atsuta-saikan-640.webp 640w, /images/posts/atsuta-saikan-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="อาคารที่ทางเข้ามีเชือกชิเมนาวะ">
+<figcaption>อาคารที่ทางเข้าแขวนเชือกชิเมนาวะและกระดาษชิเดะสีขาว หน้าบันไดหินมีรั้วไม้ พร้อมหินสวนและต้นสน ภาพ: <a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+sa01&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.th" rel="noopener" target="_blank">CC BY 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## การเดินทาง
 

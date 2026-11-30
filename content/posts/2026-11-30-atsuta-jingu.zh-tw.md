@@ -28,9 +28,19 @@ draft: true
 | 境內面積 | 約19萬平方公尺 |
 | 交通 | 從名鐵名古屋本線「神宮前站」步行約3分鐘 |
 
+<figure class="photo">
+<img src="/images/posts/atsuta-torii-1200.webp" srcset="/images/posts/atsuta-torii-640.webp 640w, /images/posts/atsuta-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="樹林中的木造鳥居">
+<figcaption>矗立在綠樹環繞的參道上的木造鳥居，後方是寬闊的碎石廣場。 照片：<a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+et03&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 ## 歷史與由來
 
 草薙神劍相傳是從八岐大蛇的尾巴中出現的劍，又稱天叢雲劍。傳說日本武尊被敵人放火圍困時，這把劍替他劈開周圍的草，使他化險為夷，因而得名「草薙」。日本武尊將劍留在妻子宮簀媛命身邊，之後宮簀媛命在熱田之地奉祀神劍，被視為熱田神宮的起源。此後，這裡便作為 **僅次於伊勢神宮的鎮護國家之神宮** 受到崇敬。
+
+<figure class="photo">
+<img src="/images/posts/atsuta-shaden-1200.webp" srcset="/images/posts/atsuta-shaden-640.webp 640w, /images/posts/atsuta-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="掛著深藍布幕的社殿正面">
+<figcaption>深藍布幕上的白色家紋格外醒目的社殿正面，屋脊前端閃耀著金色的裝飾。 照片：<a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+kd01&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## 神明庇佑
 
@@ -52,9 +62,24 @@ draft: true
 - **寶物館**：收藏刀劍與古神寶等超過6,000件奉納品
 - **森林參道**：讓人忘卻身處市區的寧靜道路
 
+<figure class="photo">
+<img src="/images/posts/atsuta-kusu-1200.webp" srcset="/images/posts/atsuta-kusu-640.webp 640w, /images/posts/atsuta-kusu-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="纏著注連繩的大樟樹">
+<figcaption>樹根纏著注連繩的大樟樹。向四方伸展的枝條與新綠的葉子，為境內帶來樹蔭。 照片：<a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+c07&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/atsuta-bunka-1200.webp" srcset="/images/posts/atsuta-bunka-640.webp 640w, /images/posts/atsuta-bunka-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="文化殿（寶物館）">
+<figcaption>外觀以層層水平木板為特色的文化殿（寶物館）。據說收藏有刀劍等奉納品。 照片：<a href="https://commons.wikimedia.org/wiki/File:Bunka-Den_Treasure_Exhibition_Hall_in_Atsuta_Shrine_-_3.jpg" rel="noopener" target="_blank">KKPCW（Kyu3）</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>（以相同授權條款提供）（已調整尺寸）</figcaption>
+</figure>
+
 ## 信長與熱田神宮
 
 **織田信長** 相傳在1560年前往桶狹間之戰的途中，曾順道造訪熱田神宮祈求勝利。據說他為了答謝而奉獻了土牆，這就是現今仍存的 **「信長牆」**。因這則故事，許多人會在 **勝負或事業關鍵時刻** 前來祈願。
+
+<figure class="photo">
+<img src="/images/posts/atsuta-kagura-1200.webp" srcset="/images/posts/atsuta-kagura-640.webp 640w, /images/posts/atsuta-kagura-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="掛著紫色布幕的社殿正面">
+<figcaption>掛著紫色布幕的社殿正面，松樹的綠意與整齊的白色碎石形成對比。 照片：<a href="https://commons.wikimedia.org/wiki/File:Kagura-den_in_Atsuta_Jingu_Shrine_2014.jpg" rel="noopener" target="_blank">Tomio344456</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>（以相同授權條款提供）（已調整尺寸）</figcaption>
+</figure>
 
 ## 參拜重點
 
@@ -62,6 +87,16 @@ draft: true
 - **一之御前神社**：位於本殿後方，沿著寧靜的小徑前往
 - **御守**：請至官方資訊確認授與品項
 - **時期**：新年期間非常擁擠。想從容參拜，建議早晨或平日
+
+<figure class="photo">
+<img src="/images/posts/atsuta-kitou-1200.webp" srcset="/images/posts/atsuta-kitou-640.webp 640w, /images/posts/atsuta-kitou-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="設有祈禱與神樂受理標示的建築">
+<figcaption>可見「祈禱」「神樂」標示、開放式構造的建築，是境內熱鬧景象的一幕。 照片：<a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+at22&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/atsuta-saikan-1200.webp" srcset="/images/posts/atsuta-saikan-640.webp 640w, /images/posts/atsuta-saikan-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="掛著注連繩的入口建築">
+<figcaption>入口掛著注連繩與白色紙垂的建築。石階前設有木柵欄，並搭配庭石與松樹。 照片：<a href="https://commons.wikimedia.org/w/index.php?search=Atsuta-jing+VLux5+hdsr+sa01&title=Special:MediaSearch&type=image" rel="noopener" target="_blank">Hyppolyte de Saint-Rambert</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## 交通
 
