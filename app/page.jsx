@@ -128,12 +128,12 @@ const SPOT_HUBS = [
   { slug: 'shrine-kinun-guide', g: 0, label: '💰 金運アップ', box: 'border-orange-400 hover:border-orange-600', bar: 'bg-orange-100 group-hover:bg-orange-200 text-orange-900' },
   { slug: 'shrine-enmusubi-guide', g: 0, label: '💕 ご縁・縁結び', box: 'border-pink-400 hover:border-pink-600', bar: 'bg-pink-100 group-hover:bg-pink-200 text-pink-900' },
   { slug: 'shrine-gakugyo-guide', g: 0, label: '📚 学業成就', box: 'border-purple-400 hover:border-purple-600', bar: 'bg-purple-100 group-hover:bg-purple-200 text-purple-900' },
-  { slug: 'shrine-anime-guide', g: 0, label: '🎬 アニメ聖地', box: 'border-red-500 hover:border-red-700', bar: 'bg-red-100 group-hover:bg-red-200 text-red-900' },
-  { slug: 'shrine-tohoku-hokkaido-guide', g: 1, label: '❄️ 東北・北海道', box: 'border-sky-400 hover:border-sky-600', bar: 'bg-sky-100 group-hover:bg-sky-200 text-sky-900' },
-  { slug: 'shrine-kanto-guide', g: 1, label: '🗼 関東', box: 'border-indigo-400 hover:border-indigo-600', bar: 'bg-indigo-100 group-hover:bg-indigo-200 text-indigo-900' },
+  { slug: 'shrine-anime-guide', g: 0, label: '🎬 アニメ聖地', box: 'border-sky-300 hover:border-sky-500', bar: 'bg-sky-100 group-hover:bg-sky-200 text-sky-900' },
+  { slug: 'shrine-tohoku-hokkaido-guide', g: 1, label: '❄️ 東北・北海道', box: 'border-cyan-500 hover:border-cyan-700', bar: 'bg-cyan-100 group-hover:bg-cyan-200 text-cyan-900' },
+  { slug: 'shrine-kanto-guide', g: 1, label: '🗼 関東', box: 'border-violet-500 hover:border-violet-700', bar: 'bg-violet-100 group-hover:bg-violet-200 text-violet-900' },
   { slug: 'shrine-chubu-guide', g: 1, label: '🏔️ 中部', box: 'border-emerald-400 hover:border-emerald-600', bar: 'bg-emerald-100 group-hover:bg-emerald-200 text-emerald-900' },
-  { slug: 'shrine-kansai-guide', g: 1, label: '🏯 関西', box: 'border-blue-700 hover:border-blue-900', bar: 'bg-blue-200 group-hover:bg-blue-300 text-blue-900' },
-  { slug: 'shrine-chugoku-shikoku-guide', g: 1, label: '🌊 中国・四国', box: 'border-teal-500 hover:border-teal-700', bar: 'bg-teal-100 group-hover:bg-teal-200 text-teal-900' },
+  { slug: 'shrine-kansai-guide', g: 1, label: '🏯 関西', box: 'border-red-500 hover:border-red-700', bar: 'bg-red-100 group-hover:bg-red-200 text-red-900' },
+  { slug: 'shrine-chugoku-shikoku-guide', g: 1, label: '🌊 中国・四国', box: 'border-fuchsia-500 hover:border-fuchsia-700', bar: 'bg-fuchsia-100 group-hover:bg-fuchsia-200 text-fuchsia-900' },
   { slug: 'shrine-kyushu-guide', g: 1, label: '🌺 九州・沖縄', box: 'border-yellow-500 hover:border-yellow-700', bar: 'bg-yellow-200 group-hover:bg-yellow-300 text-yellow-900' },
 ];
 const SPOT_GROUPS = [
