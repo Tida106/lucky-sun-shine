@@ -11,7 +11,8 @@ tags:
   - 仕事運
   - 愛知県
 slug: atsuta-jingu
-draft: true
+cardImage: "/images/cards/atsuta-jingu-wide.webp"
+draft: false
 ---
 
 ## はじめに

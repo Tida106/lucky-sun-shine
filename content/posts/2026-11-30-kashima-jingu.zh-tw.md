@@ -11,7 +11,8 @@ tags:
   - 事業運
   - 茨城縣
 slug: kashima-jingu
-draft: true
+cardImage: "/images/cards/kashima-jingu-wide.webp"
+draft: false
 ---
 
 ## 前言

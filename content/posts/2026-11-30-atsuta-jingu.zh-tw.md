@@ -11,7 +11,8 @@ tags:
   - 事業運
   - 愛知縣
 slug: atsuta-jingu
-draft: true
+cardImage: "/images/cards/atsuta-jingu-wide.webp"
+draft: false
 ---
 
 ## 前言

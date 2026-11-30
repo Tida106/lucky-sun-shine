@@ -11,7 +11,8 @@ tags:
   - 仕事運
   - 茨城県
 slug: kashima-jingu
-draft: true
+cardImage: "/images/cards/kashima-jingu-wide.webp"
+draft: false
 ---
 
 ## はじめに

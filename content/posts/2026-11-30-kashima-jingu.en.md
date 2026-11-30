@@ -11,7 +11,8 @@ tags:
   - Career
   - Ibaraki
 slug: kashima-jingu
-draft: true
+cardImage: "/images/cards/kashima-jingu-wide.webp"
+draft: false
 ---
 
 ## Introduction
