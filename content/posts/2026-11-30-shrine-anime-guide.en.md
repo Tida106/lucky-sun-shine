@@ -1,6 +1,6 @@
 ---
-title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Girls und Panzer, Fruits Basket & Chihayafuru Locations"
-description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Oarai Isosaki Shrine (Girls und Panzer), Nikko Toshogu (Fruits Basket) and Omi Jingu (Chihayafuru), with highlights and visiting manners."
+title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Girls und Panzer, Fruits Basket, Chihayafuru & Lucky Star Locations"
+description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Oarai Isosaki Shrine (Girls und Panzer), Nikko Toshogu (Fruits Basket), Omi Jingu (Chihayafuru) and Washinomiya Shrine (Lucky Star), with highlights and visiting manners."
 date: "2026-11-30"
 updated: "2026-11-30"
 category: powerspots
@@ -32,6 +32,7 @@ This page gathers the anime-related shrines and temples we cover on this site, *
 | *Girls und Panzer* | [Oarai Isosaki Shrine](#garupan) | Ibaraki | The Kamiiso Torii and the stairs from the movie |
 | *Fruits Basket* | [Nikko Toshogu](#fruba) | Tochigi | Zodiac carvings and the "Sleeping Cat" |
 | *Chihayafuru* | [Omi Jingu](#chihaya) | Shiga | The home of competitive karuta and its title matches |
+| *Lucky Star* | [Washinomiya Shrine](#rakisuta) | Saitama | An old shrine called the "oldest great shrine in Kanto," and its anime ema |
 
 ---
 
@@ -88,6 +89,53 @@ The grounds also hold the Clock Museum, linked to the tradition that Emperor Ten
 
 *An individual guide to this shrine will be added to this site in the future.*
 
+## <span id="rakisuta"></span>*Lucky Star* — Washinomiya Shrine (Saitama)
+
+**Washinomiya Shrine** (Kuki, Saitama) appears in *Lucky Star* as "Takanomiya Shrine," the family shrine of the Hiiragi sisters. The anime put the shrine in the spotlight, and it became widely known as a pilgrimage spot.
+
+It is also an old shrine in its own right, recorded in the Kamakura-period chronicle *Azuma Kagami*, and is often called the "oldest great shrine in the Kanto region." It is known as the head shrine of the "Otori-sama" markets, and its Washinomiya Saibara Kagura is a nationally designated Important Intangible Folk Cultural Property.
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-newgate-1200.webp" srcset="/images/posts/washinomiya-newgate-640.webp 640w, /images/posts/washinomiya-newgate-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="The big torii gate and the street in front of Washinomiya Shrine">
+<figcaption>The vermilion torii at the shrine entrance. Across the road stands an old building with an "Otori Chaya" sign, a reminder of the old shrine town. Photo: Lukini / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized; shared under the same license)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-torii-1200.webp" srcset="/images/posts/washinomiya-torii-640.webp 640w, /images/posts/washinomiya-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The wooden torii of Washinomiya Shrine">
+<figcaption>A wooden torii hung with a sacred rope and paper streamers. The softened vermilion of its pillars gives it the dignity of an old shrine. Photo: Peter Schlömer / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-sando-1200.webp" srcset="/images/posts/washinomiya-sando-640.webp 640w, /images/posts/washinomiya-sando-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The approach and red lanterns at Washinomiya Shrine">
+<figcaption>Red lanterns line the stone-paved approach. The shrine building is at the far end, with the ema rack to the right. Photo: Peter Schlömer / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
+
+As you follow the approach, the shrine buildings and the ema rack come into view.
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-shaden-1200.webp" srcset="/images/posts/washinomiya-shaden-640.webp 640w, /images/posts/washinomiya-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="A shrine building at Washinomiya Shrine">
+<figcaption>A shrine building with layered, verdigris-green roofs. A visitor information sign stands in front, and a board fence and hedge quietly enclose the grounds. Photo: Peter Schlömer / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-shaden-roof-1200.webp" srcset="/images/posts/washinomiya-shaden-roof-640.webp 640w, /images/posts/washinomiya-shaden-roof-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The roof of a shrine building at Washinomiya Shrine">
+<figcaption>The roof, with crossed chigi finials and gold fittings showing, set against green trees and blue sky. Photo: Peter Schlömer / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized; shared under the same license)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-ema-1200.webp" srcset="/images/posts/washinomiya-ema-640.webp 640w, /images/posts/washinomiya-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="Ema votive plaques at Washinomiya Shrine">
+<figcaption>Along with ordinary wishes, the ema rack holds many plaques decorated with drawings of the series' characters. Photo: Nao Iizuka / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
+</figure>
+
+- **Address**: 1-6-1 Washinomiya, Kuki, Saitama
+- **Highlights**: The big wooden torii, the shrine buildings, the Kotenno Pond, the ema rack with plaques inspired by the series, and the Saibara Kagura
+- **Benefits**: As the head shrine of Otori-sama, it is known for belief in business prosperity and good fortune
+- **Access**: About 7–8 minutes on foot from Tobu Isesaki Line "Washinomiya Station"
+- **Suggested time**: About 20–30 minutes for a prayer visit, or 45–60 minutes to walk the grounds
+- **Good to know**: The ema are other visitors' wishes. Please be considerate when you take photos
+
+*An individual guide to this shrine will be added to this site in the future.*
+
 ---
 
 ## Manners for Anime Pilgrimages
@@ -126,7 +174,7 @@ A. Yes. Every place is appealing for its history and scenery as a shrine or temp
 
 - Shrines and temples that are anime pilgrimage spots are also **historic places of prayer**
 - *Demon Slayer*: **Kamado Shrine (Fukuoka) and Sensoji (Tokyo)**. *Your Name.*: **Suwa Taisha (Nagano), Keta Wakamiya Shrine (Gifu) and Suga Shrine (Tokyo)**
-- *Girls und Panzer*: **Oarai Isosaki Shrine (Ibaraki)**. *Fruits Basket*: **Nikko Toshogu (Tochigi)**. *Chihayafuru*: **Omi Jingu (Shiga)**
+- *Girls und Panzer*: **Oarai Isosaki Shrine (Ibaraki)**. *Fruits Basket*: **Nikko Toshogu (Tochigi)**. *Chihayafuru*: **Omi Jingu (Shiga)**. *Lucky Star*: **Washinomiya Shrine (Saitama)**
 - The keys to a good pilgrimage: **pray first, follow the photo rules, and check the latest information**
 
 Let your favorite series be the reason to visit a shrine, and enjoy the time you spend there.

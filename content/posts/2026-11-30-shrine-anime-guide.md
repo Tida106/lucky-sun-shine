@@ -1,6 +1,6 @@
 ---
-title: "アニメ聖地巡礼×神社まとめ｜鬼滅の刃・君の名は。・ガルパン・フルバ・ちはやふるゆかりの名社と巡り方"
-description: "アニメの聖地として知られる神社・寺を、作品別にまとめました。『鬼滅の刃』の竈門神社と浅草寺、『君の名は。』の諏訪大社と須賀神社、『ガールズ&パンツァー』の大洗磯前神社、『フルーツバスケット』の日光東照宮、『ちはやふる』の近江神宮を、見どころと参拝のマナーとあわせて紹介します。"
+title: "アニメ聖地巡礼×神社まとめ｜鬼滅の刃・君の名は。・ガルパン・フルバ・ちはやふる・らき☆すたゆかりの名社と巡り方"
+description: "アニメの聖地として知られる神社・寺を、作品別にまとめました。『鬼滅の刃』の竈門神社と浅草寺、『君の名は。』の諏訪大社と須賀神社、『ガールズ&パンツァー』の大洗磯前神社、『フルーツバスケット』の日光東照宮、『ちはやふる』の近江神宮、『らき☆すた』の鷲宮神社を、見どころと参拝のマナーとあわせて紹介します。"
 date: "2026-11-30"
 updated: "2026-11-30"
 category: powerspots
@@ -32,6 +32,7 @@ cardImage: "/images/cards/shrine-anime-guide-wide.webp"
 | 『ガールズ&パンツァー』 | [大洗磯前神社](#garupan) | 茨城県 | 神磯の鳥居と、劇場版の石段シーン |
 | 『フルーツバスケット』 | [日光東照宮](#fruba) | 栃木県 | 十二支の彫刻と「眠り猫」 |
 | 『ちはやふる』 | [近江神宮](#chihaya) | 滋賀県 | 競技かるたの聖地・名人位戦の舞台 |
+| 『らき☆すた』 | [鷲宮神社](#rakisuta) | 埼玉県 | 「関東最古の大社」ともいわれる古社・作品の絵馬 |
 
 ---
 
@@ -88,6 +89,53 @@ cardImage: "/images/cards/shrine-anime-guide-wide.webp"
 
 ※当サイトの個別ガイド記事は今後追加予定です
 
+## <span id="rakisuta"></span>『らき☆すた』— 鷲宮神社（埼玉県）
+
+**鷲宮神社**（埼玉県久喜市）は、『らき☆すた』で、主人公たちの親友・柊姉妹の実家「鷹宮神社」として描かれた神社です。アニメ化をきっかけに注目を集め、聖地巡礼の場所として広く知られるようになりました。
+
+本来は、鎌倉時代の歴史書『吾妻鏡』にも記される古社で、「関東最古の大社」ともいわれます。「お酉さま」の本社として知られ、奉納される鷲宮催馬楽神楽は国の重要無形民俗文化財です。
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-newgate-1200.webp" srcset="/images/posts/washinomiya-newgate-640.webp 640w, /images/posts/washinomiya-newgate-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="鷲宮神社の大鳥居と鳥居前の通り">
+<figcaption>神社の入口に立つ朱塗りの大鳥居。向かいには「大酉茶屋」の看板を掲げた古い建物が見え、門前町の面影が残ります。 写真：Lukini／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-torii-1200.webp" srcset="/images/posts/washinomiya-torii-640.webp 640w, /images/posts/washinomiya-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="鷲宮神社の木造の鳥居">
+<figcaption>しめ縄と紙垂が下がる木造の鳥居。柱の朱色が落ち着いた色合いで、古社らしい風格があります。 写真：Peter Schlömer／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-sando-1200.webp" srcset="/images/posts/washinomiya-sando-640.webp 640w, /images/posts/washinomiya-sando-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="鷲宮神社の参道と朱塗りの灯籠">
+<figcaption>石畳の参道の両脇に、朱塗りの灯籠が並びます。奥に社殿、右手に絵馬掛けが見えます。 写真：Peter Schlömer／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+境内の参道を進むと、社殿と絵馬掛けが見えてきます。
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-shaden-1200.webp" srcset="/images/posts/washinomiya-shaden-640.webp 640w, /images/posts/washinomiya-shaden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="鷲宮神社の社殿">
+<figcaption>緑青色の屋根が重なる社殿。手前には参拝の案内看板が立ち、板塀と生け垣が境内を静かに囲みます。 写真：Peter Schlömer／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-shaden-roof-1200.webp" srcset="/images/posts/washinomiya-shaden-roof-640.webp 640w, /images/posts/washinomiya-shaden-roof-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="鷲宮神社の社殿の屋根">
+<figcaption>交差した千木と金色の飾り金具がのぞく社殿の屋根。木々の緑と青空に映えます。 写真：Peter Schlömer／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）（同じライセンスで提供）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/washinomiya-ema-1200.webp" srcset="/images/posts/washinomiya-ema-640.webp 640w, /images/posts/washinomiya-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="798" loading="lazy" decoding="async" alt="鷲宮神社に奉納された絵馬">
+<figcaption>絵馬掛けには、願い事とともに、作品のキャラクターを描いた絵馬が数多く掛けられています。 写真：Nao Iizuka／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+- **所在地**: 埼玉県久喜市鷲宮1-6-1
+- **見どころ**: 木造の大鳥居、社殿、光天之池、作品の絵馬が掛かる絵馬掛け、鷲宮催馬楽神楽
+- **ご利益とされるもの**: お酉さまの本社として、商売繁盛や開運の信仰が知られています
+- **アクセス**: 東武伊勢崎線「鷲宮駅」から徒歩約7〜8分
+- **所要時間の目安**: 参拝だけなら約20〜30分、境内をじっくり歩くなら45〜60分
+- **ひとこと**: 絵馬は、ほかの参拝者の願い事です。撮影するときは、ひとことの配慮を忘れずに
+
+※当サイトの個別ガイド記事は今後追加予定です
+
 ---
 
 ## 聖地巡礼で気をつけたいこと
@@ -126,7 +174,7 @@ A. はい。どの場所も、神社やお寺としての歴史と景色が魅�
 
 - アニメ聖地になっている神社・寺は、**由緒ある祈りの場** でもある
 - 『鬼滅の刃』は **竈門神社（福岡）・浅草寺（東京）**、『君の名は。』は **諏訪大社（長野）・気多若宮神社（岐阜）・須賀神社（東京）**
-- 『ガールズ&パンツァー』は **大洗磯前神社（茨城）**、『フルーツバスケット』は **日光東照宮（栃木）**、『ちはやふる』は **近江神宮（滋賀）**
+- 『ガールズ&パンツァー』は **大洗磯前神社（茨城）**、『フルーツバスケット』は **日光東照宮（栃木）**、『ちはやふる』は **近江神宮（滋賀）**、『らき☆すた』は **鷲宮神社（埼玉）**
 - 巡礼のコツは、**まず参拝、撮影はマナーを守って、最新情報を確認**
 
 好きな作品をきっかけに、神社を訪ねる時間も楽しんでみてくださいね。
