@@ -550,17 +550,17 @@ export default function EnHomePage() {
       <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">
           <div className="mb-5">
-            <SunSpeechBubble>Here's what we've been gathering✨</SunSpeechBubble>
+            <SunSpeechBubble>A little luck boost for today, if you like✨</SunSpeechBubble>
           </div>
           <div className="flex items-end justify-between mb-8">
             <div>
               <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
                 <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-                <span>Latest Articles</span>
+                <span>Good-Luck Reads for Today</span>
               </h2>
               <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
             </div>
-            <span className="text-sm text-ink-500">{posts.length} articles</span>
+            <span className="text-sm text-ink-500">Latest {latest.length} articles</span>
           </div>
           {latest.length === 0 ? (
             <p className="text-ink-500 text-sm">Articles are being prepared.</p>

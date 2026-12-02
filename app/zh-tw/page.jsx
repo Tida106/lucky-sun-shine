@@ -554,17 +554,17 @@ export default function ZhTwHomePage() {
       <ScrollReveal as="section" delay={100} className="cv-section-lg max-w-6xl mx-auto px-4 py-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">
           <div className="mb-5">
-            <SunSpeechBubble>為你蒐集了這些文章✨</SunSpeechBubble>
+            <SunSpeechBubble>想稍微提升一下運氣的日子，歡迎來看看✨</SunSpeechBubble>
           </div>
           <div className="flex items-end justify-between mb-8">
             <div>
               <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
                 <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
-                <span>最新文章</span>
+                <span>今天想讀的開運故事</span>
               </h2>
               <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
             </div>
-            <span className="text-sm text-ink-500">{posts.length} 篇文章</span>
+            <span className="text-sm text-ink-500">最新 {latest.length} 篇</span>
           </div>
           {latest.length === 0 ? (
             <p className="text-ink-500 text-sm">文章準備中。</p>
