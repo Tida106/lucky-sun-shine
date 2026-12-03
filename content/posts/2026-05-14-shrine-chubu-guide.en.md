@@ -39,6 +39,7 @@ These revered shrines are easily accessible by Shinkansen, Chuo Main Line, and T
 | [Suwa Taisha](#suwa) | Nagano | Takeminakata-no-kami | Victory, Agricultural Protection | Chino Sta. / Shimosuwa Sta. |
 | [Togakushi Shrine](#togakushi) | Nagano | Ame-no-Tajikarao-no-mikoto and others | Good Fortune, Academic Success, Matchmaking | Nagano Sta. + Bus |
 | [Fujisan Hongu Sengen Taisha](#fujisan) | Shizuoka | Konohana-no-Sakuya-bime-no-mikoto | Safe Childbirth, Matchmaking, Ward off Evil | Fujinomiya Sta. |
+| [Atsuta Jingu](#atsuta) | Aichi | Atsuta-no-Okami (Amaterasu Omikami) | Victory, Career Luck, Ward off Evil | Jingu-mae Sta. |
 
 ---
 
@@ -78,9 +79,21 @@ Enshrining **Konohana-no-Sakuya-bime-no-mikoto**, this is the **head shrine for 
 
 → [Fujisan Hongu Sengen Taisha Visiting Guide: The Head Shrine of All Sengen Shrines Nationwide, with Sacred Mount Fuji as its Deity](/blog/fujisan-hongu-sengen-taisha/)
 
+## <span id="atsuta"></span>Atsuta Jingu (Aichi Prefecture) — Nagoya's Ancient Shrine of the Sacred Sword
+
+Atsuta Jingu enshrines **Atsuta-no-Okami (Amaterasu Omikami)** and is closely tied to **Kusanagi-no-Tsurugi, one of Japan's Three Sacred Treasures**. Its roughly 190,000 m² grounds are filled with **camphor trees said to be over 1,000 years old**, and the forest keeps a quiet atmosphere even in the middle of the city. It is also known for the **Nobunaga-bei wall, linked to Oda Nobunaga**.
+
+- **Location**: 1-1-1 Jingu, Atsuta Ward, Nagoya, Aichi
+- **Highlights**: The great camphor tree, Nobunaga-bei wall, Ichinomae Shrine, the treasure museum, the forest approach
+- **Access**: About 3 minutes on foot from Jingu-mae Station (Meitetsu Nagoya Line); also within walking distance of JR Atsuta Station
+- **Blessings**: Family safety, good fortune, warding off evil, victory, career luck
+- **Best Season**: Year-round (in central Nagoya, so easy to fit into an itinerary)
+
+→ [Atsuta Jingu Visitor's Guide: Nagoya's Shrine of the Sacred Sword, Nobunaga-bei and the Great Camphor](/blog/atsuta-jingu/)
+
 ## Model Itineraries for Exploring Chubu
 
-Here are some recommended plans if you want to visit all three shrines:
+Here are some recommended plans for visiting Chubu's main shrines:
 
 ### Classic Route: Nagano (Shinshu) 2 Days and 3 Nights
 
@@ -97,9 +110,13 @@ Here are some recommended plans if you want to visit all three shrines:
 
 -   **Day Trip from Tokyo**: Tokyo → Shinkansen to Shin-Fuji → Local train to Fujinomiya → Visit the shrine → Return to Tokyo (approx. half a day).
 
+### Day Trip from Nagoya: Atsuta Jingu
+
+- Nagoya Station → Meitetsu to Jingu-mae Station → Atsuta Jingu (main shrine, great camphor, Ichinomae Shrine) → meal in Nagoya and return
+
 ## Key Visiting Tips
 
-Here are some common tips when visiting these three shrines in Chubu:
+Here are some common tips when visiting the shrines of Chubu:
 
 -   **Be Mindful of Altitude**: Togakushi is around 1,000m (3,280 ft), Suwa just under 800m (2,620 ft), and Mount Fuji ranges from 0m to 3,776m (12,388 ft). Be prepared for temperature differences and sudden weather changes!
 -   **You can complete Suwa Taisha's Four-Shrine Pilgrimage in one day!**: If you collect Goshuin (shrine seals) from all four shrines, you'll receive a special **souvenir**.

@@ -39,6 +39,7 @@ With excellent access by Shinkansen and limited express trains, it's easy to pla
 | [Meiji Jingu](#meiji) | Shibuya, Tokyo | Emperor Meiji and Empress Shoken | Love and Relationship, National Peace | Harajuku Station |
 | [Enoshima Shrine](#enoshima) | Fujisawa, Kanagawa | Munakata Sanjojin (Three Munakata Goddesses) | Love and Relationship, Financial Luck, Performing Arts | Katase-Enoshima Station |
 | [Mitsumine Shrine](#mitsumine) | Chichibu, Saitama | Izanagi-no-Mikoto and Izanami-no-Mikoto | Warding off Evil, Exorcism | Seibu-Chichibu Station + Bus |
+| [Kashima Jingu](#kashima) | Kashima, Ibaraki | Takemikazuchi-no-Okami | Victory, Career Luck, Ward off Evil | Kashima-Jingu Station |
 
 ---
 
@@ -78,9 +79,21 @@ Enshrining **Izanagi-no-Mikoto and Izanami-no-Mikoto**, Mitsumine Shrine is a sa
 
 → [Mitsumine Shrine Visiting Guide: Chichibu's Foremost Power Spot Known for Okamisama Worship and Mitsutorii Gate](/blog/mitsumine-jinja/)
 
+## <span id="kashima"></span>Kashima Jingu (Ibaraki) — The God of Martial Arts and the Kaname-ishi Stone
+
+Kashima Jingu enshrines **Takemikazuchi-no-Okami**, and is one of the **foremost ancient shrines of eastern Japan**. Revered as the **god of martial arts** in the myth of the Transfer of the Land, it is also known for the legend of the **Kaname-ishi (keystone), said to hold down the giant catfish that causes earthquakes**.
+
+- **Location**: 2306-1 Miyanaka, Kashima, Ibaraki
+- **Highlights**: The vermilion Romon gate, the Oku-sando approach (Kashima forest), Okumiya, the Kaname-ishi, the deer park
+- **Access**: About 10 minutes on foot from Kashima-Jingu Station (JR Kashima Line / Kashima Rinkai Railway); about 2.5 hours from Tokyo Station by JR, or about 2 hours by highway bus
+- **Blessings**: Victory, career luck, warding off evil, support at life's turning points
+- **Best Season**: Year-round
+
+→ [Kashima Jingu Visitor's Guide: The God of Martial Arts and the Kaname-ishi Stone](/blog/kashima-jingu/)
+
 ## Model Itineraries for Exploring Kanto
 
-Here are some recommended plans if you want to visit all three shrines:
+Here are some recommended plans for visiting Kanto's main shrines:
 
 ### Classic: 2 Nights, 3 Days Based in Tokyo
 
@@ -96,9 +109,13 @@ Here are some recommended plans if you want to visit all three shrines:
 
 -   Early Morning - Seibu-Chichibu Station → Bus to Mitsumine Shrine → Half-day visit for the sea of clouds and Okunomiya → Return to Tokyo
 
+### Day Trip: Kashima Jingu
+
+- Tokyo Station → highway bus (or JR) to Kashima-Jingu Station → Romon gate, Oku-sando, Okumiya, Kaname-ishi → return to Tokyo (half a day to a full day)
+
 ## Key Visiting Tips
 
-Here are some common tips for visiting the three Kanto shrines:
+Here are some common tips for visiting the shrines of Kanto:
 
 -   **Avoid the center of Meiji Jingu's approach path**: The middle of the path is for the deities.
 -   **Enoshima Island is best visited at low tide**: Shops on the approach path may close early, so aim to arrive in the early afternoon.
