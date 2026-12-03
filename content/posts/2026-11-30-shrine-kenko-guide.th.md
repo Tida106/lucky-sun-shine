@@ -6,6 +6,7 @@ updated: "2026-11-30"
 category: "powerspots"
 tags: ["แก้เคราะห์", "ขอพรสุขภาพ", "ศาลเจ้า", "คู่มือฉบับสมบูรณ์"]
 draft: false
+cardImage: "/images/cards/shrine-kenko-guide-wide-th.webp"
 ---
 
 ## บทนำ

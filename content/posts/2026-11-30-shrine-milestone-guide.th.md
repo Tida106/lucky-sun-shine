@@ -6,6 +6,7 @@ updated: "2026-11-30"
 category: "powerspots"
 tags: ["จุดเปลี่ยนของชีวิต", "ไหว้ศาลเจ้าปีใหม่", "ศาลเจ้า", "คู่มือฉบับสมบูรณ์"]
 draft: false
+cardImage: "/images/cards/shrine-milestone-guide-wide-th.webp"
 ---
 
 ## บทนำ

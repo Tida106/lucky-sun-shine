@@ -6,6 +6,7 @@ updated: "2026-11-30"
 category: "powerspots"
 tags: ["โชคด้านการงาน", "ความก้าวหน้า", "โชคชัย", "ศาลเจ้า", "คู่มือฉบับสมบูรณ์"]
 draft: false
+cardImage: "/images/cards/shrine-shigoto-guide-wide-th.webp"
 ---
 
 ## บทนำ

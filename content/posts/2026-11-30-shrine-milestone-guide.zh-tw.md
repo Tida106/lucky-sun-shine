@@ -7,6 +7,7 @@ category: "powerspots"
 tags: ["人生轉折點", "初詣", "神社", "總合指南"]
 slug: "shrine-milestone-guide"
 draft: false
+cardImage: "/images/cards/shrine-milestone-guide-wide-zh-tw.webp"
 ---
 
 ## 前言

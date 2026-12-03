@@ -7,6 +7,7 @@ category: "powerspots"
 tags: ["工作運", "升遷開運", "勝運", "神社", "總合指南"]
 slug: "shrine-shigoto-guide"
 draft: false
+cardImage: "/images/cards/shrine-shigoto-guide-wide-zh-tw.webp"
 ---
 
 ## 前言

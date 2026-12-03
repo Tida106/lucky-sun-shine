@@ -7,6 +7,7 @@ category: "powerspots"
 tags: ["消災解厄", "健康祈願", "神社", "總合指南"]
 slug: "shrine-kenko-guide"
 draft: false
+cardImage: "/images/cards/shrine-kenko-guide-wide-zh-tw.webp"
 ---
 
 ## 前言
