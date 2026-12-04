@@ -5,6 +5,7 @@ date: "2026-12-05"
 category: "luck-habits"
 tags: ["2027年", "運勢", "星座", "西洋占星", "開運"]
 slug: "zodiac-ranking-2027"
+cardImage: "/images/cards/zodiac-ranking-2027-wide.webp"
 author: "太陽醬"
 draft: false
 ---

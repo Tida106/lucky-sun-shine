@@ -5,6 +5,7 @@ date: "2026-12-05"
 category: "luck-habits"
 tags: ["2027", "Fortune", "Zodiac Signs", "Western Astrology", "Good Luck"]
 slug: "zodiac-ranking-2027"
+cardImage: "/images/cards/zodiac-ranking-2027-wide.webp"
 draft: false
 ---
 
