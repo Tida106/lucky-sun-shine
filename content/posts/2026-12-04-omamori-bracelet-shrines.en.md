@@ -1,6 +1,6 @@
 ---
-title: "Bracelet Omamori from Shrines: 6 Shrines in Japan That Offer Wearable Charms"
-description: "Six Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi, Asagaya Shinmeigu and Koami. How to choose, wear and care for one, and what to do after a year."
+title: "Bracelet Omamori from Shrines: 5 Shrines in Japan That Offer Wearable Charms"
+description: "Five Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi and Asagaya Shinmeigu. How to choose, wear and care for one, and what to do after a year."
 date: "2026-12-04"
 category: "lucky-goods"
 tags: ["Omamori", "Bracelet", "Shrine", "Amulet", "Japan"]
@@ -12,7 +12,7 @@ draft: false
 
 Hello, this is Sun-chan from Lucky Sun Shine ☀️
 
-Instead of keeping an omamori in a bag, some people prefer to wear it on the wrist every day. This guide covers **six shrines whose official pages list a bracelet-style charm**. Offering amounts (hatsuho-ryo) can change, so each entry notes what the official page said.
+Instead of keeping an omamori in a bag, some people prefer to wear it on the wrist every day. This guide covers **five shrines whose official pages list a bracelet-style charm**. Offering amounts (hatsuho-ryo) can change, so each entry notes what the official page said.
 
 > Checked on December 4, 2026. Please confirm with each shrine before you go.
 
@@ -25,7 +25,6 @@ Instead of keeping an omamori in a bag, some people prefer to wear it on the wri
 | [Kamigamo Shrine](#kamigamo) | Kyoto | Afuhi Mamori | ¥2,000 per color |
 | [Akagi Shrine](#akagi) | Tokyo (Kagurazaka) | Mizuhiki bracelet (12 kinds) | ¥1,000 each |
 | [Asagaya Shinmeigu](#asagaya) | Tokyo (Suginami) | Kanmusubi lace bracelet | No amount in the page text |
-| [Koami Shrine](#koami) | Tokyo (Nihonbashi) | Bracelet charm | Not found on the pages checked |
 
 ## What a shrine bracelet is
 
@@ -82,17 +81,6 @@ Kinds include Tsukuyomi, Tsukuyomi (new), Rainbow Torii and Susanoo. The shrine 
 
 - <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Kanmusubi (official, Japanese)</a>
 
-## <span id="koami"></span>Koami Shrine (Tokyo, Nihonbashi)｜Bracelet charm
-
-Known as a shrine for strong fortune and warding off misfortune. Its official site says charms, talismans and bracelet charms are **items the shrine shares, not general merchandise**, and that **it does not mail charms**.
-
-We could not find bracelet types or prices on the official pages we checked, so no amount is given here. Please ask on site.
-
-The page also says that **repairs, exchanges and returns are not accepted for any reason**, and that the grounds are small and **have no facility for ritual burning**, so charms received at temples and similar items cannot be taken in. If you plan to return a charm, please check with the shrine first.
-
-- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami Shrine visitor information (official, Japanese)</a>
-- <a href="/en/blog/koami-shrine/" target="_blank">Our visitor guide</a>
-
 ## Choosing by what you hope for
 
 Shrine charms are not stones whose "effect" is set by type. As a rough guide:
@@ -101,7 +89,6 @@ Shrine charms are not stones whose "effect" is set by type. As a rough guide:
 - **Health**: Isonokami (revered for longevity and healing)
 - **Easy to wear daily**: Asagaya Shinmeigu (lace), Omiwa's Fukuju bracelet
 - **Traditional Japanese design**: Akagi (mizuhiki), Omiwa (magatama)
-- **Strong fortune and protection**: Koami
 
 No effect can be promised. Think of it as something that helps you steady your mind.
 
@@ -121,7 +108,7 @@ Charms are traditionally returned to the shrine **after about a year**. If you c
 
 - **Avoid resale items.** Charms are meant to be received at the shrine.
 - **Amounts change.** Check the official page before you go.
-- **Mail order varies by shrine.** Koami does not offer it.
+- **Mail order varies by shrine.** Isonokami, for example, has suspended mailing for now.
 - **Limited and seasonal items run out.**
 
 ## FAQ
@@ -133,7 +120,7 @@ A shrine bracelet is a charm offered by a shrine. A gemstone bracelet is jewelry
 Some shrines do not state any. Omiwa's official page did not give color meanings. Choose the color you like.
 
 **Q3. I can't visit. Can I still receive one?**
-It depends on the shrine. Asagaya Shinmeigu accepts mail orders for Kanmusubi; Isonokami has currently suspended mailing; Koami does not offer it.
+It depends on the shrine. Asagaya Shinmeigu accepts mail orders for Kanmusubi; Isonokami has currently suspended mailing.
 
 **Q4. Can I wear it with other shrines' charms?**
 It is generally considered fine. See <a href="/en/blog/omamori-guide/" target="_blank">our omamori guide</a> too.
@@ -148,10 +135,10 @@ It is generally considered fine. See <a href="/en/blog/omamori-guide/" target="_
 ## Summary
 
 - Shrine bracelets are **charms offered by shrines**.
-- This guide covers **six shrines** confirmed on official pages.
+- This guide covers **five shrines** confirmed on official pages.
 - Amounts change, so **check the official page first**.
 - Return the charm to the shrine after about a year.
 
 May you find the right one. May your days be bright as the sun ☀️
 
-Official pages: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Asagaya Shinmeigu</a>, <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami</a>
+Official pages: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Asagaya Shinmeigu</a>

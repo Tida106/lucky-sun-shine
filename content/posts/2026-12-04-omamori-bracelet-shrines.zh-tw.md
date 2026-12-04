@@ -1,6 +1,6 @@
 ---
-title: "神社的手環型御守推薦6選｜腕輪守・神結等可授與的神社與選法、配戴方式"
-description: "整理官方頁面可確認的6間神社的手環型御守：大神神社、石上神宮、上賀茂神社、赤城神社、阿佐谷神明宮、小網神社。選法、配戴方式、保養與一年後的處理一次看。"
+title: "神社的手環型御守推薦5選｜腕輪守・神結等可授與的神社與選法、配戴方式"
+description: "整理官方頁面可確認的5間神社的手環型御守：大神神社、石上神宮、上賀茂神社、赤城神社、阿佐谷神明宮。選法、配戴方式、保養與一年後的處理一次看。"
 date: "2026-12-04"
 category: "lucky-goods"
 tags: ["御守", "手環", "腕輪守", "神社", "日本"]
@@ -12,7 +12,7 @@ draft: false
 
 大家好，我是 Lucky Sun Shine 的太陽醬☀️
 
-與其把御守放在包包裡，不如**戴在手腕上，每天一起度過**。這篇整理了**官方頁面可確認有手環型御守的6間神社**。初穗料（領受御守時奉納的金額）可能調整，因此每項都註明官方頁面的內容。
+與其把御守放在包包裡，不如**戴在手腕上，每天一起度過**。這篇整理了**官方頁面可確認有手環型御守的5間神社**。初穗料（領受御守時奉納的金額）可能調整，因此每項都註明官方頁面的內容。
 
 > 確認日期：2026年12月4日。出發前請再次確認各神社的官方資訊。
 
@@ -25,7 +25,6 @@ draft: false
 | [上賀茂神社](#kamigamo) | 京都 | あふひまもり | 各色2,000日圓 |
 | [赤城神社](#akagi) | 東京・神樂坂 | 水引手環（共12種） | 各1,000日圓 |
 | [阿佐谷神明宮](#asagaya) | 東京・杉並 | 神結（神むすび） | 官方本文未記載金額 |
-| [小網神社](#koami) | 東京・日本橋 | 腕輪守 | 所查官方頁面未確認 |
 
 ## 神社的手環是什麼
 
@@ -82,17 +81,6 @@ draft: false
 
 - <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">神結（官方・日文）</a>
 
-## <span id="koami"></span>小網神社（東京・日本橋）｜腕輪守
-
-以「強運厄除之神」聞名。官方網站說明御守、神札、腕輪守是神社分享的「授與品」，**不是一般商品**，且**不提供授與品郵寄**。
-
-所查官方頁面未找到腕輪守的種類與價格，因此本文不列金額，請到現場確認。
-
-官方頁面也寫明：**不論任何理由，皆不受理修理、更換、退貨**；境內狹小，**沒有焚燒（御焚上）設備**，因此無法代為收下在寺院領受的御守、神札等。打算歸還御守的人，請先向神社確認。
-
-- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社 參拜說明（官方・日文）</a>
-- <a href="/blog/koami-shrine/" target="_blank">本站參拜指南</a>
-
 ## 依願望挑選的參考
 
 神社的御守不是由石頭種類決定「功效」的商品。挑選時的參考：
@@ -101,7 +89,6 @@ draft: false
 - **祈求健康**：石上神宮（自古被視為健康長壽之神）
 - **想要每天好配戴**：阿佐谷神明宮（蕾絲）、大神神社的福壽勾玉腕輪守
 - **喜歡日式設計**：赤城神社（水引）、大神神社（勾玉）
-- **祈求強運、厄除**：小網神社
 
 功效無法保證，建議當作「幫助自己穩定心情」的物品。
 
@@ -121,7 +108,7 @@ draft: false
 
 - **避免轉賣品。** 授與品是在神社領受的。
 - **初穗料會變動。** 出發前請看官方頁面。
-- **是否可郵寄因神社而異。** 小網神社不提供。
+- **是否可郵寄因神社而異。** 例如石上神宮目前暫停郵寄授與。
 - **限定品、季節品會售完。**
 
 ## 常見問題
@@ -133,7 +120,7 @@ draft: false
 神社不一定說明顏色意義。大神神社官方頁面也未確認顏色的意義，選喜歡的顏色即可。
 
 **Q3. 無法前往，有辦法領受嗎？**
-依神社而異。阿佐谷神明宮的神結可郵寄申請；石上神宮目前暫停郵寄授與；小網神社則不提供。
+依神社而異。阿佐谷神明宮的神結可郵寄申請；石上神宮目前暫停郵寄授與。
 
 **Q4. 可以和其他神社的御守一起戴嗎？**
 一般認為沒有問題。
@@ -146,10 +133,10 @@ draft: false
 ## 總結
 
 - 神社的手環是**神社授與的御守**。
-- 本文介紹官方頁面可確認的**6間神社**。
+- 本文介紹官方頁面可確認的**5間神社**。
 - 初穗料會變動，**出發前請看官方資訊**。
 - 一年左右歸還給授與的神社。
 
 希望你找到喜歡的那一條。願你的每一天都像太陽般明亮☀️
 
-官方頁面：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐谷神明宮</a>、<a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社</a>
+官方頁面：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐谷神明宮</a>
