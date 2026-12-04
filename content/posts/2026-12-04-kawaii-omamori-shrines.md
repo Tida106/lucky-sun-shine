@@ -62,6 +62,13 @@ draft: false
 
 縁結びの神社として知られ、公式の参拝ページに縁結びのお守りが写真つきで載っています。
 
+<figure class="photo">
+<img src="/images/posts/kawagoe-hikawa-ai-tai-1200.webp" srcset="/images/posts/kawagoe-hikawa-ai-tai-640.webp 640w, /images/posts/kawagoe-hikawa-ai-tai-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="川越氷川神社の桃色の鯛のおみくじが山のように積まれ、奥に大きな鯛の飾りがある様子">
+<figcaption>川越氷川神社の境内に並ぶ、桃色の鯛の縁結びおみくじ。写真：SL Wong / Pexels</figcaption>
+</figure>
+
+境内では、桃色の鯛の形をしたおみくじも人気です。お守りとあわせて見て回ると、かわいさが倍になります。
+
 - **さくらさく守り**：大切な縁が桜のように咲くことを願うお守り。**色や柄が1つずつ違い**、選ぶ楽しさがあります。1,000円。
 - **であいこい守**：新しい出会いを願う人向けのお守り。600円。
 - **縫いつけ守**：赤い糸つきの小さな布のお守りで、制服やハンカチに縫いつけて使えます。「勝ち」は1,000円。

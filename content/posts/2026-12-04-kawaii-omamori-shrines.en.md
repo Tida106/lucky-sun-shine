@@ -63,6 +63,13 @@ An old shrine in central Kanazawa, popular for its **polka-dot omamori**. The of
 
 Known as a shrine of connections, with photos of its relationship charms on the official visitor page.
 
+<figure class="photo">
+<img src="/images/posts/kawagoe-hikawa-ai-tai-1200.webp" srcset="/images/posts/kawagoe-hikawa-ai-tai-640.webp 640w, /images/posts/kawagoe-hikawa-ai-tai-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="A heap of pink sea-bream fortune slips with a large bream decoration behind them at Kawagoe Hikawa Shrine">
+<figcaption>Pink sea-bream love-fortune slips at Kawagoe Hikawa Shrine. Photo: SL Wong / Pexels (omikuji, not omamori)</figcaption>
+</figure>
+
+The grounds are also known for pink sea-bream fortune slips (omikuji). They make a cute pairing with the charms.
+
 - **Sakura-saku Mamori**: a charm hoping a precious bond will blossom like cherry flowers. **Color and pattern differ from piece to piece**, so choosing is fun. ¥1,000.
 - **Deai-koi Mamori**: for hoping to meet someone new. ¥600.
 - **Sew-on charm**: a small cloth charm with a red thread, to sew onto a uniform or handkerchief. The "victory" one is ¥1,000.

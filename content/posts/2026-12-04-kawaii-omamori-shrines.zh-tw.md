@@ -63,6 +63,13 @@ draft: false
 
 以「結緣之神」聞名，官方參拜頁面附照片列出結緣御守。
 
+<figure class="photo">
+<img src="/images/posts/kawagoe-hikawa-ai-tai-1200.webp" srcset="/images/posts/kawagoe-hikawa-ai-tai-640.webp 640w, /images/posts/kawagoe-hikawa-ai-tai-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="川越冰川神社堆成小山的粉紅鯛魚籤，後方有大型鯛魚裝飾">
+<figcaption>川越冰川神社境內的粉紅鯛魚結緣籤。攝影：SL Wong / Pexels（為籤詩，非御守）</figcaption>
+</figure>
+
+境內另有粉紅鯛魚造型的籤詩，也很受歡迎。與御守一起逛，可愛度加倍。
+
 - **櫻開守（さくらさく守り）**：祈願重要的緣分如櫻花般綻放。**顏色與花紋每個都不同**，挑選的過程很有趣。1,000日圓。
 - **邂逅戀守（であいこい守り）**：給期盼新邂逅的人。600日圓。
 - **縫上守（縫いつけ守り）**：附紅線的布製小御守，可縫在制服或手帕上。「必勝」為1,000日圓。
