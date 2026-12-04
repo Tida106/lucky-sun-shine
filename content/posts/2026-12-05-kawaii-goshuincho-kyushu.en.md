@@ -5,8 +5,9 @@ date: "2026-12-05"
 category: "lucky-goods"
 tags: ["Goshuincho", "Shrine Stamp Book", "Cute", "Kyushu", "Fukuoka", "Saga", "Shrine", "Miyajidake Shrine", "Koinoki Shrine", "Arahito Shrine", "Yutoku Inari Shrine"]
 slug: "kawaii-goshuincho-kyushu"
+cardImage: "/images/cards/kawaii-goshuincho-kyushu-wide.webp"
 author: "Sun-chan"
-draft: true
+draft: false
 ---
 
 Hello, this is Sun-chan from Lucky Sun Shine ☀️

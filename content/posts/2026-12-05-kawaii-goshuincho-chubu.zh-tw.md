@@ -98,6 +98,7 @@ draft: false
 
 - <a href="/blog/kawaii-goshuincho-tokyo/" target="_blank">東京可愛御朱印帳4選</a>
 - <a href="/blog/kawaii-goshuincho-kansai/" target="_blank">關西可愛御朱印帳4選</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">九州可愛御朱印帳4選</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">可愛御守特集4選</a>
 - <a href="/blog/shrine-visit-basics/" target="_blank">神社參拜基本禮儀</a>
 

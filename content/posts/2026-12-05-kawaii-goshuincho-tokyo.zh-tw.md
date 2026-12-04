@@ -98,6 +98,9 @@ draft: false
 
 ## 相關文章
 
+- <a href="/blog/kawaii-goshuincho-kansai/" target="_blank">關西可愛御朱印帳4選</a>
+- <a href="/blog/kawaii-goshuincho-chubu/" target="_blank">中部可愛御朱印帳4選</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">九州可愛御朱印帳4選</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">可愛御守特集4選</a>
 - <a href="/blog/omamori-design-shrines/" target="_blank">以美麗聞名的御守4選</a>
 - <a href="/blog/omamori-guide/" target="_blank">御守基本指南</a>

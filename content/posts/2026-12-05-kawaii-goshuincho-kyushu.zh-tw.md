@@ -5,8 +5,9 @@ date: "2026-12-05"
 category: "lucky-goods"
 tags: ["御朱印帳", "可愛", "九州", "福岡", "佐賀", "授與品", "神社", "宮地嶽神社", "戀木神社", "現人神社", "祐德稻荷神社"]
 slug: "kawaii-goshuincho-kyushu"
+cardImage: "/images/cards/kawaii-goshuincho-kyushu-wide.webp"
 author: "太陽醬"
-draft: true
+draft: false
 ---
 
 大家好，我是 Lucky Sun Shine 的太陽醬☀️

@@ -5,8 +5,9 @@ date: "2026-12-05"
 category: "lucky-goods"
 tags: ["สมุดโกชูอิน", "น่ารัก", "คิวชู", "ฟุกุโอกะ", "ซากะ", "ศาลเจ้า", "มิยาจิดาเกะ", "โคอิโนกิ", "อาราฮิโตะ", "ยูโทกุอินาริ"]
 slug: "kawaii-goshuincho-kyushu"
+cardImage: "/images/cards/kawaii-goshuincho-kyushu-wide.webp"
 author: "ซันจัง"
-draft: true
+draft: false
 ---
 
 สวัสดีค่ะ ซันจังจาก Lucky Sun Shine เองค่ะ ☀️

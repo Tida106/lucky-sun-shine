@@ -103,6 +103,8 @@ Yes, at the shrine office. Please pay your respects at the shrine first, then st
 ## Related articles
 
 - <a href="/blog/kawaii-goshuincho-tokyo/" target="_blank">4 Cute Goshuincho in Tokyo</a>
+- <a href="/blog/kawaii-goshuincho-chubu/" target="_blank">4 Cute Goshuincho in Chubu</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">4 Cute Goshuincho in Kyushu</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">4 Cute Lucky Charms Shrines</a>
 - <a href="/blog/omamori-guide/" target="_blank">Guide to Japanese Lucky Charms</a>
 - <a href="/blog/shrine-visit-basics/" target="_blank">Shrine Visit Basics</a>

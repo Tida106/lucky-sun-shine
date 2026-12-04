@@ -98,6 +98,7 @@ draft: false
 
 - <a href="/blog/kawaii-goshuincho-tokyo/" target="_blank">สมุดโกชูอินน่ารักในโตเกียว 4 แห่ง</a>
 - <a href="/blog/kawaii-goshuincho-kansai/" target="_blank">สมุดโกชูอินน่ารักในคันไซ 4 แห่ง</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">สมุดโกชูอินน่ารักในคิวชู 4 แห่ง</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">โอมาโมริน่ารัก 4 แห่ง</a>
 - <a href="/blog/shrine-visit-basics/" target="_blank">มารยาทพื้นฐานการไหว้ศาลเจ้า</a>
 

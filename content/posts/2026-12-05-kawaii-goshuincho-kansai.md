@@ -102,6 +102,8 @@ draft: false
 ## 関連記事
 
 - <a href="/blog/kawaii-goshuincho-tokyo/" target="_blank">東京で授かれるかわいい御朱印帳4選</a>
+- <a href="/blog/kawaii-goshuincho-chubu/" target="_blank">中部で授かれるかわいい御朱印帳4選</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">九州で授かれるかわいい御朱印帳4選</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">かわいいお守り特集4選</a>
 - <a href="/blog/omamori-guide/" target="_blank">お守りの基本ガイド</a>
 - <a href="/blog/shrine-visit-basics/" target="_blank">神社参拝の基本</a>

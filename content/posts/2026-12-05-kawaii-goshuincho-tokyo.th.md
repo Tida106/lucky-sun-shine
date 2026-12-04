@@ -98,6 +98,9 @@ draft: false
 
 ## บทความที่เกี่ยวข้อง
 
+- <a href="/blog/kawaii-goshuincho-kansai/" target="_blank">สมุดโกชูอินน่ารักในคันไซ 4 แห่ง</a>
+- <a href="/blog/kawaii-goshuincho-chubu/" target="_blank">สมุดโกชูอินน่ารักในชูบุ 4 แห่ง</a>
+- <a href="/blog/kawaii-goshuincho-kyushu/" target="_blank">สมุดโกชูอินน่ารักในคิวชู 4 แห่ง</a>
 - <a href="/blog/kawaii-omamori-shrines/" target="_blank">โอมาโมริน่ารัก 4 แห่ง</a>
 - <a href="/blog/omamori-design-shrines/" target="_blank">โอมาโมริสวยๆ 4 แห่ง</a>
 - <a href="/blog/omamori-guide/" target="_blank">คู่มือโอมาโมริ</a>

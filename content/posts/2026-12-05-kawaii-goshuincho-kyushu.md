@@ -5,7 +5,8 @@ date: "2026-12-05"
 category: "lucky-goods"
 tags: ["御朱印帳", "かわいい", "九州", "福岡", "佐賀", "授与品", "神社", "宮地嶽神社", "恋木神社", "現人神社", "祐徳稲荷神社"]
 slug: "kawaii-goshuincho-kyushu"
-draft: true
+cardImage: "/images/cards/kawaii-goshuincho-kyushu-wide.webp"
+draft: false
 ---
 
 こんにちは、Lucky Sun Shine の太陽ちゃんです☀️
