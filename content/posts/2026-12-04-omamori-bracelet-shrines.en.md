@@ -6,6 +6,7 @@ category: "lucky-goods"
 tags: ["Omamori", "Bracelet", "Shrine", "Amulet", "Japan"]
 slug: "omamori-bracelet-shrines"
 author: "Sun-chan"
+cardImage: "/images/cards/omamori-bracelet-shrines-wide.webp"
 draft: false
 ---
 

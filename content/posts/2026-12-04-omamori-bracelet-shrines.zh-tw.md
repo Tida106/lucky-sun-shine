@@ -6,6 +6,7 @@ category: "lucky-goods"
 tags: ["御守", "手環", "腕輪守", "神社", "日本"]
 slug: "omamori-bracelet-shrines"
 author: "太陽醬"
+cardImage: "/images/cards/omamori-bracelet-shrines-wide.webp"
 draft: false
 ---
 

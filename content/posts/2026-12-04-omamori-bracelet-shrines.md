@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["お守り", "ブレスレット", "腕輪守", "神社", "授与品"]
 slug: "omamori-bracelet-shrines"
+cardImage: "/images/cards/omamori-bracelet-shrines-wide.webp"
 draft: false
 ---
 

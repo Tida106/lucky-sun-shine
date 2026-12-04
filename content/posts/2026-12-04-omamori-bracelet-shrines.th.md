@@ -6,6 +6,7 @@ category: "lucky-goods"
 tags: ["โอมาโมริ", "สร้อยข้อมือ", "ศาลเจ้า", "ญี่ปุ่น"]
 slug: "omamori-bracelet-shrines"
 author: "ซันจัง"
+cardImage: "/images/cards/omamori-bracelet-shrines-wide.webp"
 draft: false
 ---
 
