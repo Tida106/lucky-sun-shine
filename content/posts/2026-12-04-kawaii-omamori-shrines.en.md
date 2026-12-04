@@ -1,9 +1,9 @@
 ---
-title: "4 Cute Omamori Shrines: Hello Kitty, Polka Dots, Cherry Blossom and Dove Bell Charms at Togo, Ishiura, Kawagoe Hikawa and Tsurugaoka Hachimangu"
-description: "A guide to cute omamori that lift your mood: Togo Shrine in Harajuku, Ishiura Shrine in Kanazawa, Kawagoe Hikawa Shrine and Tsurugaoka Hachimangu, including only charms whose photos and offering amounts appear on the official pages."
+title: "4 Cute Omamori Shrines: Hello Kitty, Polka Dots, Lily of the Valley and Cherry Blossom Charms at Togo, Ishiura, Tokyo Daijingu and Kawagoe Hikawa"
+description: "A guide to cute omamori that lift your mood: Togo Shrine in Harajuku, Ishiura Shrine in Kanazawa, Tokyo Daijingu and Kawagoe Hikawa Shrine, including only charms whose photos and offering amounts appear on the official pages."
 date: "2026-12-04"
 category: "lucky-goods"
-tags: ["Omamori", "Cute", "Charms", "Shrine", "Togo Shrine", "Ishiura Shrine", "Kawagoe Hikawa", "Tsurugaoka Hachimangu"]
+tags: ["Omamori", "Cute", "Charms", "Shrine", "Togo Shrine", "Ishiura Shrine", "Tokyo Daijingu", "Kawagoe Hikawa"]
 slug: "kawaii-omamori-shrines"
 author: "Sun-chan"
 draft: false
@@ -24,7 +24,7 @@ This guide picks **popular cute omamori** from four shrines whose **official pag
 | [Togo Shrine](#togo) | Tokyo, Harajuku | Hello Kitty charm, My Melody charm, BEAMS collaboration | ¥700–¥1,000 |
 | [Ishiura Shrine](#ishiura) | Ishikawa, Kanazawa | 49 colorful polka-dot charms, with the mascot Kima-chan | ¥1,000–¥1,500 |
 | [Kawagoe Hikawa Shrine](#kawagoe) | Saitama | Cherry-blossom patterns, Deai-koi charm | ¥600–¥1,000 |
-| [Tsurugaoka Hachimangu](#tsurugaoka) | Kanagawa | Plum and cherry, dove and bell, folded crane | ¥800–¥1,000 |
+| [Tokyo Daijingu](#daijingu) | Tokyo | Charms shaped like white lily of the valley | ¥800 each |
 
 ## How to choose a cute charm
 
@@ -71,17 +71,17 @@ Known as a shrine of connections, with photos of its relationship charms on the 
 - <a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">Kawagoe Hikawa visitor guide (official, charm photos)</a>
 - <a href="https://www.kawagoehikawa.jp/hatsumoude/ohuda/" rel="noopener" target="_blank">Kawagoe Hikawa charm list (official, amounts)</a>
 
-## <span id="tsurugaoka"></span>Tsurugaoka Hachimangu (Kanagawa)｜Hana-mamori, Hato-suzu and Orizuru
+## <span id="daijingu"></span>Tokyo Daijingu (Tokyo)｜Charms shaped like lily of the valley
 
-The official charm page shows charms with motifs tied to the shrine, with photos and amounts.
+Tokyo Daijingu's lily-of-the-valley charms are repeatedly introduced as cute omamori in travel media. The official charm page shows **white lily-of-the-valley charms with photos**.
 
-- **Hana-mamori**: decorated with plum and cherry blossoms. ¥800.
-- **Hato-suzu Mamori**: a dove, regarded as Hachiman's messenger, with a bell. ¥1,000.
-- **Orizuru Mamori**: a cute crane motif. ¥1,000.
+- **Enmusubi Suzuran-mamori (¥800 each)**: shaped like the pure white lily of the valley, whose flower language is "happiness will come". The official page introduces it as especially popular among its relationship charms.
+- **Suzuran Beads Charm (¥800 each)**: lily-of-the-valley flowers made of beads.
+- **Enmusubi Netsuke Charm (¥800 each)**: a metal charm with the shrine crest, in red, green, purple and pink.
 
-**Note**: there are many kinds, so look at the photos on the official page first.
+**Note**: the official site has a page on receiving charms by mail.
 
-- <a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">Tsurugaoka Hachimangu charms (official, Japanese)</a>
+- <a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">Tokyo Daijingu charms (official, Japanese)</a>
 
 ## Receiving and carrying
 
@@ -100,7 +100,7 @@ It is generally considered fine. See <a href="/en/blog/omamori-guide/" target="_
 A design you love is a good reason to keep one with you. It also helps to read the official description of the wish.
 
 **Q3. I can't visit. Can I receive one by mail?**
-It depends. Kawagoe Hikawa does not mail charms. For Togo Shrine, Ishiura Shrine and Tsurugaoka Hachimangu, we could not confirm mail-order on the pages we checked.
+It depends. Kawagoe Hikawa does not mail charms. Tokyo Daijingu explains mail-order on its official site. For Togo Shrine and Ishiura Shrine, we could not confirm mail-order on the pages we checked.
 
 ## Related articles
 
@@ -114,9 +114,9 @@ It depends. Kawagoe Hikawa does not mail charms. For Togo Shrine, Ishiura Shrine
 ## Summary
 
 - We chose cute omamori from **four shrines whose official pages show photos and amounts**.
-- Choosing by motif (polka dots, cherry blossom, dove) helps you find one you love.
+- Choosing by motif (polka dots, lily of the valley, cherry blossom) helps you find one you love.
 - Charms can change, so **check the official page before you go.**
 
 May you find the one that suits you. May your days be bright as the sun ☀️
 
-Official pages: <a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">Togo Shrine</a>, <a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">Ishiura Shrine</a>, <a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">Kawagoe Hikawa</a>, <a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">Tsurugaoka Hachimangu</a>
+Official pages: <a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">Togo Shrine</a>, <a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">Ishiura Shrine</a>, <a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">Kawagoe Hikawa</a>, <a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">Tokyo Daijingu</a>

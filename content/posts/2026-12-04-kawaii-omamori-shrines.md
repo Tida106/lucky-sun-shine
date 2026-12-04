@@ -1,9 +1,9 @@
 ---
-title: "かわいいお守り特集4選｜キティ・水玉・桜・鳩鈴が見つかる東郷神社・石浦神社・川越氷川神社・鶴岡八幡宮"
-description: "持っているだけで気分が上がる、かわいいお守りの特集。原宿の東郷神社、金沢の石浦神社、川越氷川神社、鶴岡八幡宮から、公式ページで写真と初穂料を確認できたお守りだけを紹介します。"
+title: "かわいいお守り特集4選｜キティ・水玉・鈴蘭・桜が見つかる東郷神社・石浦神社・東京大神宮・川越氷川神社"
+description: "持っているだけで気分が上がる、かわいいお守りの特集。原宿の東郷神社、金沢の石浦神社、東京大神宮、川越氷川神社から、公式ページで写真と初穂料を確認できたお守りだけを紹介します。"
 date: "2026-12-04"
 category: "lucky-goods"
-tags: ["お守り", "かわいい", "授与品", "神社", "東郷神社", "石浦神社", "川越氷川神社", "鶴岡八幡宮"]
+tags: ["お守り", "かわいい", "授与品", "神社", "東郷神社", "石浦神社", "東京大神宮", "川越氷川神社"]
 slug: "kawaii-omamori-shrines"
 draft: false
 ---
@@ -23,7 +23,7 @@ draft: false
 | [東郷神社](#togo) | 東京・原宿 | キティ守、マイメロディ守、BEAMSコラボのしあわせ守 | 700円〜1,000円 |
 | [石浦神社](#ishiura) | 石川・金沢 | 全49種のカラフルな水玉守、きまちゃん付 | 1,000円〜1,500円 |
 | [川越氷川神社](#kawagoe) | 埼玉 | 桜の柄、であいこい守 | 600円〜1,000円 |
-| [鶴岡八幡宮](#tsurugaoka) | 神奈川 | 梅と桜の花守、鳩と鈴、折鶴 | 800円〜1,000円 |
+| [東京大神宮](#daijingu) | 東京 | 白い鈴蘭をかたどったお守り | 各800円 |
 
 ## かわいいお守りの選び方
 
@@ -70,17 +70,17 @@ draft: false
 - <a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越氷川神社 ご参拝（公式・お守りの写真）</a>
 - <a href="https://www.kawagoehikawa.jp/hatsumoude/ohuda/" rel="noopener" target="_blank">川越氷川神社 お札・お守り（公式・初穂料）</a>
 
-## <span id="tsurugaoka"></span>鶴岡八幡宮（神奈川）｜花守・鳩鈴守・折鶴守
+## <span id="daijingu"></span>東京大神宮（東京）｜鈴蘭の花をかたどったお守り
 
-鎌倉を代表する神社。公式のお守りのページには、神社にゆかりのあるモチーフのお守りが、写真と初穂料つきで載っています。
+東京大神宮の鈴蘭のお守りは、旅行メディアでもかわいいお守りとして繰り返し紹介されています。公式の授与品ページには、**白い鈴蘭をかたどったお守りが写真つき**で載っています。
 
-- **花守**：梅と桜をあしらったお守り。800円。
-- **鳩鈴守**：八幡様の使いとされる鳩と鈴のお守り。1,000円。
-- **折鶴守**：鶴のモチーフがかわいいお守り。1,000円。
+- **縁結び鈴蘭守（各800円）**：「幸福が訪れる」という花言葉をもつ鈴蘭の純白の花をかたどったお守り。縁結びのお守りの中でも特に人気があると、公式ページで紹介されています。
+- **鈴蘭ビーズ守（各800円）**：鈴蘭の花をビーズであらわした、愛らしいお守りです。
+- **縁結び根付守（各800円）**：社紋の「花菱」が入った金属製。赤・緑・紫・ピンクの4色があります。
 
-**ポイント**：種類が多いので、公式ページの写真で好みを見つけてから出かけると選びやすくなります。
+**ポイント**：公式サイトには、参拝できない方向けの郵送授与のご案内ページもあります。
 
-- <a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">鶴岡八幡宮 お守り（公式）</a>
+- <a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">東京大神宮 お神札・お守り（公式）</a>
 
 ## 受けるとき・持つときの注意
 
@@ -99,7 +99,7 @@ draft: false
 好きなデザインを選ぶことは、大切に持ち続ける理由になります。願いの内容も公式の説明で確認してみてください。
 
 **Q3. 行けないときは郵送で授かれますか？**
-神社によって異なります。川越氷川神社は郵送を行っていません。東郷神社・石浦神社・鶴岡八幡宮は、今回確認したページでは郵送の案内を確認できていません。
+神社によって異なります。川越氷川神社は郵送を行っていません。東京大神宮は、公式サイトに郵送授与のご案内ページがあります。東郷神社・石浦神社は、今回確認したページでは郵送の案内を確認できていません。
 
 ## 関連記事
 
@@ -113,9 +113,9 @@ draft: false
 ## まとめ
 
 - かわいいお守りを、**公式ページで写真と初穂料を確認できた4社**から選びました。
-- モチーフ（水玉、桜、鳩など）で選ぶと、好みに出会いやすくなります。
+- モチーフ（水玉、鈴蘭、桜など）で選ぶと、好みに出会いやすくなります。
 - 授与品は変わることがあるため、**お出かけ前に公式ページをご確認ください。**
 
 あなたにぴったりのお守りに出会えますように。太陽のように明るい毎日を☀️
 
-参考（公式）：<a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">東郷神社</a>、<a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">石浦神社</a>、<a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越氷川神社</a>、<a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">鶴岡八幡宮</a>
+参考（公式）：<a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">東郷神社</a>、<a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">石浦神社</a>、<a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越氷川神社</a>、<a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">東京大神宮</a>

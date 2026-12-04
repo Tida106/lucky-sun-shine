@@ -1,9 +1,9 @@
 ---
-title: "可愛御守特集4選｜Hello Kitty、水玉、櫻花、鴿鈴｜東鄉神社・石浦神社・川越冰川神社・鶴岡八幡宮"
-description: "光是帶著就心情變好的可愛御守特集。從原宿的東鄉神社、金澤的石浦神社、川越冰川神社、鶴岡八幡宮中，只挑選官方頁面能看到照片與初穗料的御守。"
+title: "可愛御守特集4選｜Hello Kitty、水玉、鈴蘭、櫻花｜東鄉神社・石浦神社・東京大神宮・川越冰川神社"
+description: "光是帶著就心情變好的可愛御守特集。從原宿的東鄉神社、金澤的石浦神社、東京大神宮、川越冰川神社中，只挑選官方頁面能看到照片與初穗料的御守。"
 date: "2026-12-04"
 category: "lucky-goods"
-tags: ["御守", "可愛", "授與品", "神社", "東鄉神社", "石浦神社", "川越冰川神社", "鶴岡八幡宮"]
+tags: ["御守", "可愛", "授與品", "神社", "東鄉神社", "石浦神社", "東京大神宮", "川越冰川神社"]
 slug: "kawaii-omamori-shrines"
 author: "太陽醬"
 draft: false
@@ -24,7 +24,7 @@ draft: false
 | [東鄉神社](#togo) | 東京・原宿 | Hello Kitty守、美樂蒂守、BEAMS聯名 | 700〜1,000日圓 |
 | [石浦神社](#ishiura) | 石川・金澤 | 全49種繽紛水玉守、附吉祥物「きまちゃん」 | 1,000〜1,500日圓 |
 | [川越冰川神社](#kawagoe) | 埼玉 | 櫻花花紋、邂逅戀守 | 600〜1,000日圓 |
-| [鶴岡八幡宮](#tsurugaoka) | 神奈川 | 梅與櫻的花守、鴿與鈴、紙鶴 | 800〜1,000日圓 |
+| [東京大神宮](#daijingu) | 東京 | 白色鈴蘭造型的御守 | 各800日圓 |
 
 ## 挑選可愛御守的重點
 
@@ -71,17 +71,17 @@ draft: false
 - <a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越冰川神社 參拜說明（官方・御守照片）</a>
 - <a href="https://www.kawagoehikawa.jp/hatsumoude/ohuda/" rel="noopener" target="_blank">川越冰川神社 神札・御守一覽（官方・初穗料）</a>
 
-## <span id="tsurugaoka"></span>鶴岡八幡宮（神奈川）｜花守・鳩鈴守・折鶴守
+## <span id="daijingu"></span>東京大神宮（東京）｜鈴蘭花造型的御守
 
-官方御守頁面附照片與初穗料，列出與神社淵源相關的圖樣。
+東京大神宮的鈴蘭御守，在旅遊媒體上屢次被介紹為可愛的御守。官方授與品頁面**附照片列出白色鈴蘭造型的御守**。
 
-- **花守**：以梅與櫻為裝飾。800日圓。
-- **鳩鈴守**：八幡神的使者鴿子與鈴鐺。1,000日圓。
-- **折鶴守**：可愛的鶴圖樣。1,000日圓。
+- **結緣鈴蘭守（各800日圓）**：以花語為「幸福將至」的純白鈴蘭為造型，官方頁面介紹為結緣御守中特別受歡迎的一款。
+- **鈴蘭串珠守（各800日圓）**：以串珠呈現鈴蘭花，可愛討喜的御守。
+- **結緣根付守（各800日圓）**：附社紋「花菱」的金屬御守，有紅、綠、紫、粉紅4色。
 
-**補充**：種類很多，建議先看官方頁面的照片。
+**補充**：官方網站有給無法前往者的郵寄授與說明頁面。
 
-- <a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">鶴岡八幡宮 御守（官方・日文）</a>
+- <a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">東京大神宮 神札・御守（官方・日文）</a>
 
 ## 領受與攜帶的注意
 
@@ -100,7 +100,7 @@ draft: false
 喜歡的設計也是願意長久帶著的理由。也請看看官方對祈願內容的說明。
 
 **Q3. 無法前往，可以郵寄領受嗎？**
-依神社而異。川越冰川神社不郵寄；東鄉神社、石浦神社與鶴岡八幡宮在本次查看的頁面上未能確認郵寄說明。
+依神社而異。川越冰川神社不郵寄；東京大神宮的官方網站有郵寄授與說明；東鄉神社與石浦神社在本次查看的頁面上未能確認郵寄說明。
 
 ## 相關文章
 
@@ -112,9 +112,9 @@ draft: false
 ## 總結
 
 - 從**官方頁面能看到照片與初穗料的4間神社**，挑選可愛的御守。
-- 用圖樣（水玉、櫻花、鴿子等）挑選，更容易遇到喜歡的那一個。
+- 用圖樣（水玉、鈴蘭、櫻花等）挑選，更容易遇到喜歡的那一個。
 - 授與品可能變動，**出發前請看官方頁面**。
 
 希望你找到適合你的御守。願你的每一天都像太陽般明亮☀️
 
-官方頁面：<a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">東鄉神社</a>、<a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">石浦神社</a>、<a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越冰川神社</a>、<a href="https://www.hachimangu.or.jp/pray/omamori.html" rel="noopener" target="_blank">鶴岡八幡宮</a>
+官方頁面：<a href="https://togojinja.or.jp/amulet" rel="noopener" target="_blank">東鄉神社</a>、<a href="https://www.ishiura.jp/omamori/index.html" rel="noopener" target="_blank">石浦神社</a>、<a href="https://www.kawagoehikawa.jp/gosanpai/" rel="noopener" target="_blank">川越冰川神社</a>、<a href="https://www.tokyodaijingu.or.jp/ofuda_omamori/index.html" rel="noopener" target="_blank">東京大神宮</a>
