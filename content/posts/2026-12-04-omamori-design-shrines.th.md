@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["โอมาโมริ", "สวย", "ลูกไม้", "ศาลเจ้า", "ชิโมงาโมะ", "เฮอันจิงงู", "คันดะเมียวจิน", "ซากุระจิงงู"]
 slug: "omamori-design-shrines"
+cardImage: "/images/cards/omamori-design-shrines-wide.webp"
 author: "ซันจัง"
 draft: false
 ---

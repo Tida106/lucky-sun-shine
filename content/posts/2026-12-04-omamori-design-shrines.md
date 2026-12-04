@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["お守り", "綺麗", "レース御守", "授与品", "神社", "下鴨神社", "平安神宮", "神田明神", "桜神宮"]
 slug: "omamori-design-shrines"
+cardImage: "/images/cards/omamori-design-shrines-wide.webp"
 draft: false
 ---
 

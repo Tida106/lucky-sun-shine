@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["Omamori", "Beautiful", "Lace charm", "Charms", "Shrine", "Shimogamo", "Heian Jingu", "Kanda Myojin", "Sakura Jingu"]
 slug: "omamori-design-shrines"
+cardImage: "/images/cards/omamori-design-shrines-wide.webp"
 author: "Sun-chan"
 draft: false
 ---

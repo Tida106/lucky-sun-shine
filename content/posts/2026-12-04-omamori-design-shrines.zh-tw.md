@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["御守", "漂亮", "蕾絲御守", "授與品", "神社", "下鴨神社", "平安神宮", "神田明神", "櫻神宮"]
 slug: "omamori-design-shrines"
+cardImage: "/images/cards/omamori-design-shrines-wide.webp"
 author: "太陽醬"
 draft: false
 ---
