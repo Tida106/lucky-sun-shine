@@ -108,6 +108,8 @@ draft: false
 - 人気のものは売り切れや授与停止があるため、公式情報の確認が大切です。
 - 初穂料や授与方法は変わることがあります。
 
+ブレスレット型のお守りだけを詳しく知りたい方は、[神社のブレスレット型お守りおすすめ6選](/blog/omamori-bracelet-shrines/)もどうぞ。
+
 ※掲載情報は、各神社の公式サイトと紹介記事をもとにまとめています。最新の内容は、各神社の公式情報でご確認ください。
 
 参考：[サムハラ神社 御神環守](https://samuhara.or.jp/en/ring.php)、[出雲大社 授与品一覧（PDF）](https://izumooyashiro.or.jp/wp-content/uploads/2021/08/omamoriichiran3.pdf)、[いろはに本舗](https://irohanihonpo.com/omamorinecklace/)、[神社DEGO（大神神社）](https://jinja-dego.com/omiwa-braceletkouka/)、[中央線が好きだ。web（阿佐ヶ谷神明宮）](https://chuosuki.jp/25069/)
