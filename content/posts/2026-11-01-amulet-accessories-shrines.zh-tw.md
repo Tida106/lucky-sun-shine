@@ -112,4 +112,6 @@ draft: false
 
 參考：[サムハラ神社 護身戒指頁面](https://samuhara.or.jp/en/ring.php)、[出雲大社 授與品一覽（PDF）](https://izumooyashiro.or.jp/wp-content/uploads/2021/08/omamoriichiran3.pdf)、[いろはに本舗](https://irohanihonpo.com/omamorinecklace/)、[神社DEGO（大神神社）](https://jinja-dego.com/omiwa-braceletkouka/)、[中央線が好きだ。web（阿佐谷神明宮）](https://chuosuki.jp/25069/)
 
+只想看手環型御守的話，請見[神社的手環型御守推薦6選](/blog/omamori-bracelet-shrines/)。
+
 願你的每一天，都像太陽一樣明亮☀️

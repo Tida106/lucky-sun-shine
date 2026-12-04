@@ -112,4 +112,6 @@ draft: false
 
 แหล่งอ้างอิง: [หน้าแหวนของศาลเจ้าซามุฮาระ](https://samuhara.or.jp/en/ring.php), [รายการเครื่องรางอิซูโมะไทฉะ (PDF)](https://izumooyashiro.or.jp/wp-content/uploads/2021/08/omamoriichiran3.pdf), [Irohanihonpo](https://irohanihonpo.com/omamorinecklace/), [Jinja DEGO (โอมิวะ)](https://jinja-dego.com/omiwa-braceletkouka/), [Chuosen ga suki da (อาซางายะ ชินเมกู)](https://chuosuki.jp/25069/)
 
+หากสนใจเฉพาะสร้อยข้อมือโอมาโมริ ดู[สร้อยข้อมือโอมาโมริจากศาลเจ้า 6 แห่ง](/th/blog/omamori-bracelet-shrines/)
+
 ขอให้ทุกวันของคุณสดใสเหมือนดวงอาทิตย์☀️

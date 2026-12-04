@@ -1,0 +1,155 @@
+---
+title: "Bracelet Omamori from Shrines: 6 Shrines in Japan That Offer Wearable Charms"
+description: "Six Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi, Asagaya Shinmeigu and Koami. How to choose, wear and care for one, and what to do after a year."
+date: "2026-12-04"
+category: "lucky-goods"
+tags: ["Omamori", "Bracelet", "Shrine", "Amulet", "Japan"]
+slug: "omamori-bracelet-shrines"
+author: "Sun-chan"
+draft: false
+---
+
+Hello, this is Sun-chan from Lucky Sun Shine ☀️
+
+Instead of keeping an omamori in a bag, some people prefer to wear it on the wrist every day. This guide covers **six shrines whose official pages list a bracelet-style charm**. Offering amounts (hatsuho-ryo) can change, so each entry notes what the official page said.
+
+> Checked on December 4, 2026. Please confirm with each shrine before you go.
+
+## Quick comparison
+
+| Shrine | Area | Charm | Offering (per official page) |
+|---|---|---|---|
+| [Omiwa Shrine](#omiwa) | Nara | Magatama bracelet charms (2 kinds) | ¥4,000 / ¥1,500 |
+| [Isonokami Shrine](#isonokami) | Nara | Magatama bracelet charm | ¥3,000 |
+| [Kamigamo Shrine](#kamigamo) | Kyoto | Afuhi Mamori | ¥2,000 per color |
+| [Akagi Shrine](#akagi) | Tokyo (Kagurazaka) | Mizuhiki bracelet (12 kinds) | ¥1,000 each |
+| [Asagaya Shinmeigu](#asagaya) | Tokyo (Suginami) | Kanmusubi lace bracelet | No amount in the page text |
+| [Koami Shrine](#koami) | Tokyo (Nihonbashi) | Bracelet charm | Not found on the pages checked |
+
+## What a shrine bracelet is
+
+Shrine charms are not retail products. They are items the shrine **shares with visitors**. Bracelet types come in a few styles:
+
+- **Magatama type**: bracelets modeled on the comma-shaped bead (Omiwa, Isonokami)
+- **Lace type**: a woven lace bracelet (Asagaya Shinmeigu's Kanmusubi)
+- **Mizuhiki type**: made with traditional Japanese decorative cord (Akagi Shrine)
+- **Crest type**: shaped after the shrine's crest (Kamigamo's double-leaf hollyhock)
+
+## <span id="omiwa"></span>Omiwa Shrine (Nara)｜Magatama bracelet charms
+
+The official page lists two magatama bracelet charms.
+
+- **Komochi Magatama Bracelet Charm**: yellow, purple, white, clear, light blue, navy. ¥4,000
+- **Fukuju Magatama Bracelet Charm**: white, brown, yellow, orange. ¥1,500
+
+**Note**: some blog posts still show older prices (¥3,000 and ¥1,000). The official page shows the amounts above.
+
+- [Omiwa Shrine charms (official, Japanese)](https://oomiwa.or.jp/juyohin/pickup/)
+- [Our visitor guide](/en/blog/omiwa-jinja/)
+
+## <span id="isonokami"></span>Isonokami Shrine (Nara)｜Magatama bracelet charm
+
+One of Japan's oldest shrines, in Tenri, Nara. Its official site says it has been revered as a deity of longevity, healing and the fulfillment of many wishes. The charm list includes a **Magatama Bracelet Charm** for ¥3,000. The charm office is on the left just inside the tower gate.
+
+**Note**: the shrine has announced mail-order for charms, but that notice is several years old. Please ask the shrine first.
+
+- [Isonokami Shrine charms (official, Japanese)](http://www.isonokami.jp/sanpai/d3.html)
+
+## <span id="kamigamo"></span>Kamigamo Shrine (Kyoto)｜Afuhi Mamori
+
+The official page describes it as a **bracelet-style matchmaking charm** modeled on the shrine's crest, the double-leaf hollyhock. ¥2,000 per color.
+
+**Note**: "matchmaking" is not only about romance. Many people think of it broadly: relationships, work, new places.
+
+- [Kamigamo Shrine charms (official, Japanese)](https://www.kamigamojinja.jp/sanpai/juyohin/)
+
+## <span id="akagi"></span>Akagi Shrine (Tokyo, Kagurazaka)｜Mizuhiki bracelets
+
+The official page lists **mizuhiki bracelets in 12 kinds**, ¥1,000 each. They are described as charms for good relationships, with colors chosen by zodiac animal, made with traditional mizuhiki cord. The enshrined deity is Iwatsutsuo-no-mikoto.
+
+**Note**: because they are sorted by zodiac animal, you can choose your own or a family member's.
+
+- [Akagi Shrine charms (official, Japanese)](https://www.akagi-jinja.jp/amulet/)
+
+## <span id="asagaya"></span>Asagaya Shinmeigu (Tokyo, Suginami)｜Kanmusubi
+
+The shrine enshrines Amaterasu-omikami, Tsukuyomi-no-mikoto and Susanoo-no-mikoto. Its official page presents **Kanmusubi as a lace bracelet charm**, a registered trademark and original item of the shrine, offered since January 2015. The final assembly is done by shrine maidens, so quantities are limited.
+
+Kinds include Tsukuyomi, Tsukuyomi (new), Rainbow Torii and Susanoo. The shrine accepts mail orders for Kanmusubi only.
+
+**Offering**: the page text gives no amount; it points to a table in the mail-order form. We therefore do not list a price.
+
+- [Kanmusubi (official, Japanese)](https://shinmeiguu.com/kanmusubi/)
+- [Suginami City page on the shrine](https://www.city.suginami.tokyo.jp/s113/7408.html)
+
+## <span id="koami"></span>Koami Shrine (Tokyo, Nihonbashi)｜Bracelet charm
+
+Known as a shrine for strong fortune and warding off misfortune. Its official site says charms, talismans and bracelet charms are **items the shrine shares, not general merchandise**, and that **it does not mail charms**.
+
+We could not find bracelet types or prices on the official pages we checked, so no amount is given here. Please ask on site.
+
+- [Koami Shrine visitor information (official, Japanese)](https://www.koamijinja.or.jp/worship/)
+- [Our visitor guide](/en/blog/koami-shrine/)
+
+## Choosing by what you hope for
+
+Shrine charms are not stones whose "effect" is set by type. As a rough guide:
+
+- **Relationships**: Kamigamo, Akagi
+- **Health**: Isonokami (revered for longevity and healing)
+- **Easy to wear daily**: Asagaya Shinmeigu (lace), Omiwa's Fukuju bracelet
+- **Traditional Japanese design**: Akagi (mizuhiki), Omiwa (magatama)
+- **Strong fortune and protection**: Koami
+
+No effect can be promised. Think of it as something that helps you steady your mind.
+
+## Wearing and care
+
+- **There is no rule about which wrist.** Wear it where it is comfortable.
+- **Take it off for washing, bathing and sports.** Lace and cord are easily damaged by water and friction.
+- **Wipe gently with a dry soft cloth.**
+- **If you are sensitive to metals**, ask the shrine about the materials.
+- If it breaks, it is generally said to be best to return it to the shrine with thanks.
+
+## After a year
+
+Charms are traditionally returned to the shrine **after about a year**. If you cannot go, some people ask a nearby shrine. Policies vary, so please ask first.
+
+## Cautions when getting one
+
+- **Avoid resale items.** Charms are meant to be received at the shrine.
+- **Amounts change.** Check the official page before you go.
+- **Mail order varies by shrine.** Koami does not offer it.
+- **Limited and seasonal items run out.**
+
+## FAQ
+
+**Q1. Is a shrine bracelet different from a gemstone bracelet?**
+A shrine bracelet is a charm offered by a shrine. A gemstone bracelet is jewelry sold in shops. See [our bracelet guide](/en/blog/bracelet-complete-guide/) for the latter.
+
+**Q2. Do colors have meanings?**
+Some shrines do not state any. Omiwa's official page did not give color meanings. Choose the color you like.
+
+**Q3. I can't visit. Can I still receive one?**
+It depends on the shrine. Asagaya Shinmeigu (Kanmusubi) and Isonokami mention mail-order; Koami does not offer it.
+
+**Q4. Can I wear it with other shrines' charms?**
+It is generally considered fine. See [our omamori guide](/en/blog/omamori-guide/) too.
+
+## Related articles
+
+- [Shrines with ring, necklace and bracelet charms](/en/blog/amulet-accessories-shrines/)
+- [Omamori guide](/en/blog/omamori-guide/)
+- [Shrine visit basics](/en/blog/shrine-visit-basics/)
+- [Gemstone bracelet guide](/en/blog/bracelet-complete-guide/)
+
+## Summary
+
+- Shrine bracelets are **charms offered by shrines**.
+- This guide covers **six shrines** confirmed on official pages.
+- Amounts change, so **check the official page first**.
+- Return the charm to the shrine after about a year.
+
+May you find the right one. May your days be bright as the sun ☀️
+
+Official pages: [Omiwa](https://oomiwa.or.jp/juyohin/pickup/), [Isonokami](http://www.isonokami.jp/sanpai/d3.html), [Kamigamo](https://www.kamigamojinja.jp/sanpai/juyohin/), [Akagi](https://www.akagi-jinja.jp/amulet/), [Asagaya Shinmeigu](https://shinmeiguu.com/kanmusubi/), [Koami](https://www.koamijinja.or.jp/worship/)
