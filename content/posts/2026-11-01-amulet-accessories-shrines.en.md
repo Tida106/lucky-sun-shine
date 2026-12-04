@@ -5,6 +5,7 @@ date: "2026-11-01"
 category: "lucky-goods"
 tags: ["Omamori", "Jewelry", "Ring", "Necklace", "Bracelet", "Matchmaking", "Shrine"]
 slug: "amulet-accessories-shrines"
+cardImage: "/images/cards/amulet-accessories-shrines-wide.webp"
 author: "Sun-chan"
 draft: false
 ---

@@ -5,6 +5,7 @@ date: "2026-11-01"
 category: "lucky-goods"
 tags: ["เครื่องรางโอมาโมริ", "เครื่องประดับ", "แหวน", "สร้อยคอ", "กำไล", "ความรัก", "ศาลเจ้า"]
 slug: "amulet-accessories-shrines"
+cardImage: "/images/cards/amulet-accessories-shrines-wide.webp"
 draft: false
 ---
 

@@ -5,6 +5,7 @@ date: "2026-11-01"
 category: "lucky-goods"
 tags: ["御守", "飾品", "戒指", "項鍊", "手環", "結緣", "神社"]
 slug: "amulet-accessories-shrines"
+cardImage: "/images/cards/amulet-accessories-shrines-wide.webp"
 draft: false
 ---
 
