@@ -16,6 +16,11 @@ When you want a cute omamori, it can be hard to know where to go.
 
 This guide picks **popular cute omamori** from four shrines whose **official pages show photos and the offering amount (hatsuho-ryo)**. Open each link and choose while looking at the real thing.
 
+<figure class="photo">
+<img src="/images/posts/omamori-hibiscus-colors-1200.webp" srcset="/images/posts/omamori-hibiscus-colors-640.webp 640w, /images/posts/omamori-hibiscus-colors-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="Omamori come in many designs: colorful charms woven with hibiscus flowers (examples; not from the four shrines in this article)">
+<figcaption>Colorful charms woven with hibiscus flowers, shown as an example of design variety (not from the shrines featured here). Photo: Igor1045 / <a href="https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
+</figure>
+
 > Checked on December 4, 2026. Charms and offering amounts can change, so please check each official page before you go.
 
 ## Quick comparison

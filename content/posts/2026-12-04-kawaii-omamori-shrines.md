@@ -15,6 +15,11 @@ draft: false
 
 この記事では、**かわいいと人気のお守り**を、**公式ページで写真と初穂料（お守りを授かるときの金額）を確認できた神社**から4社選びました。リンク先で実物の写真を見ながら選べます。
 
+<figure class="photo">
+<img src="/images/posts/omamori-hibiscus-colors-1200.webp" srcset="/images/posts/omamori-hibiscus-colors-640.webp 640w, /images/posts/omamori-hibiscus-colors-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="お守りの柄は本当にさまざま。ハイビスカスを織り出した、色とりどりのお守りの例（本記事の4社のものではありません）">
+<figcaption>ハイビスカスの柄を織り出したカラフルなお守りの例（本記事で紹介する神社のものではありません）。写真：Igor1045 / <a href="https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>（リサイズ）</figcaption>
+</figure>
+
 > 確認日：2026年12月4日。授与品や初穂料は変わることがあります。お出かけ前に各公式ページをご確認ください。
 
 ## 4社の早見表

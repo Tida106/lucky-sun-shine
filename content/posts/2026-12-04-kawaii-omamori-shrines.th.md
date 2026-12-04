@@ -16,6 +16,11 @@ draft: false
 
 บทความนี้คัด **โอมาโมริน่ารักยอดนิยม** จาก 4 ศาลเจ้าที่ **หน้าทางการมีทั้งรูปและราคาบริจาค (ฮัตสึโฮะเรียว)** กดลิงก์ไปดูของจริงแล้วเลือกได้เลย
 
+<figure class="photo">
+<img src="/images/posts/omamori-hibiscus-colors-1200.webp" srcset="/images/posts/omamori-hibiscus-colors-640.webp 640w, /images/posts/omamori-hibiscus-colors-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="โอมาโมริมีลวดลายหลากหลาย: ตัวอย่างโอมาโมริสีสันสดใสที่ทอลายดอกชบา (ไม่ใช่ของศาลเจ้าทั้ง 4 แห่งในบทความนี้)">
+<figcaption>ตัวอย่างโอมาโมริสีสันสดใสที่ทอลายดอกชบา (ไม่ใช่ของศาลเจ้าที่แนะนำในบทความนี้) ภาพ: Igor1045 / <a href="https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> (ปรับขนาดแล้ว)</figcaption>
+</figure>
+
 > ตรวจสอบเมื่อ 4 ธันวาคม 2026 รายการและราคาบริจาคอาจเปลี่ยนได้ ก่อนไปกรุณาดูหน้าทางการอีกครั้ง
 
 ## ตารางเปรียบเทียบ 4 ศาลเจ้า
