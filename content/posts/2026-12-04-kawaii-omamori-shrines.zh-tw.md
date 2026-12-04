@@ -18,7 +18,7 @@ draft: false
 
 <figure class="photo">
 <img src="/images/posts/omamori-hibiscus-colors-1200.webp" srcset="/images/posts/omamori-hibiscus-colors-640.webp 640w, /images/posts/omamori-hibiscus-colors-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="796" loading="lazy" decoding="async" alt="御守的花色種類繁多：織有朱槿花的繽紛御守範例（非本文4間神社的御守）">
-<figcaption>織有朱槿花的繽紛御守範例（非本文介紹神社的御守）。攝影：Igor1045 / <a href="https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
+<figcaption>織有朱槿花的繽紛御守範例（非本文介紹神社的御守）。攝影：Igor1045 / <a href="https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已縮放）</figcaption>
 </figure>
 
 > 確認日期：2026年12月4日。授與品與初穗料可能變動，出發前請再次確認各官方頁面。
