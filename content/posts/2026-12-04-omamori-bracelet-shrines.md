@@ -47,7 +47,7 @@ draft: false
 
 **ひとこと**：ネット上の解説記事には、古い初穂料（3,000円・1,000円）が書かれたままのものがあります。公式の授与品ページでは、上の金額が掲載されています。
 
-- [大神神社 授与品ピックアップ（公式）](https://oomiwa.or.jp/juyohin/pickup/)
+- <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社 授与品ピックアップ（公式）</a>
 - [当サイトの参拝ガイド](/blog/omiwa-jinja/)
 
 ## <span id="isonokami"></span>石上神宮（奈良）｜勾玉腕輪御守
@@ -58,7 +58,7 @@ draft: false
 
 **ひとこと**：郵送での授与品の申し込みを受け付けているとの案内もあります。ただし、このお知らせは数年前のものです。希望する場合は、事前に神社へ確認してください。
 
-- [石上神宮 授与品（公式）](http://www.isonokami.jp/sanpai/d3.html)
+- <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮 授与品（公式）</a>
 
 ## <span id="kamigamo"></span>上賀茂神社（京都）｜あふひまもり
 
@@ -66,7 +66,7 @@ draft: false
 
 **ひとこと**：縁結びのお守りは、恋愛だけを指すとは限りません。人とのご縁、仕事のご縁、新しい場所とのご縁など、広い意味で考える人も多いようです。
 
-- [上賀茂神社 授与品（公式）](https://www.kamigamojinja.jp/sanpai/juyohin/)
+- <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社 授与品（公式）</a>
 
 ## <span id="akagi"></span>赤城神社（東京・神楽坂）｜水引ブレスレット
 
@@ -74,7 +74,7 @@ draft: false
 
 **ひとこと**：「干支別」と書かれているので、自分の干支の色を選ぶ、家族で干支違いを選ぶ、という選び方ができます。
 
-- [赤城神社 授与品（公式）](https://www.akagi-jinja.jp/amulet/)
+- <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社 授与品（公式）</a>
 
 ## <span id="asagaya"></span>阿佐ヶ谷神明宮（東京・杉並）｜神むすび
 
@@ -86,8 +86,7 @@ draft: false
 
 **初穂料**：公式ページの本文には金額の記載がなく、郵送の申込案内の表で確認する形です。そのため、この記事では金額を載せていません。
 
-- [神むすび（公式）](https://shinmeiguu.com/kanmusubi/)
-- [杉並区｜阿佐ケ谷神明宮の紹介](https://www.city.suginami.tokyo.jp/s113/7408.html)
+- <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">神むすび（公式）</a>
 
 ## <span id="koami"></span>小網神社（東京・日本橋）｜腕輪守
 
@@ -97,7 +96,7 @@ draft: false
 
 **ひとこと**：郵送がないので、参拝して授かる形になります。
 
-- [小網神社 ご参拝について（公式）](https://www.koamijinja.or.jp/worship/)
+- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社 ご参拝について（公式）</a>
 - [当サイトの参拝ガイド](/blog/koami-shrine/)
 
 ## 願い別・選び方のヒント
@@ -165,4 +164,4 @@ A. 一般的には問題ないとされています。お守りの扱い方は[�
 
 お気に入りの1本が見つかりますように。あなたの毎日が、太陽のように明るくなりますように☀️
 
-参考（公式ページ）：[大神神社](https://oomiwa.or.jp/juyohin/pickup/)、[石上神宮](http://www.isonokami.jp/sanpai/d3.html)、[上賀茂神社](https://www.kamigamojinja.jp/sanpai/juyohin/)、[赤城神社](https://www.akagi-jinja.jp/amulet/)、[阿佐ヶ谷神明宮](https://shinmeiguu.com/kanmusubi/)、[小網神社](https://www.koamijinja.or.jp/worship/)
+参考（公式ページ）：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐ヶ谷神明宮</a>、<a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社</a>

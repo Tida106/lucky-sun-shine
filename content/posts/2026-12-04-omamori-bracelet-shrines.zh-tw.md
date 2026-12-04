@@ -44,7 +44,7 @@ draft: false
 
 **補充**：部分網路文章仍寫舊價格（3,000日圓・1,000日圓），官方頁面為上述金額。
 
-- [大神神社 授與品（官方・日文）](https://oomiwa.or.jp/juyohin/pickup/)
+- <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社 授與品（官方・日文）</a>
 - [本站參拜指南](/blog/omiwa-jinja/)
 
 ## <span id="isonokami"></span>石上神宮（奈良）｜勾玉腕輪御守
@@ -53,7 +53,7 @@ draft: false
 
 **補充**：官方曾公告可郵寄申請授與品，但該公告是數年前的，請事先向神社確認。
 
-- [石上神宮 授與品（官方・日文）](http://www.isonokami.jp/sanpai/d3.html)
+- <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮 授與品（官方・日文）</a>
 
 ## <span id="kamigamo"></span>上賀茂神社（京都）｜あふひまもり
 
@@ -61,7 +61,7 @@ draft: false
 
 **補充**：結緣不只是戀愛，也可以廣義地想成人際、工作、新場所的緣分。
 
-- [上賀茂神社 授與品（官方・日文）](https://www.kamigamojinja.jp/sanpai/juyohin/)
+- <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社 授與品（官方・日文）</a>
 
 ## <span id="akagi"></span>赤城神社（東京・神樂坂）｜水引手環
 
@@ -69,7 +69,7 @@ draft: false
 
 **補充**：依生肖分類，可選自己的或家人的生肖。
 
-- [赤城神社 授與品（官方・日文）](https://www.akagi-jinja.jp/amulet/)
+- <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社 授與品（官方・日文）</a>
 
 ## <span id="asagaya"></span>阿佐谷神明宮（東京・杉並）｜神結
 
@@ -79,8 +79,7 @@ draft: false
 
 **初穗料**：官方頁面本文未寫金額，需看郵寄申請的表格，因此本文不列價格。
 
-- [神結（官方・日文）](https://shinmeiguu.com/kanmusubi/)
-- [杉並區的神社介紹](https://www.city.suginami.tokyo.jp/s113/7408.html)
+- <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">神結（官方・日文）</a>
 
 ## <span id="koami"></span>小網神社（東京・日本橋）｜腕輪守
 
@@ -88,7 +87,7 @@ draft: false
 
 所查官方頁面未找到腕輪守的種類與價格，因此本文不列金額，請到現場確認。
 
-- [小網神社 參拜說明（官方・日文）](https://www.koamijinja.or.jp/worship/)
+- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社 參拜說明（官方・日文）</a>
 - [本站參拜指南](/blog/koami-shrine/)
 
 ## 依願望挑選的參考
@@ -150,4 +149,4 @@ draft: false
 
 希望你找到喜歡的那一條。願你的每一天都像太陽般明亮☀️
 
-官方頁面：[大神神社](https://oomiwa.or.jp/juyohin/pickup/)、[石上神宮](http://www.isonokami.jp/sanpai/d3.html)、[上賀茂神社](https://www.kamigamojinja.jp/sanpai/juyohin/)、[赤城神社](https://www.akagi-jinja.jp/amulet/)、[阿佐谷神明宮](https://shinmeiguu.com/kanmusubi/)、[小網神社](https://www.koamijinja.or.jp/worship/)
+官方頁面：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐谷神明宮</a>、<a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社</a>

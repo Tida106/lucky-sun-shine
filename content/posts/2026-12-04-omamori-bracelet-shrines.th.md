@@ -38,7 +38,7 @@ draft: false
 
 **หมายเหตุ**: บางบล็อกยังเขียนราคาเก่า (3,000 และ 1,000 เยน) แต่หน้าทางการระบุราคาข้างต้น
 
-- [โอมาโมริของศาลเจ้าโอมิวะ (ทางการ ภาษาญี่ปุ่น)](https://oomiwa.or.jp/juyohin/pickup/)
+- <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">โอมาโมริของศาลเจ้าโอมิวะ (ทางการ ภาษาญี่ปุ่น)</a>
 - [คู่มือสักการะของเรา](/th/blog/omiwa-jinja/)
 
 ## <span id="isonokami"></span>ศาลเจ้าอิโซโนะคามิ (นารา)｜สร้อยข้อมือมากาทามะ
@@ -47,7 +47,7 @@ draft: false
 
 **หมายเหตุ**: เคยมีประกาศรับสั่งทางไปรษณีย์ แต่เป็นประกาศเมื่อหลายปีก่อน กรุณาสอบถามศาลเจ้าก่อน
 
-- [โอมาโมริของอิโซโนะคามิ (ทางการ ภาษาญี่ปุ่น)](http://www.isonokami.jp/sanpai/d3.html)
+- <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">โอมาโมริของอิโซโนะคามิ (ทางการ ภาษาญี่ปุ่น)</a>
 
 ## <span id="kamigamo"></span>ศาลเจ้าคามิกาโมะ (เกียวโต)｜อาฟุฮิมาโมริ
 
@@ -55,7 +55,7 @@ draft: false
 
 **หมายเหตุ**: "ความสัมพันธ์" ไม่ได้หมายถึงความรักอย่างเดียว หลายคนมองกว้างถึงคน งาน และสถานที่ใหม่ ๆ
 
-- [โอมาโมริของคามิกาโมะ (ทางการ ภาษาญี่ปุ่น)](https://www.kamigamojinja.jp/sanpai/juyohin/)
+- <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">โอมาโมริของคามิกาโมะ (ทางการ ภาษาญี่ปุ่น)</a>
 
 ## <span id="akagi"></span>ศาลเจ้าอากางิ (โตเกียว คางุระซากะ)｜สร้อยมิซึฮิกิ
 
@@ -63,7 +63,7 @@ draft: false
 
 **หมายเหตุ**: แยกตามนักษัตร จึงเลือกของตนเองหรือของคนในครอบครัวได้
 
-- [โอมาโมริของอากางิ (ทางการ ภาษาญี่ปุ่น)](https://www.akagi-jinja.jp/amulet/)
+- <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">โอมาโมริของอากางิ (ทางการ ภาษาญี่ปุ่น)</a>
 
 ## <span id="asagaya"></span>อาซากายะ ชินเมกู (โตเกียว สุงินามิ)｜คัมมุสุบิ
 
@@ -73,8 +73,7 @@ draft: false
 
 **ราคา**: เนื้อหาหน้าทางการไม่ระบุจำนวนเงิน ให้ดูตารางในแบบฟอร์มสั่งทางไปรษณีย์ บทความนี้จึงไม่ระบุราคา
 
-- [คัมมุสุบิ (ทางการ ภาษาญี่ปุ่น)](https://shinmeiguu.com/kanmusubi/)
-- [หน้าแนะนำศาลเจ้าของเขตสุงินามิ](https://www.city.suginami.tokyo.jp/s113/7408.html)
+- <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">คัมมุสุบิ (ทางการ ภาษาญี่ปุ่น)</a>
 
 ## <span id="koami"></span>ศาลเจ้าโคอามิ (โตเกียว นิฮงบาชิ)｜สร้อยข้อมือโอมาโมริ
 
@@ -82,7 +81,7 @@ draft: false
 
 ในหน้าทางการที่ตรวจสอบไม่พบประเภทและราคาของสร้อยข้อมือ จึงไม่ระบุราคา กรุณาสอบถามที่ศาลเจ้า
 
-- [ข้อมูลการสักการะของโคอามิ (ทางการ ภาษาญี่ปุ่น)](https://www.koamijinja.or.jp/worship/)
+- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">ข้อมูลการสักการะของโคอามิ (ทางการ ภาษาญี่ปุ่น)</a>
 - [คู่มือสักการะของเรา](/th/blog/koami-shrine/)
 
 ## วิธีเลือกตามความปรารถนา
@@ -138,4 +137,4 @@ draft: false
 
 ขอให้เจอเส้นที่ถูกใจ ขอให้ทุกวันของคุณสดใสดั่งดวงอาทิตย์☀️
 
-หน้าทางการ: [โอมิวะ](https://oomiwa.or.jp/juyohin/pickup/), [อิโซโนะคามิ](http://www.isonokami.jp/sanpai/d3.html), [คามิกาโมะ](https://www.kamigamojinja.jp/sanpai/juyohin/), [อากางิ](https://www.akagi-jinja.jp/amulet/), [อาซากายะ ชินเมกู](https://shinmeiguu.com/kanmusubi/), [โคอามิ](https://www.koamijinja.or.jp/worship/)
+หน้าทางการ: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">โอมิวะ</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">อิโซโนะคามิ</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">คามิกาโมะ</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">อากางิ</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">อาซากายะ ชินเมกู</a>, <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">โคอามิ</a>

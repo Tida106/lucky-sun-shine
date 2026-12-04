@@ -44,7 +44,7 @@ The official page lists two magatama bracelet charms.
 
 **Note**: some blog posts still show older prices (¥3,000 and ¥1,000). The official page shows the amounts above.
 
-- [Omiwa Shrine charms (official, Japanese)](https://oomiwa.or.jp/juyohin/pickup/)
+- <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa Shrine charms (official, Japanese)</a>
 - [Our visitor guide](/en/blog/omiwa-jinja/)
 
 ## <span id="isonokami"></span>Isonokami Shrine (Nara)｜Magatama bracelet charm
@@ -53,7 +53,7 @@ One of Japan's oldest shrines, in Tenri, Nara. Its official site says it has bee
 
 **Note**: the shrine has announced mail-order for charms, but that notice is several years old. Please ask the shrine first.
 
-- [Isonokami Shrine charms (official, Japanese)](http://www.isonokami.jp/sanpai/d3.html)
+- <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami Shrine charms (official, Japanese)</a>
 
 ## <span id="kamigamo"></span>Kamigamo Shrine (Kyoto)｜Afuhi Mamori
 
@@ -61,7 +61,7 @@ The official page describes it as a **bracelet-style matchmaking charm** modeled
 
 **Note**: "matchmaking" is not only about romance. Many people think of it broadly: relationships, work, new places.
 
-- [Kamigamo Shrine charms (official, Japanese)](https://www.kamigamojinja.jp/sanpai/juyohin/)
+- <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo Shrine charms (official, Japanese)</a>
 
 ## <span id="akagi"></span>Akagi Shrine (Tokyo, Kagurazaka)｜Mizuhiki bracelets
 
@@ -69,7 +69,7 @@ The official page lists **mizuhiki bracelets in 12 kinds**, ¥1,000 each. They a
 
 **Note**: because they are sorted by zodiac animal, you can choose your own or a family member's.
 
-- [Akagi Shrine charms (official, Japanese)](https://www.akagi-jinja.jp/amulet/)
+- <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi Shrine charms (official, Japanese)</a>
 
 ## <span id="asagaya"></span>Asagaya Shinmeigu (Tokyo, Suginami)｜Kanmusubi
 
@@ -79,8 +79,7 @@ Kinds include Tsukuyomi, Tsukuyomi (new), Rainbow Torii and Susanoo. The shrine 
 
 **Offering**: the page text gives no amount; it points to a table in the mail-order form. We therefore do not list a price.
 
-- [Kanmusubi (official, Japanese)](https://shinmeiguu.com/kanmusubi/)
-- [Suginami City page on the shrine](https://www.city.suginami.tokyo.jp/s113/7408.html)
+- <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Kanmusubi (official, Japanese)</a>
 
 ## <span id="koami"></span>Koami Shrine (Tokyo, Nihonbashi)｜Bracelet charm
 
@@ -88,7 +87,7 @@ Known as a shrine for strong fortune and warding off misfortune. Its official si
 
 We could not find bracelet types or prices on the official pages we checked, so no amount is given here. Please ask on site.
 
-- [Koami Shrine visitor information (official, Japanese)](https://www.koamijinja.or.jp/worship/)
+- <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami Shrine visitor information (official, Japanese)</a>
 - [Our visitor guide](/en/blog/koami-shrine/)
 
 ## Choosing by what you hope for
@@ -152,4 +151,4 @@ It is generally considered fine. See [our omamori guide](/en/blog/omamori-guide/
 
 May you find the right one. May your days be bright as the sun ☀️
 
-Official pages: [Omiwa](https://oomiwa.or.jp/juyohin/pickup/), [Isonokami](http://www.isonokami.jp/sanpai/d3.html), [Kamigamo](https://www.kamigamojinja.jp/sanpai/juyohin/), [Akagi](https://www.akagi-jinja.jp/amulet/), [Asagaya Shinmeigu](https://shinmeiguu.com/kanmusubi/), [Koami](https://www.koamijinja.or.jp/worship/)
+Official pages: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Asagaya Shinmeigu</a>, <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami</a>
