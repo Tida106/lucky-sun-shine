@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["Omamori", "Cute", "Charms", "Shrine", "Togo Shrine", "Ishiura Shrine", "Tokyo Daijingu", "Kawagoe Hikawa"]
 slug: "kawaii-omamori-shrines"
+cardImage: "/images/cards/kawaii-omamori-shrines-wide.webp"
 author: "Sun-chan"
 draft: false
 ---

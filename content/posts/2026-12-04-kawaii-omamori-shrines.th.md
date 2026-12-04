@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["โอมาโมริ", "น่ารัก", "ศาลเจ้า", "โทโงะ", "อิชิอุระ", "โตเกียวไดจิงงู", "คาวาโกเอะฮิคาวะ"]
 slug: "kawaii-omamori-shrines"
+cardImage: "/images/cards/kawaii-omamori-shrines-wide.webp"
 author: "ซันจัง"
 draft: false
 ---

@@ -5,6 +5,7 @@ date: "2026-12-04"
 category: "lucky-goods"
 tags: ["お守り", "かわいい", "授与品", "神社", "東郷神社", "石浦神社", "東京大神宮", "川越氷川神社"]
 slug: "kawaii-omamori-shrines"
+cardImage: "/images/cards/kawaii-omamori-shrines-wide.webp"
 draft: false
 ---
 
