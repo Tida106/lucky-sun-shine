@@ -87,6 +87,8 @@ Known as a shrine for strong fortune and warding off misfortune. Its official si
 
 We could not find bracelet types or prices on the official pages we checked, so no amount is given here. Please ask on site.
 
+The page also says that **repairs, exchanges and returns are not accepted for any reason**, and that the grounds are small and **have no facility for ritual burning**, so charms received at temples and similar items cannot be taken in. If you plan to return a charm, please check with the shrine first.
+
 - <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami Shrine visitor information (official, Japanese)</a>
 - [Our visitor guide](/en/blog/koami-shrine/)
 
