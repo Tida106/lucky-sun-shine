@@ -113,6 +113,6 @@ This guide is based on official sites and introductory articles. Please check ea
 
 Sources: [Samuhara Shrine ring page](https://samuhara.or.jp/en/ring.php), [Izumo Taisha charm list (PDF)](https://izumooyashiro.or.jp/wp-content/uploads/2021/08/omamoriichiran3.pdf), [Irohanihonpo](https://irohanihonpo.com/omamorinecklace/), [Jinja DEGO (Omiwa)](https://jinja-dego.com/omiwa-braceletkouka/), [Chuosen ga suki da (Asagaya Shinmeigu)](https://chuosuki.jp/25069/)
 
-For bracelet-style charms only, see [Bracelet Omamori from Shrines: 6 Shrines](/en/blog/omamori-bracelet-shrines/).
+For bracelet-style charms only, see <a href="/en/blog/omamori-bracelet-shrines/" target="_blank">Bracelet Omamori from Shrines: 6 Shrines</a>.
 
 May your days shine as bright as the sun ☀️

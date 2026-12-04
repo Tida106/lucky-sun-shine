@@ -45,13 +45,13 @@ The official page lists two magatama bracelet charms.
 **Note**: some blog posts still show older prices (¥3,000 and ¥1,000). The official page shows the amounts above.
 
 - <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa Shrine charms (official, Japanese)</a>
-- [Our visitor guide](/en/blog/omiwa-jinja/)
+- <a href="/en/blog/omiwa-jinja/" target="_blank">Our visitor guide</a>
 
 ## <span id="isonokami"></span>Isonokami Shrine (Nara)｜Magatama bracelet charm
 
 One of Japan's oldest shrines, in Tenri, Nara. Its official site says it has been revered as a deity of longevity, healing and the fulfillment of many wishes. The charm list includes a **Magatama Bracelet Charm** for ¥3,000. The charm office is on the left just inside the tower gate.
 
-**Note**: the shrine has announced mail-order for charms, but that notice is several years old. Please ask the shrine first.
+**Note**: the official charm page says that **mailing of charms is currently suspended**, so you receive it in person. Hours are 9:00–17:00 (to 16:30 in winter). The page also treats charms like talismans, returned after about a year, while saying it is fine to keep wearing one until your wish is fulfilled.
 
 - <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami Shrine charms (official, Japanese)</a>
 
@@ -90,7 +90,7 @@ We could not find bracelet types or prices on the official pages we checked, so 
 The page also says that **repairs, exchanges and returns are not accepted for any reason**, and that the grounds are small and **have no facility for ritual burning**, so charms received at temples and similar items cannot be taken in. If you plan to return a charm, please check with the shrine first.
 
 - <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">Koami Shrine visitor information (official, Japanese)</a>
-- [Our visitor guide](/en/blog/koami-shrine/)
+- <a href="/en/blog/koami-shrine/" target="_blank">Our visitor guide</a>
 
 ## Choosing by what you hope for
 
@@ -126,23 +126,23 @@ Charms are traditionally returned to the shrine **after about a year**. If you c
 ## FAQ
 
 **Q1. Is a shrine bracelet different from a gemstone bracelet?**
-A shrine bracelet is a charm offered by a shrine. A gemstone bracelet is jewelry sold in shops. See [our bracelet guide](/en/blog/bracelet-complete-guide/) for the latter.
+A shrine bracelet is a charm offered by a shrine. A gemstone bracelet is jewelry sold in shops. See <a href="/en/blog/bracelet-complete-guide/" target="_blank">our bracelet guide</a> for the latter.
 
 **Q2. Do colors have meanings?**
 Some shrines do not state any. Omiwa's official page did not give color meanings. Choose the color you like.
 
 **Q3. I can't visit. Can I still receive one?**
-It depends on the shrine. Asagaya Shinmeigu (Kanmusubi) and Isonokami mention mail-order; Koami does not offer it.
+It depends on the shrine. Asagaya Shinmeigu accepts mail orders for Kanmusubi; Isonokami has currently suspended mailing; Koami does not offer it.
 
 **Q4. Can I wear it with other shrines' charms?**
-It is generally considered fine. See [our omamori guide](/en/blog/omamori-guide/) too.
+It is generally considered fine. See <a href="/en/blog/omamori-guide/" target="_blank">our omamori guide</a> too.
 
 ## Related articles
 
-- [Shrines with ring, necklace and bracelet charms](/en/blog/amulet-accessories-shrines/)
-- [Omamori guide](/en/blog/omamori-guide/)
-- [Shrine visit basics](/en/blog/shrine-visit-basics/)
-- [Gemstone bracelet guide](/en/blog/bracelet-complete-guide/)
+- <a href="/en/blog/amulet-accessories-shrines/" target="_blank">Shrines with ring, necklace and bracelet charms</a>
+- <a href="/en/blog/omamori-guide/" target="_blank">Omamori guide</a>
+- <a href="/en/blog/shrine-visit-basics/" target="_blank">Shrine visit basics</a>
+- <a href="/en/blog/bracelet-complete-guide/" target="_blank">Gemstone bracelet guide</a>
 
 ## Summary
 

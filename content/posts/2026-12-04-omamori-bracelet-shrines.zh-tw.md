@@ -45,13 +45,13 @@ draft: false
 **補充**：部分網路文章仍寫舊價格（3,000日圓・1,000日圓），官方頁面為上述金額。
 
 - <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社 授與品（官方・日文）</a>
-- [本站參拜指南](/blog/omiwa-jinja/)
+- <a href="/blog/omiwa-jinja/" target="_blank">本站參拜指南</a>
 
 ## <span id="isonokami"></span>石上神宮（奈良）｜勾玉腕輪御守
 
 位於奈良縣天理市，是日本最古老的神社之一。官方網站介紹它自古被視為健康長壽、病氣平癒、百事成就的神明。授與品中有**勾玉腕輪御守**，初穗料3,000日圓。授與所在樓門內左側。
 
-**補充**：官方曾公告可郵寄申請授與品，但該公告是數年前的，請事先向神社確認。
+**補充**：官方授與品頁面寫明**目前暫停郵寄授與**，需親自前往領受。受付時間為上午9點至下午5點（冬季至下午4點30分）。頁面也提到御守與神札同樣以一年為目安歸還，同時說明在願望實現前持續配戴也無妨。
 
 - <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮 授與品（官方・日文）</a>
 
@@ -90,7 +90,7 @@ draft: false
 官方頁面也寫明：**不論任何理由，皆不受理修理、更換、退貨**；境內狹小，**沒有焚燒（御焚上）設備**，因此無法代為收下在寺院領受的御守、神札等。打算歸還御守的人，請先向神社確認。
 
 - <a href="https://www.koamijinja.or.jp/worship/" rel="noopener" target="_blank">小網神社 參拜說明（官方・日文）</a>
-- [本站參拜指南](/blog/koami-shrine/)
+- <a href="/blog/koami-shrine/" target="_blank">本站參拜指南</a>
 
 ## 依願望挑選的參考
 
@@ -132,15 +132,15 @@ draft: false
 神社不一定說明顏色意義。大神神社官方頁面也未確認顏色的意義，選喜歡的顏色即可。
 
 **Q3. 無法前往，有辦法領受嗎？**
-依神社而異。阿佐谷神明宮（神結）與石上神宮提到可郵寄，小網神社則不提供。
+依神社而異。阿佐谷神明宮的神結可郵寄申請；石上神宮目前暫停郵寄授與；小網神社則不提供。
 
 **Q4. 可以和其他神社的御守一起戴嗎？**
 一般認為沒有問題。
 
 ## 相關文章
 
-- [有戒指、項鍊、手環御守的神社10選](/blog/amulet-accessories-shrines/)
-- [神社參拜基本完全指南](/blog/shrine-visit-basics/)
+- <a href="/blog/amulet-accessories-shrines/" target="_blank">有戒指、項鍊、手環御守的神社10選</a>
+- <a href="/blog/shrine-visit-basics/" target="_blank">神社參拜基本完全指南</a>
 
 ## 總結
 
