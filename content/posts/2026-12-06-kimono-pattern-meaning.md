@@ -161,6 +161,11 @@ draft: false
 
 **宝物をモチーフにした柄を集めた** 総称で、**打出の小槌・宝珠・巻物・丁子**などが描かれます。**「福を呼ぶ」「富を招く」** という意味合いで、**お祝いの席の衣装** に多く使われます。
 
+<figure class="photo">
+<img src="/images/posts/kimono-furisode-blue-800.webp" srcset="/images/posts/kimono-furisode-blue-480.webp 480w, /images/posts/kimono-furisode-blue-800.webp 800w" sizes="(min-width: 768px) 560px, 100vw" width="800" height="872" loading="lazy" decoding="async" alt="青地の振袖の全体">
+<figcaption>牡丹のような花、藤、菖蒲、蝶、波、しだれ桜などが、扇形の区画に華やかに配された振袖。吉祥文様の世界が一枚に詰まっています。 写真: <a href="https://commons.wikimedia.org/wiki/File:Modern_furisode_kimono_with_printed_pattern.jpg" rel="noopener" target="_blank">Wikimedia Commons</a> （リサイズ）</figcaption>
+</figure>
+
 ## <span id="table"></span>願い別｜柄の早見表
 
 「どの柄を選べばいいか分からない」という方は、**今年の願い** から選ぶのもおすすめです。

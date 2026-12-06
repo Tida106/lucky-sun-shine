@@ -160,6 +160,11 @@ draft: false
 
 ชื่อเรียกรวมของ **ลายที่รวมสิ่งของล้ำค่าเป็นลวดลาย** เช่น **ค้อนวิเศษ แก้วมณี ม้วนคัมภีร์ และกานพลู** มีความหมายว่า **"เรียกโชค เชิญความมั่งคั่ง"** และใช้กับ **เครื่องแต่งกายในงานมงคล** เป็นส่วนใหญ่
 
+<figure class="photo">
+<img src="/images/posts/kimono-furisode-blue-800.webp" srcset="/images/posts/kimono-furisode-blue-480.webp 480w, /images/posts/kimono-furisode-blue-800.webp 800w" sizes="(min-width: 768px) 560px, 100vw" width="800" height="872" loading="lazy" decoding="async" alt="ภาพรวมของฟุริโซเดะสีน้ำเงิน">
+<figcaption>ดอกไม้คล้ายโบตั๋น ฟูจิ ดอกไอริส ผีเสื้อ คลื่น และซากุระห้อยระย้า จัดวางในกรอบรูปพัดอย่างงดงาม โลกของลายมงคลรวมอยู่ในชุดเดียว ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Modern_furisode_kimono_with_printed_pattern.jpg" rel="noopener" target="_blank">Wikimedia Commons</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ## <span id="table"></span>ตารางสรุปลายตามความปรารถนา
 
 หากไม่แน่ใจว่าจะเลือกลายไหนดี ก็แนะนำให้เลือกจาก **ความปรารถนาของปีนี้**

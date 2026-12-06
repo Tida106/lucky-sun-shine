@@ -160,6 +160,11 @@ draft: false
 
 **以寶物為主題的圖案集合**的總稱，會描繪**萬寶槌、寶珠、卷軸、丁子**等。帶有**「招福」「招財」**的意思，常用於**慶賀場合的服飾**。
 
+<figure class="photo">
+<img src="/images/posts/kimono-furisode-blue-800.webp" srcset="/images/posts/kimono-furisode-blue-480.webp 480w, /images/posts/kimono-furisode-blue-800.webp 800w" sizes="(min-width: 768px) 560px, 100vw" width="800" height="872" loading="lazy" decoding="async" alt="藍底振袖的全貌">
+<figcaption>像牡丹的花、紫藤、菖蒲、蝴蝶、波浪與垂櫻等，以扇形區塊華麗地配置在振袖上。吉祥紋樣的世界全都濃縮在這一件之中。 照片：<a href="https://commons.wikimedia.org/wiki/File:Modern_furisode_kimono_with_printed_pattern.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>（已調整尺寸）</figcaption>
+</figure>
+
 ## <span id="table"></span>依願望分類｜圖案速查表
 
 如果「不知道該選哪個圖案」，也推薦**從今年的心願**來挑選。

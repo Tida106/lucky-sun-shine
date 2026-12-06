@@ -160,6 +160,11 @@ As the word **suehirogari (widening toward the end)** suggests, it is an auspici
 
 A general term for **a collection of motifs based on treasures**, such as **the magic mallet, the wish-granting jewel, scrolls and clove**. With the meaning of **"calling in good fortune and inviting wealth,"** it is often used on **clothing for celebrations**.
 
+<figure class="photo">
+<img src="/images/posts/kimono-furisode-blue-800.webp" srcset="/images/posts/kimono-furisode-blue-480.webp 480w, /images/posts/kimono-furisode-blue-800.webp 800w" sizes="(min-width: 768px) 560px, 100vw" width="800" height="872" loading="lazy" decoding="async" alt="A blue furisode kimono with colorful motifs">
+<figcaption>Peony-like flowers, wisteria, irises, butterflies, waves and weeping cherry blossoms arranged in fan-shaped panels. A whole world of auspicious motifs on a single kimono. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modern_furisode_kimono_with_printed_pattern.jpg" rel="noopener" target="_blank">Wikimedia Commons</a> (resized)</figcaption>
+</figure>
+
 ## <span id="table"></span>Quick guide: patterns by wish
 
 If you are not sure which pattern to choose, you can also choose by **your wish for this year**.
