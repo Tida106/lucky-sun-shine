@@ -19,6 +19,11 @@ draft: false
 
 > **はじめにお伝えしたい大切なこと**：柄の意味や由来には **諸説あります**。本記事は、博物館や文化機関、着物関連の解説などで広く紹介されている内容をもとにした **一般的な解釈** であり、**柄を身につければ願いが叶うことを保証するものではありません**。「縁起を担いで楽しむ」「願いを込めて選ぶ」という文化として、気軽にお読みください。
 
+<figure class="photo">
+<img src="/images/posts/kimono-blue-back-800.webp" srcset="/images/posts/kimono-blue-back-480.webp 480w, /images/posts/kimono-blue-back-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="青い振袖の後ろ姿">
+<figcaption>青い振袖の後ろ姿。花丸のような大きな花の柄と、小さな白い花が散らされ、白い飾りがリボンのように結ばれています。 写真: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3209667728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> （リサイズ）</figcaption>
+</figure>
+
 ## 目次
 
 - [吉祥文様とは？ 着物の柄は「願いの言葉」](#about)
@@ -59,6 +64,11 @@ draft: false
 
 **「繁栄・豊穣・新しい始まり」** の意味を持つ柄。春に花を咲かせることから、**物事のスタートに縁起が良い** とされています。一枚ずつ散る花びらを描いた柄や、満開の桜を描いた柄など表情が豊かで、年齢を問わず親しまれています。
 
+<figure class="photo">
+<img src="/images/posts/kimono-pink-bow-800.webp" srcset="/images/posts/kimono-pink-bow-480.webp 480w, /images/posts/kimono-pink-bow-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="ピンクの振袖に描かれた花柄">
+<figcaption>淡いピンクの振袖に、白やピンクの花の柄と花びらのような模様が重なります。やさしい色合いが目を引きます。 写真: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3215550580/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> （リサイズ）</figcaption>
+</figure>
+
 ### 3. 椿（つばき）
 
 **「高貴・神聖」** の意味を持つ柄。**冬でも葉を落とさない** ことから、古くから **魔除けの力を持つ神聖な木** と伝えられてきました。冬の着物にふさわしく、お正月の装いにもよく合います。
@@ -74,6 +84,11 @@ draft: false
 ### 6. 唐草（からくさ）
 
 **「子孫繁栄・長寿」** の意味を持つ吉祥文様。蔓が途切れることなく伸びていく様子から、**生命力と繁栄が続く** ことを表すとされています。
+
+<figure class="photo">
+<img src="/images/posts/kimono-obi-gold-800.webp" srcset="/images/posts/kimono-obi-gold-480.webp 480w, /images/posts/kimono-obi-gold-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="金色の帯に花々が描かれた着物">
+<figcaption>金糸が織り込まれた帯に、赤・紫・白の花々が描かれた一枚。華やかな柄がぎゅっと詰まっています。 写真: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3205949480/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> （リサイズ）</figcaption>
+</figure>
 
 ## <span id="animals"></span>動物の柄：鶴・亀
 
@@ -173,9 +188,19 @@ draft: false
 
 **振袖は未婚女性の第一礼装** で、**成人式やお正月に華やかな吉祥柄** が多く用いられます。一方、**留袖や訪問着** では、**橘や鶴など格調高い柄** が使われることが一般的です。
 
+<figure class="photo">
+<img src="/images/posts/kimono-white-embroidery-800.webp" srcset="/images/posts/kimono-white-embroidery-480.webp 480w, /images/posts/kimono-white-embroidery-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="白地の着物に刺繍された笹や菊の柄">
+<figcaption>白地の着物の肩に、笹のような葉と菊のような花、鹿の子絞りのような柄があしらわれています。刺繍の細やかさが見どころです。 写真: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3225655728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> （リサイズ）</figcaption>
+</figure>
+
 ### 4. 迷ったら「好き」を優先
 
 **意味にこだわりすぎず、「見ていて気持ちが上がる」柄を選ぶ** のも、立派な選び方です。**好きな柄を丁寧に着る** ことが、結局いちばんの縁起担ぎになるかもしれません。
+
+<figure class="photo">
+<img src="/images/posts/kimono-crowd-red-800.webp" srcset="/images/posts/kimono-crowd-red-480.webp 480w, /images/posts/kimono-crowd-red-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="振袖姿の人たちが並ぶ様子">
+<figcaption>赤、淡いクリーム、黄色など、振袖の色も柄もさまざま。花の柄が主役の晴れ着が並びます。 写真: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3206245208/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> （リサイズ）</figcaption>
+</figure>
 
 ## <span id="without-kimono"></span>着物を着なくても楽しめる：小物・手ぬぐい・ご祝儀袋
 

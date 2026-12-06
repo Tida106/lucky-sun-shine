@@ -19,6 +19,11 @@ Once you know the meanings, the same kimono looks completely different. It is us
 
 > **A note before we begin**: The meanings and origins of patterns **vary depending on the source**. This article is based on **general interpretations** commonly introduced by museums, cultural institutions and kimono resources, and it **does not guarantee that wearing a pattern will make a wish come true**. Please enjoy it as a cultural tradition: choosing a pattern with a wish in mind.
 
+<figure class="photo">
+<img src="/images/posts/kimono-blue-back-800.webp" srcset="/images/posts/kimono-blue-back-480.webp 480w, /images/posts/kimono-blue-back-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="Back view of a blue furisode">
+<figcaption>The back of a blue furisode, covered in large round flower motifs and scattered small white blossoms, with a white sash tied in a bow. Photo: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3209667728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
+
 ## Contents
 
 - [What are auspicious patterns? Kimono motifs as "words of wishes"](#about)
@@ -59,6 +64,11 @@ A classic celebratory trio meaning **"long life, perseverance and the birth of n
 
 A pattern meaning **"prosperity, abundance and new beginnings."** Because it blooms in spring, it is considered **auspicious for starting something new**. Designs range from scattered falling petals to trees in full bloom, and it is loved by people of all ages.
 
+<figure class="photo">
+<img src="/images/posts/kimono-pink-bow-800.webp" srcset="/images/posts/kimono-pink-bow-480.webp 480w, /images/posts/kimono-pink-bow-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="Floral pattern on a pink furisode">
+<figcaption>A soft pink furisode with white and pink flowers and petal-like motifs, in gentle colors. Photo: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3215550580/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
+
 ### 3. Camellia (Tsubaki)
 
 A pattern meaning **"nobility and sacredness."** Because **it keeps its leaves even in winter**, it has long been regarded as **a sacred tree with the power to ward off evil**. It suits winter kimono and also goes well with New Year outfits.
@@ -74,6 +84,11 @@ A pattern representing **"wealth, honor and beauty."** Known as the "king of flo
 ### 6. Karakusa (Arabesque Vines)
 
 An auspicious pattern meaning **"many descendants and long life."** Because the vines keep stretching without breaking, it is said to represent **life force and prosperity that continue**.
+
+<figure class="photo">
+<img src="/images/posts/kimono-obi-gold-800.webp" srcset="/images/posts/kimono-obi-gold-480.webp 480w, /images/posts/kimono-obi-gold-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="Kimono obi with flowers on a gold ground">
+<figcaption>A gold-threaded obi decorated with red, purple and white flowers, packed with colorful motifs. Photo: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3205949480/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
 
 ## <span id="animals"></span>Animal patterns: crane and turtle
 
@@ -173,9 +188,19 @@ For New Year, **pine-bamboo-plum, crane and turtle, camellia and plum** are popu
 
 **The furisode is the most formal kimono for unmarried women**, and **gorgeous auspicious patterns** are often used for Coming-of-Age Day and New Year. For **tomesode and houmongi**, **dignified patterns such as tachibana and cranes** are generally used.
 
+<figure class="photo">
+<img src="/images/posts/kimono-white-embroidery-800.webp" srcset="/images/posts/kimono-white-embroidery-480.webp 480w, /images/posts/kimono-white-embroidery-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="Bamboo-like leaves and chrysanthemum embroidery on a white kimono">
+<figcaption>On the shoulder of a white kimono: bamboo-like leaves, chrysanthemum-like flowers and a dotted shibori-style design. The fine embroidery is the highlight. Photo: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3225655728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
+
 ### 4. When in doubt, choose what you love
 
 Choosing **a pattern that simply makes you feel happy when you look at it** is also a perfectly good way. **Wearing a pattern you love with care** may in the end be the best luck charm of all.
+
+<figure class="photo">
+<img src="/images/posts/kimono-crowd-red-800.webp" srcset="/images/posts/kimono-crowd-red-480.webp 480w, /images/posts/kimono-crowd-red-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="People in furisode standing together">
+<figcaption>Red, soft cream, yellow and more: furisode come in many colors and patterns, with floral motifs taking the lead. Photo: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3206245208/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
 
 ## <span id="without-kimono"></span>Enjoy them without wearing a kimono: tenugui, gift envelopes and small items
 

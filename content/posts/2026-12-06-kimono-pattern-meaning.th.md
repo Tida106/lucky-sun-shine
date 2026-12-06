@@ -19,6 +19,11 @@ draft: false
 
 > **สิ่งสำคัญที่อยากบอกก่อน**：ความหมายและที่มาของลาย **มีหลายทฤษฎี** บทความนี้อ้างอิงจากเนื้อหาที่พิพิธภัณฑ์ สถาบันวัฒนธรรม และคำอธิบายเกี่ยวกับกิโมโนแนะนำกันอย่างกว้างขวาง เป็น **การตีความโดยทั่วไป** และ **ไม่ได้รับประกันว่าการสวมใส่ลายใดลายหนึ่งจะทำให้ความปรารถนาเป็นจริง** โปรดอ่านอย่างสบาย ๆ ในฐานะวัฒนธรรมของการ "ถือเคล็ดเอาฤกษ์" และ "เลือกด้วยความตั้งใจดี"
 
+<figure class="photo">
+<img src="/images/posts/kimono-blue-back-800.webp" srcset="/images/posts/kimono-blue-back-480.webp 480w, /images/posts/kimono-blue-back-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="ด้านหลังของฟุริโซเดะสีฟ้า">
+<figcaption>ด้านหลังของฟุริโซเดะสีฟ้า ลายดอกไม้วงกลมขนาดใหญ่และดอกไม้สีขาวเล็ก ๆ กระจายอยู่ พร้อมผ้าสีขาวที่ผูกเป็นโบว์ ภาพ: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3209667728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ## สารบัญ
 
 - [ลายมงคลคืออะไร? ลายกิโมโนคือ "ถ้อยคำแห่งความปรารถนา"](#about)
@@ -59,6 +64,11 @@ draft: false
 
 ลายที่มีความหมายว่า **"ความเจริญรุ่งเรือง ความอุดมสมบูรณ์ และการเริ่มต้นใหม่"** เพราะออกดอกในฤดูใบไม้ผลิ จึงถือว่า **เป็นมงคลต่อการเริ่มต้นสิ่งต่าง ๆ** มีหลากหลายรูปแบบ ทั้งกลีบดอกที่ร่วงโปรยทีละกลีบและซากุระที่บานเต็มที่ เป็นที่นิยมทุกวัย
 
+<figure class="photo">
+<img src="/images/posts/kimono-pink-bow-800.webp" srcset="/images/posts/kimono-pink-bow-480.webp 480w, /images/posts/kimono-pink-bow-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="ลายดอกไม้บนฟุริโซเดะสีชมพู">
+<figcaption>ฟุริโซเดะสีชมพูอ่อน มีลายดอกไม้สีขาวและชมพู ซ้อนกับลายคล้ายกลีบดอกไม้ โทนสีอ่อนโยนสะดุดตา ภาพ: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3215550580/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ### 3. สึบากิ (คาเมลเลีย)
 
 ลายที่มีความหมายว่า **"ความสูงส่งและความศักดิ์สิทธิ์"** เพราะ **ไม่ผลัดใบแม้ในฤดูหนาว** จึงเล่าสืบกันมาแต่โบราณว่าเป็น **ต้นไม้ศักดิ์สิทธิ์ที่มีพลังปัดเป่าสิ่งชั่วร้าย** เหมาะกับกิโมโนฤดูหนาว และเข้ากับการแต่งกายช่วงปีใหม่เป็นอย่างดี
@@ -74,6 +84,11 @@ draft: false
 ### 6. คาระคุสะ (ลายเถาวัลย์)
 
 ลายมงคลที่มีความหมายว่า **"ลูกหลานเจริญและอายุยืน"** ภาพเถาวัลย์ที่ทอดยาวไม่ขาดตอน ถูกมองว่าสื่อถึง **พลังชีวิตและความเจริญรุ่งเรืองที่ดำเนินต่อไป**
+
+<figure class="photo">
+<img src="/images/posts/kimono-obi-gold-800.webp" srcset="/images/posts/kimono-obi-gold-480.webp 480w, /images/posts/kimono-obi-gold-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="กิโมโนที่มีดอกไม้บนโอบิสีทอง">
+<figcaption>โอบิที่ทอด้วยเส้นทอง วาดดอกไม้สีแดง ม่วง และขาว ลายสวยงามเรียงกันแน่น ภาพ: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3205949480/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## <span id="animals"></span>ลายสัตว์：นกกระเรียนและเต่า
 
@@ -173,9 +188,19 @@ draft: false
 
 **ฟุริโซเดะเป็นชุดทางการระดับสูงสุดของหญิงสาวที่ยังไม่แต่งงาน** และมักใช้ **ลายมงคลที่หรูหรา** ในพิธีบรรลุนิติภาวะและช่วงปีใหม่ ส่วน **โทเมโซเดะและโฮมงงิ** โดยทั่วไปจะใช้ **ลายสง่างาม เช่น ทาจิบานะและนกกระเรียน**
 
+<figure class="photo">
+<img src="/images/posts/kimono-white-embroidery-800.webp" srcset="/images/posts/kimono-white-embroidery-480.webp 480w, /images/posts/kimono-white-embroidery-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="ลายปักใบไผ่และดอกเบญจมาศบนกิโมโนสีขาว">
+<figcaption>บริเวณไหล่ของกิโมโนสีขาว มีใบคล้ายใบไผ่ ดอกคล้ายเบญจมาศ และลายคล้ายการมัดย้อมคาโนโกะ ความละเอียดของงานปักคือจุดเด่น ภาพ: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3225655728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ### 4. ถ้าลังเล ให้เลือกสิ่งที่ "ชอบ" ก่อน
 
 การเลือก **ลายที่ "มองแล้วใจฟู"** โดยไม่ยึดติดกับความหมายมากเกินไป ก็เป็นวิธีเลือกที่ยอดเยี่ยม **การสวมลายที่ชอบอย่างทะนุถนอม** อาจกลายเป็นการถือเคล็ดที่ดีที่สุดก็ได้
+
+<figure class="photo">
+<img src="/images/posts/kimono-crowd-red-800.webp" srcset="/images/posts/kimono-crowd-red-480.webp 480w, /images/posts/kimono-crowd-red-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="ผู้คนในฟุริโซเดะยืนเรียงกัน">
+<figcaption>แดง ครีมอ่อน เหลือง และอื่น ๆ ฟุริโซเดะมีทั้งสีและลายหลากหลาย ชุดที่มีลายดอกไม้เป็นพระเอกเรียงรายกัน ภาพ: musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3206245208/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ## <span id="without-kimono"></span>สนุกได้แม้ไม่สวมกิโมโน：เทนุกุอิ ซองใส่เงินมงคล และของใช้ชิ้นเล็ก
 

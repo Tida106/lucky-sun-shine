@@ -19,6 +19,11 @@ draft: false
 
 > **想先和您說明的重要事項**：圖案的意義與由來**眾說紛紜**。本文依據博物館、文化機構及和服相關解說中廣為介紹的內容，整理成**一般性的解釋**，**並不保證穿戴圖案就能實現願望**。請當作「討個吉利」「帶著心願挑選」的文化，輕鬆閱讀。
 
+<figure class="photo">
+<img src="/images/posts/kimono-blue-back-800.webp" srcset="/images/posts/kimono-blue-back-480.webp 480w, /images/posts/kimono-blue-back-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="藍色振袖的背影">
+<figcaption>藍色振袖的背影。大朵的圓形花紋與零星散落的白色小花，搭配綁成蝴蝶結般的白色裝飾。 照片：musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3209667728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 ## 目錄
 
 - [什麼是吉祥紋樣？和服圖案是「心願的語言」](#about)
@@ -59,6 +64,11 @@ draft: false
 
 代表**「繁榮、豐收、嶄新的開始」**。因為在春天綻放，被認為**對事物的開端很吉利**。有一片片飄落花瓣的圖案，也有盛開櫻花的圖案，表情豐富，不分年齡都受到喜愛。
 
+<figure class="photo">
+<img src="/images/posts/kimono-pink-bow-800.webp" srcset="/images/posts/kimono-pink-bow-480.webp 480w, /images/posts/kimono-pink-bow-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="粉紅色振袖上的花卉圖案">
+<figcaption>淡粉紅色的振袖上，白色與粉紅色的花朵和花瓣般的紋樣交疊，柔和的色調十分吸睛。 照片：musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3215550580/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 ### 3. 山茶花（椿）
 
 代表**「高貴、神聖」**。因為**冬天也不落葉**，自古相傳是**具有驅魔力量的神聖樹木**。很適合冬季的和服，也很搭配新年的裝扮。
@@ -74,6 +84,11 @@ draft: false
 ### 6. 唐草（からくさ）
 
 具有**「子孫興旺、長壽」**寓意的吉祥紋樣。藤蔓不斷延伸的樣子，被認為代表**生命力與繁榮持續下去**。
+
+<figure class="photo">
+<img src="/images/posts/kimono-obi-gold-800.webp" srcset="/images/posts/kimono-obi-gold-480.webp 480w, /images/posts/kimono-obi-gold-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="金色腰帶上描繪花朵的和服">
+<figcaption>織入金線的腰帶上，描繪著紅、紫、白色的花朵，華麗的圖案滿滿地排列。 照片：musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3205949480/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## <span id="animals"></span>動物圖案：鶴與龜
 
@@ -173,9 +188,19 @@ draft: false
 
 **振袖是未婚女性的第一禮服**，在成人式與新年多半使用**華麗的吉祥圖案**。另一方面，**留袖與訪問著**一般會使用**橘、鶴等格調高雅的圖案**。
 
+<figure class="photo">
+<img src="/images/posts/kimono-white-embroidery-800.webp" srcset="/images/posts/kimono-white-embroidery-480.webp 480w, /images/posts/kimono-white-embroidery-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="白底和服上繡有竹葉與菊花的圖案">
+<figcaption>白底和服的肩部，繡著像竹葉的葉片、像菊花的花朵，以及類似鹿之子絞染的圖案。細緻的刺繡是看點。 照片：musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3225655728/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 ### 4. 猶豫時，以「喜歡」為優先
 
 **不必太拘泥於意義，選擇「看了心情會變好」的圖案**，也是很棒的挑選方式。**珍惜地穿著喜歡的圖案**，或許才是最好的討吉利方式。
+
+<figure class="photo">
+<img src="/images/posts/kimono-crowd-red-800.webp" srcset="/images/posts/kimono-crowd-red-480.webp 480w, /images/posts/kimono-crowd-red-800.webp 800w" sizes="(min-width: 768px) 720px, 100vw" width="800" height="532" loading="lazy" decoding="async" alt="穿著振袖的人們並肩而立的情景">
+<figcaption>紅色、淡奶油色、黃色等，振袖的顏色與圖案各式各樣，以花卉圖案為主角的晴著並排。 照片：musumemiyuki/<a href="https://www.flickr.com/photos/34179009@N07/3206245208/" rel="noopener" target="_blank">Flickr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ## <span id="without-kimono"></span>不穿和服也能欣賞：手巾、紅包袋、小物
 
