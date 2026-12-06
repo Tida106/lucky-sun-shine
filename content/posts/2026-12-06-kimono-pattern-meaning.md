@@ -6,6 +6,7 @@ category: "lucky-goods"
 tags: ["着物", "吉祥文様", "和柄", "お正月", "初詣", "振袖"]
 slug: "kimono-pattern-meaning"
 cover: "/images/posts/kimono-pattern-meaning.jpg"
+cardImage: "/images/cards/kimono-pattern-meaning-wide.webp"
 draft: false
 ---
 
