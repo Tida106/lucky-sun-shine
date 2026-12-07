@@ -468,16 +468,16 @@ export default function HomePage() {
               );
             })}
           </ol>
-          <div className="grid gap-4 lg:grid-cols-2 lg:gap-6 lg:items-start">
+          <div className="grid gap-4 lg:gap-6">
             {SPOT_GROUPS.map((g, gi) => (
               <section key={gi} className={`rounded-3xl border-2 p-3 md:p-4 ${g.box}`}>
                 <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
                   <h3 className={`rounded-full px-4 py-1 text-sm md:text-base font-extrabold text-white ${g.chip}`}>{g.title}</h3>
                   <p className="text-xs md:text-sm text-ink-700">{g.sub}</p>
                 </div>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-4">
                   {SPOT_HUBS.filter((h) => h.g === gi).map((h, hi, arr) => (
-                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-[3px] bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)]' : ''}`}>
+                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-[3px] bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)] lg:col-span-1 lg:col-start-2 lg:w-auto lg:justify-self-stretch' : ''}`}>
                     <img
                       src={`/images/cards/${h.slug}-wide.webp`}
                       alt={`${h.label.replace(/^\S+\s/, '')}のパワースポット神社まとめ`}
