@@ -477,7 +477,7 @@ export default function HomePage() {
                 </div>
                 <div className="grid grid-cols-2 gap-3">
                   {SPOT_HUBS.filter((h) => h.g === gi).map((h, hi, arr) => (
-                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)]' : ''}`}>
+                    <Link prefetch={false} key={h.slug} href={`/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-[3px] bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)]' : ''}`}>
                     <img
                       src={`/images/cards/${h.slug}-wide.webp`}
                       alt={`${h.label.replace(/^\S+\s/, '')}のパワースポット神社まとめ`}
