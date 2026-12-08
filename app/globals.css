@@ -324,6 +324,22 @@ select:focus-visible,
 .prose-article figure.photo {
   margin: 1.75rem 0;
 }
+.prose-article figure.photo.sm {
+  width: 60%;
+  max-width: 260px;
+  margin: 1rem auto;
+}
+.prose-article figure.photo.sm figcaption {
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .prose-article figure.photo.sm {
+    float: right;
+    width: 200px;
+    margin: 0.25rem 0 0.75rem 1.5rem;
+  }
+}
+.prose-article h2, .prose-article h3 { clear: both; }
 .prose-article figure.photo img {
   display: block;
   width: 100%;

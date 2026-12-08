@@ -56,11 +56,21 @@ draft: false
 
 ### 1. 松竹梅（しょうちくばい）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-shochikubai-800.webp" srcset="/images/posts/pattern-shochikubai-480.webp 480w, /images/posts/pattern-shochikubai-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="松竹梅刺繡示意圖（AI生成）">
+<figcaption>松竹梅刺繡示意圖（AI生成）</figcaption>
+</figure>
+
 代表**「長壽、堅忍、生命的誕生」**，是慶賀圖案的代表。由寒冬中依然翠綠的松、筆直生長的竹、在寒冷中開花的梅組合而成，據說源自中國的**「歲寒三友」**思想。在新年裝飾與賀年料理中也很常見。
 
 **單看松樹**的話，因為是常綠樹、一年到頭都保持綠意，所以是**長壽的象徵**。此外，也有說法指出**兩根松針即使掉落也在根部相連、不會分開**，因此象徵**夫妻圓滿**。
 
 ### 2. 櫻花
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-sakura-800.webp" srcset="/images/posts/pattern-sakura-480.webp 480w, /images/posts/pattern-sakura-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="櫻花圖案示意圖（AI生成）">
+<figcaption>櫻花圖案示意圖（AI生成）</figcaption>
+</figure>
 
 代表**「繁榮、豐收、嶄新的開始」**。因為在春天綻放，被認為**對事物的開端很吉利**。有一片片飄落花瓣的圖案，也有盛開櫻花的圖案，表情豐富，不分年齡都受到喜愛。
 
@@ -71,17 +81,37 @@ draft: false
 
 ### 3. 山茶花（椿）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsubaki-800.webp" srcset="/images/posts/pattern-tsubaki-480.webp 480w, /images/posts/pattern-tsubaki-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="山茶花圖案示意圖（AI生成）">
+<figcaption>山茶花圖案示意圖（AI生成）</figcaption>
+</figure>
+
 代表**「高貴、神聖」**。因為**冬天也不落葉**，自古相傳是**具有驅魔力量的神聖樹木**。很適合冬季的和服，也很搭配新年的裝扮。
 
 ### 4. 橘（たちばな）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tachibana-800.webp" srcset="/images/posts/pattern-tachibana-480.webp 480w, /images/posts/pattern-tachibana-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="橘圖案示意圖（AI生成）">
+<figcaption>橘圖案示意圖（AI生成）</figcaption>
+</figure>
 
 代表**「長壽、子孫興旺」**。據說**葉子象徵長壽，果實象徵子孫興旺**，常用於留袖與婚禮服飾。
 
 ### 5. 牡丹
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-botan-800.webp" srcset="/images/posts/pattern-botan-480.webp 480w, /images/posts/pattern-botan-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="牡丹圖案示意圖（AI生成）">
+<figcaption>牡丹圖案示意圖（AI生成）</figcaption>
+</figure>
+
 代表**「富貴、美麗」**。被稱為「花王」，常出現在**華麗的振袖與婚禮服飾**上。
 
 ### 6. 唐草（からくさ）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-karakusa-800.webp" srcset="/images/posts/pattern-karakusa-480.webp 480w, /images/posts/pattern-karakusa-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="唐草圖案示意圖（AI生成）">
+<figcaption>唐草圖案示意圖（AI生成）</figcaption>
+</figure>
 
 具有**「子孫興旺、長壽」**寓意的吉祥紋樣。藤蔓不斷延伸的樣子，被認為代表**生命力與繁榮持續下去**。
 
@@ -93,6 +123,11 @@ draft: false
 ## <span id="animals"></span>動物圖案：鶴與龜
 
 ### 7. 鶴
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsurukame-800.webp" srcset="/images/posts/pattern-tsurukame-480.webp 480w, /images/posts/pattern-tsurukame-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="鶴刺繡示意圖（AI生成）">
+<figcaption>鶴刺繡示意圖（AI生成）</figcaption>
+</figure>
 
 **「長壽、夫妻圓滿、喜慶」**的象徵，也以**「鶴壽千年」**的說法聞名。
 
@@ -110,11 +145,21 @@ draft: false
 
 ### 9. 青海波（せいがいは）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-seigaiha-800.webp" srcset="/images/posts/pattern-seigaiha-480.webp 480w, /images/posts/pattern-seigaiha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="青海波刺繡示意圖（AI生成）">
+<figcaption>青海波刺繡示意圖（AI生成）</figcaption>
+</figure>
+
 把大海的波浪**以扇形重疊的方式圖案化**。平靜的波浪**無止盡地擴展**，據說寄託著**「永遠的幸福」「平穩的生活」**的心願。
 
 名稱的由來是雅樂舞曲「青海波」，據說是因為**舞者穿著這種紋樣的服裝**。《源氏物語》中也有光源氏表演這支舞的場景。
 
 ### 10. 七寶（しっぽう）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-shippo-800.webp" srcset="/images/posts/pattern-shippo-480.webp 480w, /images/posts/pattern-shippo-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="七寶刺繡示意圖（AI生成）">
+<figcaption>七寶刺繡示意圖（AI生成）</figcaption>
+</figure>
 
 **把相同大小的圓各重疊四分之一**的圖案。中央像閃耀的星星，重疊處看起來像花瓣。因為**圓（＝緣、圓滿）永遠相連**，據說有**「圓滿、調和、緣分、子孫興旺」**的寓意。
 
@@ -122,11 +167,21 @@ draft: false
 
 ### 11. 龜甲（きっこう）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-kikko-800.webp" srcset="/images/posts/pattern-kikko-480.webp 480w, /images/posts/pattern-kikko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="龜甲圖案示意圖（AI生成）">
+<figcaption>龜甲圖案示意圖（AI生成）</figcaption>
+</figure>
+
 連續排列**龜殼形狀（六角形）**的圖案。因為龜是長壽的象徵，被視為祈求**「不老長壽、繁榮、安定」**的圖案。有將六角形重疊成雙的「子持龜甲」、在中間加入花朵的「龜甲花菱」等，**變化相當豐富**。
 
 這是從中國傳來的圖案，歷史悠久，**連奈良時代正倉院的寶物中都看得到**，據說到了平安時代也被用於貴族服飾與家紋。
 
 ### 12. 麻葉（あさのは）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-asanoha-800.webp" srcset="/images/posts/pattern-asanoha-480.webp 480w, /images/posts/pattern-asanoha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="麻葉刺繡示意圖（AI生成）">
+<figcaption>麻葉刺繡示意圖（AI生成）</figcaption>
+</figure>
 
 把**麻葉以放射狀圖案化**的紋樣。因為**麻成長快速、筆直又堅韌**，常被用於**嬰兒的衣服與孩童的和服**，寄託**健康成長的心願**。
 
@@ -134,17 +189,32 @@ draft: false
 
 ### 13. 市松（いちまつ）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-ichimatsu-800.webp" srcset="/images/posts/pattern-ichimatsu-480.webp 480w, /images/posts/pattern-ichimatsu-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="市松圖案示意圖（AI生成）">
+<figcaption>市松圖案示意圖（AI生成）</figcaption>
+</figure>
+
 **把兩種顏色的正方形交錯排列**的圖案。因為**連綿不斷**，據說有**「繁榮、子孫興旺、事業擴展」**的寓意。
 
 相傳名稱來自江戶時代的歌舞伎演員佐野川市松，因為穿著這種圖案的袴而大受歡迎。
 
 ### 14. 鱗紋（うろこ）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-uroko-800.webp" srcset="/images/posts/pattern-uroko-480.webp 480w, /images/posts/pattern-uroko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="鱗紋圖案示意圖（AI生成）">
+<figcaption>鱗紋圖案示意圖（AI生成）</figcaption>
+</figure>
+
 **連續排列正三角形**的圖案，被比擬為**魚或蛇的鱗片**。蛇會反覆蛻皮，所以被視為**「重生、驅邪、避魔」**的象徵，也曾用於武士的鎧甲與能劇服裝。
 
 **「脫去舊的自己，重新誕生」**的含意，也讓它成為**適合迎接新年的圖案**。它是**長襦袢（ながじゅばん）的經典圖案**，也有人把它當作悄悄藏在看不見之處的**「隱形守護」**來享受。
 
 ### 15. 矢絣（やがすり）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-yagasuri-800.webp" srcset="/images/posts/pattern-yagasuri-480.webp 480w, /images/posts/pattern-yagasuri-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="矢絣圖案示意圖（AI生成）">
+<figcaption>矢絣圖案示意圖（AI生成）</figcaption>
+</figure>
 
 連續排列**箭羽**的圖案。初詣時請領的**破魔矢**據說能驅除邪氣與災厄，再加上**「射出去的箭不會回來」**，因此在江戶時代，據說會為了表達**「不要回娘家」**的意思，在**嫁妝的和服與小物上使用箭羽圖案**。
 
@@ -153,6 +223,11 @@ draft: false
 ## <span id="objects"></span>器物圖案：扇子、寶盡
 
 ### 扇（おうぎ）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-ougi-800.webp" srcset="/images/posts/pattern-ougi-480.webp 480w, /images/posts/pattern-ougi-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="扇子圖案示意圖（AI生成）">
+<figcaption>扇子圖案示意圖（AI生成）</figcaption>
+</figure>
 
 正如**「末廣（越來越寬廣）」**這個詞所示，是代表**越展開運勢越開闊**的吉祥圖案。常與**松等吉祥紋樣搭配**描繪，散布**扇面**的華麗圖案也常出現在振袖上。
 

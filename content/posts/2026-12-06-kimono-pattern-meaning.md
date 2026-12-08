@@ -57,11 +57,21 @@ draft: false
 
 ### 1. 松竹梅（しょうちくばい）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-shochikubai-800.webp" srcset="/images/posts/pattern-shochikubai-480.webp 480w, /images/posts/pattern-shochikubai-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="松竹梅の刺繍のイメージ">
+<figcaption>松竹梅の刺繍のイメージ（AI生成）</figcaption>
+</figure>
+
 **「長寿・忍耐・生命の誕生」** を表す、お祝いの代表格。冬の寒さの中でも緑を保つ松、まっすぐ育つ竹、寒さの中で花を咲かせる梅を合わせた組み合わせで、**「歳寒三友（さいかんさんゆう）」** という中国の考え方に由来するとされています。お正月の飾りや祝い膳でもおなじみです。
 
 **松だけを取り上げると**、常緑樹で一年中緑を保つため **長寿の象徴**。さらに、**二本の松葉は落ち葉になっても根元でつながって離れない** ことから、**夫婦円満** を表すとも説明されます。
 
 ### 2. 桜
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-sakura-800.webp" srcset="/images/posts/pattern-sakura-480.webp 480w, /images/posts/pattern-sakura-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="桜の柄のイメージ">
+<figcaption>桜の柄のイメージ（AI生成）</figcaption>
+</figure>
 
 **「繁栄・豊穣・新しい始まり」** の意味を持つ柄。春に花を咲かせることから、**物事のスタートに縁起が良い** とされています。一枚ずつ散る花びらを描いた柄や、満開の桜を描いた柄など表情が豊かで、年齢を問わず親しまれています。
 
@@ -72,17 +82,37 @@ draft: false
 
 ### 3. 椿（つばき）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsubaki-800.webp" srcset="/images/posts/pattern-tsubaki-480.webp 480w, /images/posts/pattern-tsubaki-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="椿の柄のイメージ">
+<figcaption>椿の柄のイメージ（AI生成）</figcaption>
+</figure>
+
 **「高貴・神聖」** の意味を持つ柄。**冬でも葉を落とさない** ことから、古くから **魔除けの力を持つ神聖な木** と伝えられてきました。冬の着物にふさわしく、お正月の装いにもよく合います。
 
 ### 4. 橘（たちばな）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tachibana-800.webp" srcset="/images/posts/pattern-tachibana-480.webp 480w, /images/posts/pattern-tachibana-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="橘の柄のイメージ">
+<figcaption>橘の柄のイメージ（AI生成）</figcaption>
+</figure>
 
 **「長寿・子孫繁栄」** を表す柄。**葉が長寿を、実が子孫繁栄** を表すといわれ、留袖や婚礼衣装に多く用いられてきました。
 
 ### 5. 牡丹（ぼたん）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-botan-800.webp" srcset="/images/posts/pattern-botan-480.webp 480w, /images/posts/pattern-botan-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="牡丹の柄のイメージ">
+<figcaption>牡丹の柄のイメージ（AI生成）</figcaption>
+</figure>
+
 **「富貴・美しさ」** を表す柄。「花の王」とも呼ばれ、**華やかな振袖や婚礼衣装** によく登場します。
 
 ### 6. 唐草（からくさ）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-karakusa-800.webp" srcset="/images/posts/pattern-karakusa-480.webp 480w, /images/posts/pattern-karakusa-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="唐草の柄のイメージ">
+<figcaption>唐草の柄のイメージ（AI生成）</figcaption>
+</figure>
 
 **「子孫繁栄・長寿」** の意味を持つ吉祥文様。蔓が途切れることなく伸びていく様子から、**生命力と繁栄が続く** ことを表すとされています。
 
@@ -94,6 +124,11 @@ draft: false
 ## <span id="animals"></span>動物の柄：鶴・亀
 
 ### 7. 鶴（つる）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsurukame-800.webp" srcset="/images/posts/pattern-tsurukame-480.webp 480w, /images/posts/pattern-tsurukame-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="鶴亀の刺繍のイメージ">
+<figcaption>鶴亀の刺繍のイメージ（AI生成）</figcaption>
+</figure>
 
 **「長寿・夫婦円満・めでたさ」** の象徴で、**「鶴は千年」** という言い習わしでも知られています。
 
@@ -111,11 +146,21 @@ draft: false
 
 ### 9. 青海波（せいがいは）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-seigaiha-800.webp" srcset="/images/posts/pattern-seigaiha-480.webp 480w, /images/posts/pattern-seigaiha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="青海波の刺繍のイメージ">
+<figcaption>青海波の刺繍のイメージ（AI生成）</figcaption>
+</figure>
+
 大海原の波を **扇形に重ねてパターン化** した柄。穏やかな波が **どこまでも広がっていく** ことから、**「未来永劫の幸せ」「穏やかな暮らし」** の願いが込められているといわれます。
 
 名前の由来は、雅楽の舞曲「青海波」で、**舞い手がこの文様の衣装を身につけた** ためとされています。『源氏物語』にも、光源氏がこの舞を披露する場面が登場します。
 
 ### 10. 七宝（しっぽう）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-shippo-800.webp" srcset="/images/posts/pattern-shippo-480.webp 480w, /images/posts/pattern-shippo-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="七宝の刺繍のイメージ">
+<figcaption>七宝の刺繍のイメージ（AI生成）</figcaption>
+</figure>
 
 **同じ大きさの円を4分の1ずつ重ねた** 柄。中央が光る星のように、重なりが花びらのように見えます。**円（＝縁・円満）が永遠につながる** ことから、**「円満・調和・ご縁・子孫繁栄」** の意味があるとされています。
 
@@ -123,11 +168,21 @@ draft: false
 
 ### 11. 亀甲（きっこう）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-kikko-800.webp" srcset="/images/posts/pattern-kikko-480.webp 480w, /images/posts/pattern-kikko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="亀甲の柄のイメージ">
+<figcaption>亀甲の柄のイメージ（AI生成）</figcaption>
+</figure>
+
 **亀の甲羅の形（六角形）** を連ねた柄。亀が長寿の象徴であることから、**「不老長寿・繁栄・安定」** を願う柄とされています。六角形を二重にした「子持ち亀甲」、中に花をあしらった「亀甲花菱」など、**バリエーションが豊富** です。
 
 中国から伝わった柄で、**奈良時代の正倉院の宝物にも見られる** ほど歴史が古く、平安時代には貴族の衣装や家紋にも使われたとされています。
 
 ### 12. 麻の葉（あさのは）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-asanoha-800.webp" srcset="/images/posts/pattern-asanoha-480.webp 480w, /images/posts/pattern-asanoha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="麻の葉の刺繍のイメージ">
+<figcaption>麻の葉の刺繍のイメージ（AI生成）</figcaption>
+</figure>
 
 **麻の葉を放射状に図案化した** 柄。**麻は成長が早く、まっすぐ丈夫に育つ** ことから、**健やかな成長への願い** を込めて、**赤ちゃんの産着や子どもの着物** によく使われてきました。
 
@@ -135,17 +190,32 @@ draft: false
 
 ### 13. 市松（いちまつ）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-ichimatsu-800.webp" srcset="/images/posts/pattern-ichimatsu-480.webp 480w, /images/posts/pattern-ichimatsu-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="市松の柄のイメージ">
+<figcaption>市松の柄のイメージ（AI生成）</figcaption>
+</figure>
+
 **二色の正方形を交互に並べた** 柄。**途切れることなく続く** ことから、**「繁栄・子孫繁栄・事業の拡大」** の意味があるとされます。
 
 名前は、江戸時代の歌舞伎役者・佐野川市松がこの柄の袴を着用して人気を集めたことにちなむと伝えられています。
 
 ### 14. 鱗（うろこ）
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-uroko-800.webp" srcset="/images/posts/pattern-uroko-480.webp 480w, /images/posts/pattern-uroko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="鱗の柄のイメージ">
+<figcaption>鱗の柄のイメージ（AI生成）</figcaption>
+</figure>
+
 **正三角形を連ねた** 柄で、**魚や蛇のうろこ** に見立てられます。蛇は脱皮を繰り返すことから、**「再生・厄除け・魔除け」** の象徴とされ、武士の鎧や能装束にも使われてきました。
 
 **「古い自分を脱ぎ捨てて、新しく生まれ変わる」** という意味合いから、**新年を迎えるにふさわしい柄** ともいえます。**長襦袢（ながじゅばん）の柄として定番** で、見えないところにそっと忍ばせる **「隠れた守り」** として楽しむ方もいます。
 
 ### 15. 矢絣（やがすり）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-yagasuri-800.webp" srcset="/images/posts/pattern-yagasuri-480.webp 480w, /images/posts/pattern-yagasuri-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="矢絣の柄のイメージ">
+<figcaption>矢絣の柄のイメージ（AI生成）</figcaption>
+</figure>
 
 **矢羽根を連ねた** 柄。初詣で授与される **破魔矢（はまや）** は邪気や厄災を払うとされ、さらに **「一度放った矢は戻ってこない」** ことから、江戸時代には **「出戻らない」** の意味を込めて、**嫁入り道具の着物や小物に矢羽根柄が使われた** と言われています。
 
@@ -154,6 +224,11 @@ draft: false
 ## <span id="objects"></span>器物の柄：扇・宝尽くし
 
 ### 扇（おうぎ）
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-ougi-800.webp" srcset="/images/posts/pattern-ougi-480.webp 480w, /images/posts/pattern-ougi-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="扇の柄のイメージ">
+<figcaption>扇の柄のイメージ（AI生成）</figcaption>
+</figure>
 
 **末広がり** という言葉の通り、**広がるほど運が開けていく** ことを表す縁起の良い柄。**松などの吉祥紋と組み合わせて** 描かれることも多く、**扇面（せんめん）** を散らした華やかな柄は、振袖にもよく登場します。
 

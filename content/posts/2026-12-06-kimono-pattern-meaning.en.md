@@ -56,11 +56,21 @@ Also, **the name of a pattern alone does not decide the formality of a kimono**.
 
 ### 1. Shō-chiku-bai (Pine, Bamboo and Plum)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-shochikubai-800.webp" srcset="/images/posts/pattern-shochikubai-480.webp 480w, /images/posts/pattern-shochikubai-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the pine-bamboo-plum (shō-chiku-bai) embroidery (AI-generated)">
+<figcaption>Illustration of the pine-bamboo-plum (shō-chiku-bai) embroidery (AI-generated)</figcaption>
+</figure>
+
 A classic celebratory trio meaning **"long life, perseverance and the birth of new life."** It combines the pine that stays green through winter, the bamboo that grows straight, and the plum that blooms in the cold. It is said to come from the Chinese idea of the **"Three Friends of Winter."** You may know it from New Year decorations and celebration meals.
 
 **Looking at the pine alone**: as an evergreen that stays green all year, it is a **symbol of long life**. It is also explained that **two pine needles stay joined at the base even after falling**, representing **a harmonious married couple**.
 
 ### 2. Cherry Blossom (Sakura)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-sakura-800.webp" srcset="/images/posts/pattern-sakura-480.webp 480w, /images/posts/pattern-sakura-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the cherry blossom pattern (AI-generated)">
+<figcaption>Illustration of the cherry blossom pattern (AI-generated)</figcaption>
+</figure>
 
 A pattern meaning **"prosperity, abundance and new beginnings."** Because it blooms in spring, it is considered **auspicious for starting something new**. Designs range from scattered falling petals to trees in full bloom, and it is loved by people of all ages.
 
@@ -71,17 +81,37 @@ A pattern meaning **"prosperity, abundance and new beginnings."** Because it blo
 
 ### 3. Camellia (Tsubaki)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsubaki-800.webp" srcset="/images/posts/pattern-tsubaki-480.webp 480w, /images/posts/pattern-tsubaki-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the camellia pattern (AI-generated)">
+<figcaption>Illustration of the camellia pattern (AI-generated)</figcaption>
+</figure>
+
 A pattern meaning **"nobility and sacredness."** Because **it keeps its leaves even in winter**, it has long been regarded as **a sacred tree with the power to ward off evil**. It suits winter kimono and also goes well with New Year outfits.
 
 ### 4. Tachibana (a citrus tree)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tachibana-800.webp" srcset="/images/posts/pattern-tachibana-480.webp 480w, /images/posts/pattern-tachibana-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the tachibana pattern (AI-generated)">
+<figcaption>Illustration of the tachibana pattern (AI-generated)</figcaption>
+</figure>
 
 A pattern representing **"long life and many descendants."** It is said that **the leaves stand for long life and the fruit for many descendants**, and it has often been used on formal kimono and wedding attire.
 
 ### 5. Peony (Botan)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-botan-800.webp" srcset="/images/posts/pattern-botan-480.webp 480w, /images/posts/pattern-botan-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the peony pattern (AI-generated)">
+<figcaption>Illustration of the peony pattern (AI-generated)</figcaption>
+</figure>
+
 A pattern representing **"wealth, honor and beauty."** Known as the "king of flowers," it often appears on **gorgeous furisode and wedding kimono**.
 
 ### 6. Karakusa (Arabesque Vines)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-karakusa-800.webp" srcset="/images/posts/pattern-karakusa-480.webp 480w, /images/posts/pattern-karakusa-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the karakusa arabesque pattern (AI-generated)">
+<figcaption>Illustration of the karakusa arabesque pattern (AI-generated)</figcaption>
+</figure>
 
 An auspicious pattern meaning **"many descendants and long life."** Because the vines keep stretching without breaking, it is said to represent **life force and prosperity that continue**.
 
@@ -93,6 +123,11 @@ An auspicious pattern meaning **"many descendants and long life."** Because the 
 ## <span id="animals"></span>Animal patterns: crane and turtle
 
 ### 7. Crane (Tsuru)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsurukame-800.webp" srcset="/images/posts/pattern-tsurukame-480.webp 480w, /images/posts/pattern-tsurukame-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the crane embroidery (AI-generated)">
+<figcaption>Illustration of the crane embroidery (AI-generated)</figcaption>
+</figure>
 
 A symbol of **"long life, marital harmony and good fortune,"** also known through the saying **"a crane lives a thousand years."**
 
@@ -110,11 +145,21 @@ Regularly repeated **geometric patterns** give **a modern, refined impression** 
 
 ### 9. Seigaiha (Blue Ocean Waves)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-seigaiha-800.webp" srcset="/images/posts/pattern-seigaiha-480.webp 480w, /images/posts/pattern-seigaiha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the seigaiha (blue ocean waves) embroidery (AI-generated)">
+<figcaption>Illustration of the seigaiha (blue ocean waves) embroidery (AI-generated)</figcaption>
+</figure>
+
 A pattern that turns the waves of the open sea into **overlapping fan-shaped arcs**. Because gentle waves **spread without end**, it is said to hold the wish for **"happiness for all time and a peaceful life."**
 
 The name comes from the gagaku court dance *Seigaiha*, whose **dancers wore costumes with this pattern**. *The Tale of Genji* also has a scene in which Hikaru Genji performs this dance.
 
 ### 10. Shippo (Seven Treasures)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-shippo-800.webp" srcset="/images/posts/pattern-shippo-480.webp 480w, /images/posts/pattern-shippo-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the shippo (seven treasures) embroidery (AI-generated)">
+<figcaption>Illustration of the shippo (seven treasures) embroidery (AI-generated)</figcaption>
+</figure>
 
 A pattern made of **circles of the same size overlapping by a quarter each**. A star seems to shine at the center and the overlaps look like petals. Because **circles (a homophone of "en," meaning bonds and harmony) connect forever**, it is said to mean **"harmony, balance, good connections and many descendants."**
 
@@ -122,11 +167,21 @@ The name is said to come from the **seven treasures** valued in Buddhism (gold, 
 
 ### 11. Kikko (Tortoise Shell)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-kikko-800.webp" srcset="/images/posts/pattern-kikko-480.webp 480w, /images/posts/pattern-kikko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the kikko (tortoise shell) pattern (AI-generated)">
+<figcaption>Illustration of the kikko (tortoise shell) pattern (AI-generated)</figcaption>
+</figure>
+
 A pattern of linked **hexagons shaped like a turtle's shell**. Because the turtle symbolizes long life, it is considered a pattern wishing for **"eternal youth and long life, prosperity and stability."** There are many variations, such as "kokikko" with doubled hexagons and "kikko-hanabishi" with flowers inside.
 
 It came from China and is so old that **it can be seen in the treasures of Shōsōin from the Nara period**; it is also said to have been used on aristocrats' clothing and family crests in the Heian period.
 
 ### 12. Asanoha (Hemp Leaf)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-asanoha-800.webp" srcset="/images/posts/pattern-asanoha-480.webp 480w, /images/posts/pattern-asanoha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the asanoha (hemp leaf) embroidery (AI-generated)">
+<figcaption>Illustration of the asanoha (hemp leaf) embroidery (AI-generated)</figcaption>
+</figure>
 
 A pattern that **turns the hemp leaf into a radiating design**. Because **hemp grows fast, straight and strong**, it has often been used on **babies' clothing and children's kimono** as **a wish for healthy growth**.
 
@@ -134,17 +189,32 @@ It is also known as the pattern of the kimono worn by Nezuko Kamado in the anime
 
 ### 13. Ichimatsu (Checkerboard)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-ichimatsu-800.webp" srcset="/images/posts/pattern-ichimatsu-480.webp 480w, /images/posts/pattern-ichimatsu-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the ichimatsu (checkerboard) pattern (AI-generated)">
+<figcaption>Illustration of the ichimatsu (checkerboard) pattern (AI-generated)</figcaption>
+</figure>
+
 A pattern of **two colors of squares arranged alternately**. Because it **continues without a break**, it is said to mean **"prosperity, many descendants and business expansion."**
 
 The name is said to come from the Edo-period kabuki actor Sanogawa Ichimatsu, who became popular wearing hakama with this design.
 
 ### 14. Uroko (Scales)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-uroko-800.webp" srcset="/images/posts/pattern-uroko-480.webp 480w, /images/posts/pattern-uroko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the uroko (scales) pattern (AI-generated)">
+<figcaption>Illustration of the uroko (scales) pattern (AI-generated)</figcaption>
+</figure>
+
 A pattern of **linked equilateral triangles** that suggests **fish or snake scales**. Because snakes shed their skin repeatedly, it is regarded as a symbol of **"rebirth and protection from evil,"** and it was also used on samurai armor and noh costumes.
 
 With its meaning of **"shedding the old self and being born anew,"** it is **a fitting pattern for welcoming the new year**. It is **a classic for the nagajuban (under-kimono)**, and some enjoy it as **a "hidden protection"** tucked out of sight.
 
 ### 15. Yagasuri (Arrow Feathers)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-yagasuri-800.webp" srcset="/images/posts/pattern-yagasuri-480.webp 480w, /images/posts/pattern-yagasuri-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the yagasuri (arrow feathers) pattern (AI-generated)">
+<figcaption>Illustration of the yagasuri (arrow feathers) pattern (AI-generated)</figcaption>
+</figure>
 
 A pattern of **linked arrow feathers**. The **hamaya (evil-breaking arrow)** given at hatsumode is said to drive away evil and misfortune, and because **"an arrow that has been shot never returns,"** arrow-feather designs are said to have been used in the Edo period on **bridal kimono and accessories** with the meaning **"may she never come back (to her parents' home)."**
 
@@ -153,6 +223,11 @@ A pattern of **linked arrow feathers**. The **hamaya (evil-breaking arrow)** giv
 ## <span id="objects"></span>Object patterns: folding fan and takara-zukushi
 
 ### Folding Fan (Ōgi)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-ougi-800.webp" srcset="/images/posts/pattern-ougi-480.webp 480w, /images/posts/pattern-ougi-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="Illustration of the folding fan pattern (AI-generated)">
+<figcaption>Illustration of the folding fan pattern (AI-generated)</figcaption>
+</figure>
 
 As the word **suehirogari (widening toward the end)** suggests, it is an auspicious pattern showing that **fortune opens up as it spreads**. It is often **combined with other lucky motifs such as pine**, and **fan-shaped designs scattered across the fabric** often appear on furisode.
 

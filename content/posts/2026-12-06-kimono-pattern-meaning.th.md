@@ -56,11 +56,21 @@ draft: false
 
 ### 1. โชจิกุไบ (สน ไผ่ และบ๊วย)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-shochikubai-800.webp" srcset="/images/posts/pattern-shochikubai-480.webp 480w, /images/posts/pattern-shochikubai-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายปักโชจิกุไบ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายปักโชจิกุไบ (สร้างด้วย AI)</figcaption>
+</figure>
+
 หมายถึง **"อายุยืน ความอดทน และกำเนิดของชีวิต"** เป็นลายยอดนิยมในงานมงคล ผสมผสานสนที่เขียวตลอดแม้ในหนาว ไผ่ที่เติบโตตรง และบ๊วยที่ออกดอกในความหนาว กล่าวกันว่ามีที่มาจากแนวคิดของจีนเรื่อง **"สามสหายแห่งฤดูหนาว"** คุ้นตากันดีในเครื่องประดับปีใหม่และอาหารมงคล
 
 **ถ้าดูเฉพาะต้นสน** เพราะเป็นไม้เขียวชอุ่มตลอดปี จึงเป็น **สัญลักษณ์ของอายุยืน** นอกจากนี้ยังมีคำอธิบายว่า **ใบสนสองใบแม้ร่วงลงก็ยังติดกันที่โคน ไม่แยกจากกัน** จึงสื่อถึง **ความกลมเกลียวของคู่สามีภรรยา**
 
 ### 2. ซากุระ
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-sakura-800.webp" srcset="/images/posts/pattern-sakura-480.webp 480w, /images/posts/pattern-sakura-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายซากุระ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายซากุระ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายที่มีความหมายว่า **"ความเจริญรุ่งเรือง ความอุดมสมบูรณ์ และการเริ่มต้นใหม่"** เพราะออกดอกในฤดูใบไม้ผลิ จึงถือว่า **เป็นมงคลต่อการเริ่มต้นสิ่งต่าง ๆ** มีหลากหลายรูปแบบ ทั้งกลีบดอกที่ร่วงโปรยทีละกลีบและซากุระที่บานเต็มที่ เป็นที่นิยมทุกวัย
 
@@ -71,17 +81,37 @@ draft: false
 
 ### 3. สึบากิ (คาเมลเลีย)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsubaki-800.webp" srcset="/images/posts/pattern-tsubaki-480.webp 480w, /images/posts/pattern-tsubaki-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายสึบากิ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายสึบากิ (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่มีความหมายว่า **"ความสูงส่งและความศักดิ์สิทธิ์"** เพราะ **ไม่ผลัดใบแม้ในฤดูหนาว** จึงเล่าสืบกันมาแต่โบราณว่าเป็น **ต้นไม้ศักดิ์สิทธิ์ที่มีพลังปัดเป่าสิ่งชั่วร้าย** เหมาะกับกิโมโนฤดูหนาว และเข้ากับการแต่งกายช่วงปีใหม่เป็นอย่างดี
 
 ### 4. ทาจิบานะ (ส้มชนิดหนึ่ง)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tachibana-800.webp" srcset="/images/posts/pattern-tachibana-480.webp 480w, /images/posts/pattern-tachibana-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายทาจิบานะ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายทาจิบานะ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายที่สื่อถึง **"อายุยืนและลูกหลานเจริญ"** กล่าวกันว่า **ใบหมายถึงอายุยืน ผลหมายถึงลูกหลานเจริญรุ่งเรือง** และถูกใช้บ่อยกับโทเมโซเดะและชุดแต่งงาน
 
 ### 5. โบตั๋น
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-botan-800.webp" srcset="/images/posts/pattern-botan-480.webp 480w, /images/posts/pattern-botan-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายโบตั๋น (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายโบตั๋น (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่สื่อถึง **"ความมั่งคั่งสูงศักดิ์และความงาม"** เรียกกันว่า "ราชาแห่งดอกไม้" และมักปรากฏบน **ฟุริโซเดะและชุดแต่งงานที่งดงามหรูหรา**
 
 ### 6. คาระคุสะ (ลายเถาวัลย์)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-karakusa-800.webp" srcset="/images/posts/pattern-karakusa-480.webp 480w, /images/posts/pattern-karakusa-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายคาระคุสะ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายคาระคุสะ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายมงคลที่มีความหมายว่า **"ลูกหลานเจริญและอายุยืน"** ภาพเถาวัลย์ที่ทอดยาวไม่ขาดตอน ถูกมองว่าสื่อถึง **พลังชีวิตและความเจริญรุ่งเรืองที่ดำเนินต่อไป**
 
@@ -93,6 +123,11 @@ draft: false
 ## <span id="animals"></span>ลายสัตว์：นกกระเรียนและเต่า
 
 ### 7. นกกระเรียน (สึรุ)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-tsurukame-800.webp" srcset="/images/posts/pattern-tsurukame-480.webp 480w, /images/posts/pattern-tsurukame-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายปักนกกระเรียน (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายปักนกกระเรียน (สร้างด้วย AI)</figcaption>
+</figure>
 
 สัญลักษณ์ของ **"อายุยืน ความกลมเกลียวของคู่สมรส และเรื่องมงคล"** เป็นที่รู้จักผ่านคำกล่าวที่ว่า **"นกกระเรียนอายุพันปี"**
 
@@ -110,11 +145,21 @@ draft: false
 
 ### 9. ไซกาอิฮะ (คลื่นทะเลสีคราม)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-seigaiha-800.webp" srcset="/images/posts/pattern-seigaiha-480.webp 480w, /images/posts/pattern-seigaiha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายปักไซกาอิฮะ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายปักไซกาอิฮะ (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่นำคลื่นในทะเลกว้างมา **ซ้อนกันเป็นรูปพัด** กล่าวกันว่าคลื่นที่สงบ **แผ่ขยายไปไม่สิ้นสุด** จึงมีความปรารถนาว่า **"ขอให้มีความสุขตลอดไปและใช้ชีวิตอย่างสงบ"**
 
 ชื่อมีที่มาจากบทเพลงเต้นรำคางาคุ "ไซกาอิฮะ" โดย **นักเต้นสวมเครื่องแต่งกายลายนี้** ในนิยาย *เก็นจิโมโนงาตาริ* ก็มีฉากที่ฮิคารุ เก็นจิ แสดงการเต้นรำนี้ด้วย
 
 ### 10. ชิปโป (สมบัติเจ็ดประการ)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-shippo-800.webp" srcset="/images/posts/pattern-shippo-480.webp 480w, /images/posts/pattern-shippo-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายปักชิปโป (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายปักชิปโป (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายที่เกิดจาก **วงกลมขนาดเท่ากันซ้อนทับกันทีละหนึ่งในสี่** ตรงกลางดูเหมือนดวงดาวเปล่งแสง และส่วนที่ซ้อนกันดูเหมือนกลีบดอกไม้ เพราะ **วงกลม (ซึ่งพ้องเสียงกับคำว่า "เอ็น" ที่แปลว่าสายสัมพันธ์และความกลมเกลียว) เชื่อมต่อกันชั่วนิรันดร์** กล่าวกันว่ามีความหมายว่า **"ความกลมเกลียว ความสมดุล สายสัมพันธ์ที่ดี และลูกหลานเจริญ"**
 
@@ -122,11 +167,21 @@ draft: false
 
 ### 11. คิกโค (กระดองเต่า)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-kikko-800.webp" srcset="/images/posts/pattern-kikko-480.webp 480w, /images/posts/pattern-kikko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายคิกโค (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายคิกโค (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่เรียง **รูปหกเหลี่ยมคล้ายกระดองเต่า** ต่อเนื่องกัน เพราะเต่าเป็นสัญลักษณ์ของอายุยืน จึงถือเป็นลายที่ปรารถนา **"ความเยาว์วัยและอายุยืน ความเจริญรุ่งเรือง และความมั่นคง"** มีรูปแบบหลากหลาย เช่น "โกะคิกโค" ที่หกเหลี่ยมซ้อนสองชั้น และ "คิกโคฮานาบิชิ" ที่มีดอกไม้อยู่ตรงกลาง
 
 เป็นลายที่ส่งผ่านมาจากจีน มีประวัติยาวนานจนถึงขั้น **พบในสมบัติของโชโซอินสมัยนาระ** และกล่าวกันว่าถูกใช้กับเครื่องแต่งกายและตราประจำตระกูลของขุนนางสมัยเฮอัน
 
 ### 12. อาซาโนฮะ (ใบกัญชง)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-asanoha-800.webp" srcset="/images/posts/pattern-asanoha-480.webp 480w, /images/posts/pattern-asanoha-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายปักอาซาโนฮะ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายปักอาซาโนฮะ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายที่ **ออกแบบใบกัญชงให้เป็นรูปแผ่รัศมี** เพราะ **กัญชงโตเร็ว ตรง และแข็งแรง** จึงมักใช้กับ **ชุดทารกและกิโมโนเด็ก** เพื่อฝาก **ความปรารถนาให้เติบโตอย่างแข็งแรง**
 
@@ -134,17 +189,32 @@ draft: false
 
 ### 13. อิจิมัตสึ (ลายตารางหมากรุก)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-ichimatsu-800.webp" srcset="/images/posts/pattern-ichimatsu-480.webp 480w, /images/posts/pattern-ichimatsu-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายอิจิมัตสึ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายอิจิมัตสึ (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่ **เรียงสี่เหลี่ยมจัตุรัสสองสีสลับกัน** เพราะ **ต่อเนื่องไม่ขาดสาย** กล่าวกันว่ามีความหมายว่า **"ความเจริญรุ่งเรือง ลูกหลานเจริญ และการขยายกิจการ"**
 
 เล่ากันว่าชื่อมาจากนักแสดงคาบูกิสมัยเอโดะ ซาโนงาวะ อิจิมัตสึ ที่ได้รับความนิยมจากการสวมฮากามะลายนี้
 
 ### 14. อุโรโกะ (เกล็ด)
 
+<figure class="photo sm">
+<img src="/images/posts/pattern-uroko-800.webp" srcset="/images/posts/pattern-uroko-480.webp 480w, /images/posts/pattern-uroko-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายอุโรโกะ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายอุโรโกะ (สร้างด้วย AI)</figcaption>
+</figure>
+
 ลายที่ **เรียงสามเหลี่ยมด้านเท่าต่อกัน** เปรียบเหมือน **เกล็ดปลาหรืองู** งูลอกคราบซ้ำแล้วซ้ำเล่า จึงถือเป็นสัญลักษณ์ของ **"การเกิดใหม่และการปัดเป่าสิ่งชั่วร้าย"** และถูกใช้กับเกราะของซามูไรและเครื่องแต่งกายละครโนด้วย
 
 ด้วยความหมายว่า **"ทิ้งตัวตนเก่าแล้วเกิดใหม่"** จึงถือเป็น **ลายที่เหมาะกับการต้อนรับปีใหม่** เป็น **ลายคลาสสิกของนางาจุบัน (ชุดชั้นในกิโมโน)** และบางคนก็สนุกกับมันในฐานะ **"เครื่องปกป้องที่ซ่อนอยู่"** ในที่มองไม่เห็น
 
 ### 15. ยางาซูริ (ขนนกลูกธนู)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-yagasuri-800.webp" srcset="/images/posts/pattern-yagasuri-480.webp 480w, /images/posts/pattern-yagasuri-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายยางาซูริ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายยางาซูริ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ลายที่ **เรียงขนนกลูกธนู** ต่อกัน **ฮามายะ (ลูกธนูปัดเป่าสิ่งชั่วร้าย)** ที่ขอรับในวันฮัตสึโมเดะ กล่าวกันว่าปัดเป่าสิ่งชั่วร้ายและภัยพิบัติ และเพราะ **"ลูกธนูที่ยิงไปแล้วไม่หวนกลับ"** ในสมัยเอโดะจึงกล่าวกันว่ามีการใช้ลายขนนกลูกธนูกับ **กิโมโนและของใช้ชิ้นเล็กในสินสอดของเจ้าสาว** ด้วยความหมายว่า **"ขออย่าได้กลับ (บ้านพ่อแม่)"**
 
@@ -153,6 +223,11 @@ draft: false
 ## <span id="objects"></span>ลายสิ่งของ：พัดและทาการะซึคุชิ
 
 ### พัด (โอกิ)
+
+<figure class="photo sm">
+<img src="/images/posts/pattern-ougi-800.webp" srcset="/images/posts/pattern-ougi-480.webp 480w, /images/posts/pattern-ougi-800.webp 800w" sizes="(min-width: 768px) 200px, 60vw" width="800" height="597" loading="lazy" decoding="async" alt="ภาพประกอบลายพัดพับ (สร้างด้วย AI)">
+<figcaption>ภาพประกอบลายพัดพับ (สร้างด้วย AI)</figcaption>
+</figure>
 
 ดังคำว่า **ซุเอะฮิโรงาริ (บานปลายขยายกว้าง)** เป็นลายมงคลที่แสดงว่า **ยิ่งแผ่ขยายโชคก็ยิ่งเปิดกว้าง** มักวาดร่วมกับ **ลายมงคลอื่น เช่น สน** และ **ลายที่โปรยหน้าพัด** อันงดงามก็ปรากฏบนฟุริโซเดะบ่อยครั้ง
 
