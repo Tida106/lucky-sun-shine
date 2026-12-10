@@ -591,28 +591,28 @@ export default function EnHomePage() {
       {/* Seasonal Feature */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
         <Link prefetch={false}
-          href="/en/blog/summer-stones/"
-          className="group block rounded-2xl overflow-hidden border border-sky-200 bg-gradient-to-br from-sky-50 via-cyan-50 to-amber-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+          href="/en/blog/winter-stones/"
+          className="group block rounded-2xl overflow-hidden border border-indigo-200 bg-gradient-to-br from-indigo-50 via-sky-50 to-white shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
         >
           <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
             <div className="flex items-center justify-center">
               <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
-                ☀️
+                ❄️
               </div>
             </div>
             <div>
-              <p className="inline-flex items-center gap-2 text-sky-700 text-xs font-bold tracking-widest">
-                <Sparkles className="w-4 h-4 text-sky-600" />
+              <p className="inline-flex items-center gap-2 text-indigo-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-indigo-600" />
                 <span>SEASONAL</span>
               </p>
-              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
-                Perfect Crystals for Summer
+              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-indigo-700 transition-colors">
+                Perfect Crystals for Winter
               </h3>
               <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
-                Strong sunlight, summer fatigue, and crowded exhaustion. These cool and refreshing stones will gently balance your energy during the hot season.
+                Crisp air, quiet nights, and New Year wishes. These serene, clear-toned stones gently keep you company through the winter season.
               </p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-sky-700 group-hover:underline">
-                Read Summer Feature
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-indigo-700 group-hover:underline">
+                Read Winter Feature
                 <span aria-hidden="true">→</span>
               </span>
             </div>
