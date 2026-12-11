@@ -40,6 +40,11 @@ draft: false
 
 湯船に数個、丸ごと、または半分に切って浮かべるだけで、お風呂の時間がちょっと特別になります。肌の弱い方は、様子を見ながら楽しんでください。
 
+<figure class="photo">
+<img src="/images/posts/yuzu-fruit-1200.webp" srcset="/images/posts/yuzu-fruit-640.webp 640w, /images/posts/yuzu-fruit-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1200" loading="lazy" decoding="async" alt="ゆず湯に使われる、黄色く色づいたゆずの実">
+<figcaption>冬至のお風呂に浮かべるゆず。つやのある黄色い実から、さわやかな香りが広がります。 写真：Jpatokal／Andrew c／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ### かぼちゃ｜「ん」のつく食べ物で運を盛る
 
 かぼちゃは漢字で「南瓜（なんきん）」と書き、「ん」がつきます。「ん」のつく食べ物を食べると運が盛り上がる、という「**運盛り**」の考え方です。
@@ -50,7 +55,17 @@ draft: false
 
 もうひとつの定番が、小豆（あずき）を使った料理です。小豆の赤い色には邪気を払う力があると、昔から言われてきました。冬至の小豆粥は、中国から伝わった習わしとされています。
 
+<figure class="photo">
+<img src="/images/posts/azuki-beans-bowl-1200.webp" srcset="/images/posts/azuki-beans-bowl-640.webp 640w, /images/posts/azuki-beans-bowl-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1111" loading="lazy" decoding="async" alt="冬至の小豆粥に使われる小豆">
+<figcaption>お椀に盛られた小豆。つやのある赤茶色の粒に、細い白い筋が見えます。 写真：JoeJohnson2／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener" target="_blank">CC BY 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 かぼちゃと小豆を一緒に煮た「**いとこ煮**」を食べる地域もあります。運盛りと魔除けの両方を、ひと皿で楽しめる料理です。
+
+<figure class="photo">
+<img src="/images/posts/itokoni-kabocha-azuki-1200.webp" srcset="/images/posts/itokoni-kabocha-azuki-640.webp 640w, /images/posts/itokoni-kabocha-azuki-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="かぼちゃと小豆を煮たいとこ煮">
+<figcaption>かぼちゃと小豆を一緒に煮た「いとこ煮」。オレンジ色のかぼちゃと赤茶色の小豆が、器の中で彩りよく重なっています。 写真：円周率３パーセント／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## 台湾・中国の冬至｜家族でそろって湯圓を食べる
 
@@ -60,11 +75,21 @@ draft: false
 
 客家（ハッカ）の人たちの間では、干しエビや豚肉を入れた、しょっぱい湯圓のスープを食べる地域もあります。
 
+<figure class="photo">
+<img src="/images/posts/tangyuan-purple-white-1200.webp" srcset="/images/posts/tangyuan-purple-white-640.webp 640w, /images/posts/tangyuan-purple-white-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="白や紫色の湯圓が入ったお椀">
+<figcaption>つるりとした白や紫色の湯圓が、湯の中でころころと重なっています。 写真：GeorgeTan4（Flickr）、トリミング：Sebastian Wallroth／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ## 韓国の冬至｜小豆粥（パッチュク）で邪気払い
 
 お隣の韓国でも、冬至に**小豆粥（パッチュク）**を食べて邪気を払う習わしがあります。小豆の赤い色が悪いものを遠ざけると考えられてきた点は、日本とそっくりです。
 
 中国には、冬至に亡くなった人が疫病をまく鬼になり、生前に苦手だった小豆で追い払った、という言い伝えがあります。この話が東アジアに広まったと言われますが、日本への伝わり方には諸説あります。
+
+<figure class="photo">
+<img src="/images/posts/patjuk-red-bean-porridge-1200.webp" srcset="/images/posts/patjuk-red-bean-porridge-640.webp 640w, /images/posts/patjuk-red-bean-porridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="974" loading="lazy" decoding="async" alt="韓国の小豆粥（パッチュク）">
+<figcaption>白い器に入った、とろりとした小豆粥。中には白いお餅のような団子が浮かんでいます。 写真：wizdata／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## ヨーロッパの冬至｜太陽の光を迎える古代の石の建物
 
