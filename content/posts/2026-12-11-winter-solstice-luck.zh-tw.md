@@ -51,6 +51,11 @@ draft: false
 
 此外，紅蘿蔔（にんじん）、蓮藕（れんこん）、銀杏（ぎんなん）、金柑（きんかん）等，名稱中有兩個「ん」的食物，在某些地區也被當作運盛的吉祥食物。南瓜在夏秋收成後可以長期保存，也是蔬菜稀少的冬天的好幫手，因此被稱為「冬至南瓜」而受到喜愛。
 
+<figure class="photo">
+<img src="/images/posts/kabocha-cut-green-1200.webp" srcset="/images/posts/kabocha-cut-green-640.webp 640w, /images/posts/kabocha-cut-green-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="切開的南瓜">
+<figcaption>切開的南瓜。深綠色的外皮裡面，是鮮黃到橘色的果肉。 照片：So Leblanc／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已調整大小）</figcaption>
+</figure>
+
 ### 紅豆粥・表兄弟煮｜用紅色驅除邪氣
 
 另一項經典是使用紅豆的料理。紅豆的紅色自古被認為具有驅邪的力量，冬至吃紅豆粥的習俗，據說是從中國傳來的。
@@ -96,6 +101,11 @@ draft: false
 歐洲至今仍保留著配合冬至太陽而建造的古代遺跡。
 
 愛爾蘭的**紐格蘭奇（Newgrange）**是一座約5,200年前建造的石造墳墓，據說比吉薩金字塔和巨石陣都還要古老。冬至清晨，陽光從入口上方的小窗進入，穿過長長的通道，照亮深處的房間，時間大約只有17分鐘。每年入場參觀的名額都要透過抽籤決定。
+
+<figure class="photo">
+<img src="/images/posts/newgrange-entrance-1024.webp" srcset="/images/posts/newgrange-entrance-640.webp 640w, /images/posts/newgrange-entrance-1024.webp 1024w" sizes="(min-width: 768px) 720px, 100vw" width="1024" height="768" loading="lazy" decoding="async" alt="紐格蘭奇的入口">
+<figcaption>紐格蘭奇的正面。冬至清晨的陽光，會從入口上方的小開口（光箱）照進深處的房間。前方放著一塊刻有螺旋紋樣的大石頭。 照片：Graham Hogg／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已移除人物並調整大小）</figcaption>
+</figure>
 
 英國的**巨石陣（Stonehenge）**也被認為與冬至日落的方向對齊，每年這個時節都有許多人聚集。
 

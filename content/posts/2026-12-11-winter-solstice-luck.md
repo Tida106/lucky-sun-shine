@@ -51,6 +51,11 @@ draft: false
 
 ほかにも、にんじん（人参）、れんこん（蓮根）、ぎんなん（銀杏）、きんかん（金柑）など、「ん」が二つ入る食べ物を「運盛り」の縁起物として食べる地域もあります。かぼちゃは夏から秋に収穫して長く保存でき、野菜の少ない冬を支える食べ物でもあったので、「冬至かぼちゃ」として親しまれてきたとされています。
 
+<figure class="photo">
+<img src="/images/posts/kabocha-cut-green-1200.webp" srcset="/images/posts/kabocha-cut-green-640.webp 640w, /images/posts/kabocha-cut-green-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="切り分けたかぼちゃ">
+<figcaption>切り分けたかぼちゃ。濃い緑色の皮の内側に、鮮やかな黄色からオレンジ色の果肉が詰まっています。 写真：So Leblanc／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ### 小豆粥・いとこ煮｜赤い色で邪気を払う
 
 もうひとつの定番が、小豆（あずき）を使った料理です。小豆の赤い色には邪気を払う力があると、昔から言われてきました。冬至の小豆粥は、中国から伝わった習わしとされています。
@@ -96,6 +101,11 @@ draft: false
 ヨーロッパでは、冬至の太陽に合わせて作られた古代の遺跡が、今も残っています。
 
 アイルランドの**ニューグレンジ**は、約5,200年前に作られた石の墓で、ピラミッドやストーンヘンジよりも古いとされています。冬至の日の出の光が、入口の上にある小さな窓から、長い通路を通って、奥の部屋を照らすように作られています。光が差し込むのは、ほんの17分ほど。毎年、見学の席は抽選で決まります。
+
+<figure class="photo">
+<img src="/images/posts/newgrange-entrance-1024.webp" srcset="/images/posts/newgrange-entrance-640.webp 640w, /images/posts/newgrange-entrance-1024.webp 1024w" sizes="(min-width: 768px) 720px, 100vw" width="1024" height="768" loading="lazy" decoding="async" alt="ニューグレンジの入口">
+<figcaption>ニューグレンジの正面。入口の上にある小さな開口（ルーフボックス）から、冬至の朝の光が奥の部屋へ差し込みます。手前には、渦巻き模様が刻まれた大きな石が置かれています。 写真：Graham Hogg／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（人物を消す加工・サイズ変更あり）</figcaption>
+</figure>
 
 イギリスの**ストーンヘンジ**も、冬至の日没に合わせた配置になっているとされ、毎年、この時期に多くの人が集まります。
 

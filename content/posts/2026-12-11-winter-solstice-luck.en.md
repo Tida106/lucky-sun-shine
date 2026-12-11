@@ -50,6 +50,11 @@ Kabocha is written 南瓜 and also read *nankin*, which contains the sound "n." 
 
 Other "n" foods include carrot (*ninjin*), lotus root (*renkon*), ginkgo nuts (*ginnan*) and kumquat (*kinkan*). Kabocha can be stored for a long time after its autumn harvest, so it was a valuable winter vegetable, and it came to be known as "solstice kabocha."
 
+<figure class="photo">
+<img src="/images/posts/kabocha-cut-green-1200.webp" srcset="/images/posts/kabocha-cut-green-640.webp 640w, /images/posts/kabocha-cut-green-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="A cut kabocha squash">
+<figcaption>A cut kabocha squash. Inside the deep green skin, the flesh ranges from bright yellow to orange. Photo: So Leblanc / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
+</figure>
+
 ### Red bean porridge: the power of red
 
 Another classic is anything made with **azuki (red beans)**. The red color has long been said to ward off evil, and the custom of eating red bean porridge on the solstice is believed to have come from China.
@@ -95,6 +100,11 @@ A Chinese folk tale tells of a troublemaker who died on the solstice and became 
 In Europe, some prehistoric monuments were built to line up with the solstice sun.
 
 **Newgrange** in Ireland is a stone tomb about 5,200 years old, said to predate both the pyramids of Giza and Stonehenge. On the winter solstice morning, sunlight enters through a small opening above the entrance, travels down a long passage and lights the inner chamber for about 17 minutes. Each year, visitors are chosen by lottery to be inside.
+
+<figure class="photo">
+<img src="/images/posts/newgrange-entrance-1024.webp" srcset="/images/posts/newgrange-entrance-640.webp 640w, /images/posts/newgrange-entrance-1024.webp 1024w" sizes="(min-width: 768px) 720px, 100vw" width="1024" height="768" loading="lazy" decoding="async" alt="The entrance of Newgrange">
+<figcaption>The front of Newgrange. Through the small opening above the entrance (the roof-box), the winter solstice morning light enters the inner chamber. In front lies a large stone carved with spiral patterns. Photo: Graham Hogg / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (person removed, resized)</figcaption>
+</figure>
 
 **Stonehenge** in England is also considered to align with the winter solstice sunset, and crowds gather there every year.
 
