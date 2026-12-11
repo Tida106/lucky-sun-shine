@@ -99,7 +99,25 @@ draft: false
 
 英國的**巨石陣（Stonehenge）**也被認為與冬至日落的方向對齊，每年這個時節都有許多人聚集。
 
+<figure class="photo">
+<img src="/images/posts/stonehenge-solstice-crowd-1200.webp" srcset="/images/posts/stonehenge-solstice-crowd-640.webp 640w, /images/posts/stonehenge-solstice-crowd-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="冬至聚集在巨石陣的人們">
+<figcaption>2018年12月22日，冬至這天聚集在巨石陣的人們。戴著帽子、圍著圍巾的人們，在巨大的石頭前等待日落時分。 照片：Moonraker／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已調整大小）</figcaption>
+</figure>
+
 此外，北歐與日耳曼民族的冬至祭典「**尤爾節（Yule）**」，據說與後來聖誕節的習俗有關。點亮蠟燭與燈火，或許也是在表達「光啊，請回來」的心情。
+
+## 墨西哥的冬至｜奇琴伊察的太陽金字塔
+
+在墨西哥猶加敦半島的馬雅遺跡**奇琴伊察**，矗立著一座名為「城堡（El Castillo）」，也就是庫庫爾坎金字塔的大型階梯金字塔。庫庫爾坎是馬雅人信仰的羽蛇神。
+
+這座金字塔最有名的時刻不是冬至，而是**春分與秋分**的傍晚。太陽西下時，階梯邊緣會出現一連串三角形的光影，看起來就像一條蛇沿著階梯緩緩爬下。
+
+另一方面，也有研究指出，穿過金字塔角落的連線，朝向夏至的日出與**冬至的日落**方向。四面的階梯各有91階，加上頂端平台據說剛好是365。馬雅人似乎也把太陽的運行，結合在曆法與建築之中。
+
+<figure class="photo">
+<img src="/images/posts/chichen-itza-el-castillo-1200.webp" srcset="/images/posts/chichen-itza-el-castillo-640.webp 640w, /images/posts/chichen-itza-el-castillo-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="638" loading="lazy" decoding="async" alt="藍天下的奇琴伊察「城堡」金字塔">
+<figcaption>墨西哥奇琴伊察的「城堡」（庫庫爾坎金字塔）。四面都有階梯，頂端有一座小神殿。 照片：Daniel Schwen／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已調整大小）</figcaption>
+</figure>
 
 ## 伊朗的冬至｜徹夜長談的「亞爾達之夜」
 
@@ -111,6 +129,11 @@ draft: false
 - 翻開14世紀詩人哈菲茲的詩集，心中默想願望後讀一首詩，把詩句當作占卜來解讀
 
 石榴被視為生命與重生的象徵，也有「吃西瓜就能耐得住冬天的寒冷」的說法。這裡也出現了「紅色的食物」，與紅豆、紅色湯圓不謀而合，非常有趣。
+
+<figure class="photo">
+<img src="/images/posts/pomegranate-and-juice-1200.webp" srcset="/images/posts/pomegranate-and-juice-640.webp 640w, /images/posts/pomegranate-and-juice-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="石榴果實與石榴汁">
+<figcaption>切開的石榴與紅色的籽，以及一杯石榴汁。紅色的石榴是伊朗冬至「亞爾達之夜」不可或缺的水果。 照片：Augustus Binu／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已調整大小）</figcaption>
+</figure>
 
 ## 世界各地冬至的共通點
 

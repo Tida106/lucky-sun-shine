@@ -99,7 +99,25 @@ draft: false
 
 イギリスの**ストーンヘンジ**も、冬至の日没に合わせた配置になっているとされ、毎年、この時期に多くの人が集まります。
 
+<figure class="photo">
+<img src="/images/posts/stonehenge-solstice-crowd-1200.webp" srcset="/images/posts/stonehenge-solstice-crowd-640.webp 640w, /images/posts/stonehenge-solstice-crowd-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="冬至に集まった人々とストーンヘンジ">
+<figcaption>2018年12月22日、冬至の日にストーンヘンジに集まった人々。大きな石の前で、帽子やマフラーをつけた人たちが日の入りのころを待っています。 写真：Moonraker／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 また、北欧やゲルマンの人々の冬至のお祭り「**ユール**」は、のちのクリスマスの習慣と関わりがあると言われています。ろうそくや灯りをともすのも、「光よ、戻ってきて」と願う気持ちの表れかもしれません。
+
+## メキシコの冬至｜チチェン・イツァの太陽のピラミッド
+
+メキシコのユカタン半島にあるマヤ文明の遺跡、**チチェン・イツァ**には、「エル・カスティーヨ（ククルカンのピラミッド）」と呼ばれる大きな階段ピラミッドがあります。ククルカンは、マヤの人々が信仰した羽毛のある蛇の神です。
+
+このピラミッドがいちばん有名になるのは、冬至ではなく**春分と秋分**の夕方です。日が沈むころ、階段の縁に三角形の光と影が連なり、まるで蛇が階段をくだっていくように見えます。
+
+一方で、ピラミッドの角を通る線が、夏至の日の出と**冬至の日没**の方向を向いている、という指摘もあります。四つの面にある階段は各91段で、頂上の台と合わせると365になる、とも言われています。マヤの人々も、太陽の動きを暦と建物に重ねていたようです。
+
+<figure class="photo">
+<img src="/images/posts/chichen-itza-el-castillo-1200.webp" srcset="/images/posts/chichen-itza-el-castillo-640.webp 640w, /images/posts/chichen-itza-el-castillo-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="638" loading="lazy" decoding="async" alt="青空の下にそびえるチチェン・イツァのエル・カスティーヨ">
+<figcaption>メキシコ、チチェン・イツァのエル・カスティーヨ（ククルカンのピラミッド）。階段が4面にあり、頂上には小さな神殿が載っています。 写真：Daniel Schwen／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## イランの冬至｜夜通し語り明かす「ヤルダーの夜」
 
@@ -111,6 +129,11 @@ draft: false
 - 14世紀の詩人ハーフェズの詩集を開き、願いごとを心に浮かべて、ひとつの詩を読み、その言葉を占いのように読み解く
 
 ザクロは命や再生の象徴とされ、スイカを食べると冬の寒さに強くなる、という言い伝えもあります。ここにも「赤い食べ物」が登場するのが、小豆や赤い湯圓と重なって、とても面白いところです。
+
+<figure class="photo">
+<img src="/images/posts/pomegranate-and-juice-1200.webp" srcset="/images/posts/pomegranate-and-juice-640.webp 640w, /images/posts/pomegranate-and-juice-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="ザクロの実とザクロジュース">
+<figcaption>割ったザクロの赤い粒と、ザクロジュース。イランの冬至（ヤルダーの夜）に欠かせない赤い果物です。 写真：Augustus Binu／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ## 世界の冬至に共通していること
 

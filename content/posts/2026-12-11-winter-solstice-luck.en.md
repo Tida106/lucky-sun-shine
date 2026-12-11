@@ -98,7 +98,25 @@ In Europe, some prehistoric monuments were built to line up with the solstice su
 
 **Stonehenge** in England is also considered to align with the winter solstice sunset, and crowds gather there every year.
 
+<figure class="photo">
+<img src="/images/posts/stonehenge-solstice-crowd-1200.webp" srcset="/images/posts/stonehenge-solstice-crowd-640.webp 640w, /images/posts/stonehenge-solstice-crowd-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Crowds gathering at Stonehenge on the winter solstice">
+<figcaption>People gathered at Stonehenge on December 22, 2018. Dressed in hats and scarves, they wait among the great stones around sunset. Photo: Moonraker / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
+</figure>
+
 **Yule**, the midwinter festival of northern European peoples, is said to be connected with later Christmas customs. Lighting candles and lamps may be another way of saying, "Light, please come back."
+
+## Mexico: the sun pyramid of Chichén Itzá
+
+At **Chichén Itzá**, a Maya site on Mexico's Yucatán Peninsula, stands a great stepped pyramid called El Castillo, or the Pyramid of Kukulcán. Kukulcán is the feathered serpent god of the Maya.
+
+The pyramid is most famous not for the winter solstice but for the **spring and autumn equinoxes**. As the sun sets, triangles of light and shadow line up along the stairway and look like a serpent slowly sliding down the steps.
+
+Researchers also point out that lines through the pyramid's corners are oriented toward the summer solstice sunrise and the **winter solstice sunset**. Each of the four stairways has 91 steps, and together with the top platform they are said to add up to 365. The Maya, too, seem to have tied the movements of the sun to their calendar and their buildings.
+
+<figure class="photo">
+<img src="/images/posts/chichen-itza-el-castillo-1200.webp" srcset="/images/posts/chichen-itza-el-castillo-640.webp 640w, /images/posts/chichen-itza-el-castillo-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="638" loading="lazy" decoding="async" alt="El Castillo at Chichén Itzá under a blue sky">
+<figcaption>El Castillo (the Pyramid of Kukulcán) at Chichén Itzá, Mexico. Each of its four sides has a stairway, and a small temple sits on top. Photo: Daniel Schwen / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized)</figcaption>
+</figure>
 
 ## Iran: Yalda Night, staying up until the sun returns
 
@@ -110,6 +128,11 @@ In Iran, the solstice night is called **Shab-e Yalda**, when families and friend
 - People open a book by the 14th-century poet Hafez, make a wish, and read a verse as a kind of fortune.
 
 The pomegranate is a symbol of life and renewal, and there is a saying that eating watermelon makes you strong against the winter cold. Notice how red foods appear again, just like azuki beans and red tangyuan.
+
+<figure class="photo">
+<img src="/images/posts/pomegranate-and-juice-1200.webp" srcset="/images/posts/pomegranate-and-juice-640.webp 640w, /images/posts/pomegranate-and-juice-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="795" loading="lazy" decoding="async" alt="A pomegranate and a glass of pomegranate juice">
+<figcaption>A cut pomegranate with its red seeds, and a glass of pomegranate juice. The red fruit is essential to Iran's Yalda Night. Photo: Augustus Binu / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
+</figure>
 
 ## What the world's solstices have in common
 
