@@ -11,6 +11,8 @@ tags:
   - 年中行事
   - 世界の風習
 slug: winter-solstice-luck
+cover: "/images/posts/winter-solstice-luck.jpg"
+cardImage: "/images/cards/winter-solstice-luck-wide.webp"
 draft: false
 ---
 

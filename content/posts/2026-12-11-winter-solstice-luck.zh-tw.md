@@ -11,6 +11,8 @@ tags:
   - 年節習俗
   - 世界習俗
 slug: winter-solstice-luck
+cover: "/images/posts/winter-solstice-luck.jpg"
+cardImage: "/images/cards/winter-solstice-luck-wide.webp"
 draft: false
 ---
 

@@ -10,6 +10,8 @@ tags:
   - Red Bean
   - Seasonal Customs
   - World Traditions
+cover: "/images/posts/winter-solstice-luck.jpg"
+cardImage: "/images/cards/winter-solstice-luck-wide.webp"
 draft: false
 ---
 
