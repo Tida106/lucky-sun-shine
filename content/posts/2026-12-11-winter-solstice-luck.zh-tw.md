@@ -42,7 +42,7 @@ draft: false
 
 只要把幾顆柚子整顆或對半切開放進浴缸，泡澡時間就會變得有點特別。皮膚比較敏感的人，請邊觀察狀況邊享受。
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/yuzu-fruit-1200.webp" srcset="/images/posts/yuzu-fruit-640.webp 640w, /images/posts/yuzu-fruit-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1200" loading="lazy" decoding="async" alt="冬至泡澡用的黃色柚子">
 <figcaption>冬至浮在浴缸裡的柚子。帶著光澤的黃色果實，散發清爽的香氣。 照片：Jpatokal／Andrew c／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 3.0</a>（已調整大小）</figcaption>
 </figure>
@@ -62,7 +62,7 @@ draft: false
 
 另一項經典是使用紅豆的料理。紅豆的紅色自古被認為具有驅邪的力量，冬至吃紅豆粥的習俗，據說是從中國傳來的。
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/azuki-beans-bowl-1200.webp" srcset="/images/posts/azuki-beans-bowl-640.webp 640w, /images/posts/azuki-beans-bowl-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1111" loading="lazy" decoding="async" alt="冬至紅豆粥使用的紅豆">
 <figcaption>碗裡盛著的紅豆。帶有光澤的紅褐色顆粒上，可以看到細細的白色線條。 照片：JoeJohnson2／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 4.0</a>（已調整大小）</figcaption>
 </figure>
@@ -93,7 +93,7 @@ draft: false
 
 中國有個傳說：在冬至這天去世的人變成散播瘟疫的鬼，而生前怕紅豆，所以用紅豆來趕走他。這個故事據說傳遍東亞，但傳到日本的過程有各種說法。
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/patjuk-red-bean-porridge-1200.webp" srcset="/images/posts/patjuk-red-bean-porridge-640.webp 640w, /images/posts/patjuk-red-bean-porridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="974" loading="lazy" decoding="async" alt="韓國的紅豆粥（팥죽）">
 <figcaption>白色器皿中濃稠的紅豆粥，裡面浮著像白色年糕的圓子。 照片：wizdata／Wikimedia Commons，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant" rel="noopener" target="_blank">CC0 1.0</a>（已調整大小）</figcaption>
 </figure>

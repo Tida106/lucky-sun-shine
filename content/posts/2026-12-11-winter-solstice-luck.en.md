@@ -41,7 +41,7 @@ Floating yuzu citrus in the bath on the solstice is said to have spread through 
 
 Just drop a few whole or halved yuzu into the tub. If your skin is sensitive, enjoy it gently and see how you feel.
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/yuzu-fruit-1200.webp" srcset="/images/posts/yuzu-fruit-640.webp 640w, /images/posts/yuzu-fruit-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1200" loading="lazy" decoding="async" alt="A ripe yellow yuzu fruit used for the solstice bath">
 <figcaption>Yuzu, the citrus floated in the solstice bath. Its glossy yellow skin gives off a fresh, bright fragrance. Photo: Jpatokal / Andrew c / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a> (resized)</figcaption>
 </figure>
@@ -61,7 +61,7 @@ Other "n" foods include carrot (*ninjin*), lotus root (*renkon*), ginkgo nuts (*
 
 Another classic is anything made with **azuki (red beans)**. The red color has long been said to ward off evil, and the custom of eating red bean porridge on the solstice is believed to have come from China.
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/azuki-beans-bowl-1200.webp" srcset="/images/posts/azuki-beans-bowl-640.webp 640w, /images/posts/azuki-beans-bowl-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="1111" loading="lazy" decoding="async" alt="Azuki beans used for solstice red bean porridge">
 <figcaption>A bowl of azuki beans. Glossy reddish-brown beans, each with a thin white line. Photo: JoeJohnson2 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="noopener" target="_blank">CC BY 4.0</a> (resized)</figcaption>
 </figure>
@@ -92,7 +92,7 @@ In Korea, people eat **patjuk (red bean porridge)** on the solstice to ward off 
 
 A Chinese folk tale tells of a troublemaker who died on the solstice and became a plague-spreading spirit, but was afraid of red beans. The story is said to have spread across East Asia, though how it reached Japan is debated.
 
-<figure class="photo">
+<figure class="photo sm">
 <img src="/images/posts/patjuk-red-bean-porridge-1200.webp" srcset="/images/posts/patjuk-red-bean-porridge-640.webp 640w, /images/posts/patjuk-red-bean-porridge-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="974" loading="lazy" decoding="async" alt="Korean red bean porridge (patjuk)">
 <figcaption>A bowl of thick red bean porridge with soft white rice-cake dumplings floating in it. Photo: wizdata / Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener" target="_blank">CC0 1.0</a> (resized)</figcaption>
 </figure>
