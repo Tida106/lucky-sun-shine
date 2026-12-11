@@ -109,7 +109,7 @@ In Europe, some prehistoric monuments were built to line up with the solstice su
 
 At **Chichén Itzá**, a Maya site on Mexico's Yucatán Peninsula, stands a great stepped pyramid called El Castillo, or the Pyramid of Kukulcán. Kukulcán is the feathered serpent god of the Maya.
 
-The pyramid is most famous not for the winter solstice but for the **spring and autumn equinoxes**. As the sun sets, triangles of light and shadow line up along the stairway and look like a serpent slowly sliding down the steps.
+The pyramid is most famous not for the winter solstice but for the **spring and autumn equinoxes**. As the sun sets, triangles of light and shadow line up along the stairway and look like a serpent slowly sliding down the steps. Around the winter solstice, by contrast, the side of the stairway stays in shade and no serpent of light appears. According to Mexican researchers, the balustrade remains in shadow for about 52 days before and 52 days after the solstice.
 
 Researchers also point out that lines through the pyramid's corners are oriented toward the summer solstice sunrise and the **winter solstice sunset**. Each of the four stairways has 91 steps, and together with the top platform they are said to add up to 365. The Maya, too, seem to have tied the movements of the sun to their calendar and their buildings.
 
