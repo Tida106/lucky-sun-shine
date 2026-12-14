@@ -179,16 +179,16 @@ export default function SpotTop5({ locale }) {
           })}
         </ol>
         {groups.length > 0 && (
-          <div className={`grid gap-4 lg:gap-6 lg:items-start${groups.length > 1 ? ' lg:grid-cols-2' : ''}`}>
+          <div className="grid gap-4 lg:gap-6">
             {groups.map(({ gi, items }) => (
               <section key={gi} className={`rounded-3xl border-2 p-3 md:p-4 ${GROUP_STYLES[gi].box}`}>
                 <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
                   <h3 className={`rounded-full px-4 py-1 text-sm md:text-base font-extrabold text-white ${GROUP_STYLES[gi].chip}`}>{t.groupTitles[gi].title}</h3>
                   <p className="text-xs md:text-sm text-ink-700">{t.groupTitles[gi].sub}</p>
                 </div>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-4">
                   {items.map((h, hi, arr) => (
-                    <Link prefetch={false} key={h.slug} href={`${t.prefix}/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-2 bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)]' : ''}`}>
+                    <Link prefetch={false} key={h.slug} href={`${t.prefix}/blog/${h.slug}/`} className={`group flex flex-col overflow-hidden rounded-2xl border-[3px] bg-white ${h.box} shadow-sm hover:shadow-md transition-all duration-300${arr.length % 2 === 1 && hi === arr.length - 1 ? ' col-span-2 justify-self-center w-[calc(50%-0.375rem)] lg:col-span-1 lg:col-start-2 lg:w-auto lg:justify-self-stretch' : ''}`}>
                       <img
                         src={`/images/cards/${h.slug}-wide-${locale}.webp`}
                         alt={t.hubLabels[h.slug].replace(/^\S+\s/, '')}
