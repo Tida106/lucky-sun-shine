@@ -166,7 +166,7 @@ export default function EnHomePage() {
           />
         </picture>
         <div className="max-w-6xl mx-auto px-4 pt-6 pb-10 md:pt-10 md:pb-14 text-center">
-          <div className="mx-auto max-w-[840px] rounded-[18px] bg-white/70 px-3 md:px-4 pt-4 pb-1">
+          <div className="mx-auto max-w-[840px] rounded-[28px] bg-white border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-4 pb-1">
           <p className="inline-flex items-center justify-center gap-3 text-[#7a4a00] tracking-[0.3em] text-base md:text-xl font-extrabold">
             <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
             <span>LUCKY SUN SHINE</span>
@@ -196,7 +196,7 @@ export default function EnHomePage() {
             </div>
           </div>
           </div>
-          <div className="mt-6 mx-auto max-w-[840px] rounded-[18px] bg-white/70 px-3 md:px-4 pt-3 pb-4">
+          <div className="mt-6 mx-auto max-w-[840px] rounded-[28px] bg-white border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-3 pb-4">
           <div className="flex justify-center">
             <SunSpeechBubble>Welcome☀️ I've been waiting for you!</SunSpeechBubble>
           </div>
