@@ -24,19 +24,7 @@ export default function DailyMessage({ locale = 'ja' }) {
 
   return (
     <section className="max-w-3xl mx-auto px-4 pt-10 pb-4">
-      <div className="relative rounded-3xl bg-gradient-to-br from-amber-50 via-rose-50 to-yellow-50 border-2 border-amber-300 px-6 py-7 md:px-10 md:py-9 text-center shadow-[0_6px_24px_rgba(245,158,11,0.12)] overflow-hidden">
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-4 -left-4 text-3xl opacity-60"
-        >
-          ✨
-        </span>
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-4 -right-4 text-3xl opacity-60"
-        >
-          ✨
-        </span>
+      <div className="relative rounded-3xl bg-gradient-to-br from-amber-50 via-rose-50 to-yellow-50 border-[3px] border-amber-400 px-6 py-7 md:px-10 md:py-9 text-center shadow-[0_6px_24px_rgba(245,158,11,0.12)] overflow-hidden">
         <div className="flex justify-center">
           <SunMascot
             size={120}
