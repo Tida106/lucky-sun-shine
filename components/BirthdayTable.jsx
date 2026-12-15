@@ -525,11 +525,11 @@ export default function BirthdayTable() {
           パワーストーンは、持ち主の代わりに悪い気を吸い取ってくれます。運気を保つためには定期的な「浄化」が絶対に必要です！また、寝室の風水と組み合わせることで、石のパワーを最大限に引き出すことができます。
         </p>
         <div className="grid sm:grid-cols-2 gap-4">
-          <a href="/blog/sazare-ishi-guide" className="group block p-4 bg-white rounded-xl border border-amber-200 hover:border-amber-400 hover:shadow-md transition-all">
+          <a href="/blog/sazare-ishi-guide/" className="group block p-4 bg-white rounded-xl border border-amber-200 hover:border-amber-400 hover:shadow-md transition-all">
             <div className="text-xs font-bold text-emerald-600 mb-1 tracking-wider">浄化の必須アイテム✨</div>
             <div className="font-bold text-ink-900 group-hover:text-amber-700 transition-colors">さざれ石の使い方完全ガイド →</div>
           </a>
-          <a href="/blog/fengshui-bedroom-stones" className="group block p-4 bg-white rounded-xl border border-amber-200 hover:border-amber-400 hover:shadow-md transition-all">
+          <a href="/blog/fengshui-bedroom-stones/" className="group block p-4 bg-white rounded-xl border border-amber-200 hover:border-amber-400 hover:shadow-md transition-all">
             <div className="text-xs font-bold text-sky-600 mb-1 tracking-wider">寝ている間に運気チャージ🌙</div>
             <div className="font-bold text-ink-900 group-hover:text-amber-700 transition-colors">寝室に置きたい石7選 →</div>
           </a>
