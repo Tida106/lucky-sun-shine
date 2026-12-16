@@ -66,8 +66,8 @@ draft: false
 
 ## โอเซจิ｜อาหารที่แบ่งปันกับเทพ พร้อม "ความสิริมงคลที่ซ้อนทับกัน"
 
-<figure class="photo sm">
-<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 200px, 60vw" width="640" height="455" loading="lazy" decoding="async" alt="โอเซจิในกล่องจูบาโกะสามชั้น มีกุ้งล็อบสเตอร์อิเซะเป็นต้น">
+<figure class="photo">
+<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 720px, 100vw" width="640" height="455" loading="lazy" decoding="async" alt="โอเซจิในกล่องจูบาโกะสามชั้น มีกุ้งล็อบสเตอร์อิเซะเป็นต้น">
 <figcaption>โอเซจิที่จัดใส่กล่องจูบาโกะสามชั้น พร้อมวัตถุดิบมงคลอย่างกุ้งล็อบสเตอร์อิเซะ ภาพ: Sixgimic / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a></figcaption>
 </figure>
 

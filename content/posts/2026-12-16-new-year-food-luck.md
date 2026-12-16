@@ -67,8 +67,8 @@ draft: false
 
 ## おせち｜神様と分かちあい、「福を重ねる」料理
 
-<figure class="photo sm">
-<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 200px, 60vw" width="640" height="455" loading="lazy" decoding="async" alt="重箱に詰められた三段重のおせち料理。伊勢海老などが並ぶ">
+<figure class="photo">
+<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 720px, 100vw" width="640" height="455" loading="lazy" decoding="async" alt="重箱に詰められた三段重のおせち料理。伊勢海老などが並ぶ">
 <figcaption>重箱に詰められた三段重のおせち。伊勢海老などの縁起物が彩りよく並びます。 写真：Sixgimic／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 3.0</a></figcaption>
 </figure>
 

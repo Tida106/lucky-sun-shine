@@ -65,8 +65,8 @@ draft: false
 
 ## 年菜｜與神明分享、「福氣層層疊疊」的料理
 
-<figure class="photo sm">
-<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 200px, 60vw" width="640" height="455" loading="lazy" decoding="async" alt="裝在三層重箱裡的年菜，有伊勢龍蝦等">
+<figure class="photo">
+<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 720px, 100vw" width="640" height="455" loading="lazy" decoding="async" alt="裝在三層重箱裡的年菜，有伊勢龍蝦等">
 <figcaption>裝進三層重箱的年菜，有伊勢龍蝦等吉祥食材。 照片：Sixgimic／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 3.0</a></figcaption>
 </figure>
 

@@ -65,8 +65,8 @@ Mochi offered to a god is believed to hold divine power, so eating it is a wish 
 
 ## Osechi: a feast shared with the god, with "layers of good fortune"
 
-<figure class="photo sm">
-<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 200px, 60vw" width="640" height="455" loading="lazy" decoding="async" alt="Osechi New Year dishes packed in three-tiered lacquer boxes, including spiny lobster">
+<figure class="photo">
+<img src="/images/posts/osechi-three-tier-640.webp" srcset="/images/posts/osechi-three-tier-640.webp 640w" sizes="(min-width: 768px) 720px, 100vw" width="640" height="455" loading="lazy" decoding="async" alt="Osechi New Year dishes packed in three-tiered lacquer boxes, including spiny lobster">
 <figcaption>Osechi packed into three-tiered boxes (jubako), with lucky ingredients such as spiny lobster. Photo: Sixgimic / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener" target="_blank">CC BY-SA 3.0</a></figcaption>
 </figure>
 
