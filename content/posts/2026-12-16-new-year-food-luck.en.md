@@ -105,7 +105,17 @@ Many names and shapes are lucky puns or symbols:
 <figcaption>Kazunoko (herring roe), packed with tiny eggs, a symbol of many descendants. Photo: kimubert / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
 </figure>
 
+<figure class="photo sm">
+<img src="/images/posts/kurikinton-ena-1200.webp" srcset="/images/posts/kurikinton-ena-640.webp 640w, /images/posts/kurikinton-ena-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="800" loading="lazy" decoding="async" alt="Kuri kinton chestnut sweet on a red lacquer plate">
+<figcaption>Kuri kinton (from a shop in Ena, Gifu). Its golden color is tied to wishes for wealth. Photo: Asturio Cantabrio / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized)</figcaption>
+</figure>
+
 In eastern Japan, the traditional trio of celebratory appetizers is herring roe, black beans and tazukuri. In parts of western Japan, one of them is said to be replaced by *tataki gobo* (pounded burdock).
+
+<figure class="photo">
+<img src="/images/posts/osechi-datemaki-tazukuri-1200.webp" srcset="/images/posts/osechi-datemaki-tazukuri-640.webp 640w, /images/posts/osechi-datemaki-tazukuri-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Datemaki, kobumaki and tazukuri on a plate">
+<figcaption>Datemaki, kobumaki and tazukuri (from left): rolls, kelp and small fish, each with a wish for learning, joy or a good harvest. Photo: Raita Futo / Flickr (via Wikimedia Commons), <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
+</figure>
 
 ### Osechi as "stock" so the one who cooks can rest
 

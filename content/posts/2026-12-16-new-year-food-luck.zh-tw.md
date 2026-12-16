@@ -105,7 +105,17 @@ draft: false
 <figcaption>數之子（鯡魚卵），密密麻麻的卵象徵子孫繁盛。 照片：kimubert／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整尺寸）</figcaption>
 </figure>
 
+<figure class="photo sm">
+<img src="/images/posts/kurikinton-ena-1200.webp" srcset="/images/posts/kurikinton-ena-640.webp 640w, /images/posts/kurikinton-ena-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="800" loading="lazy" decoding="async" alt="紅漆盤上的栗金團">
+<figcaption>栗金團（岐阜縣惠那市店家的作品）。金黃色象徵財運。 照片：Asturio Cantabrio／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
 此外，年菜中的基本「三種下酒祝菜」，關東通常是數之子、黑豆、田作り；據說關西部分地區會用「叩きごぼう（敲碎的牛蒡）」取代黑豆或田作り。
+
+<figure class="photo">
+<img src="/images/posts/osechi-datemaki-tazukuri-1200.webp" srcset="/images/posts/osechi-datemaki-tazukuri-640.webp 640w, /images/posts/osechi-datemaki-tazukuri-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="盤中的伊達卷、昆布卷與田作り">
+<figcaption>由左至右為伊達卷、昆布卷、田作り，分別寄託學問、喜悅與豐收的心願。 照片：Raita Futo／Flickr（Wikimedia Commons），<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ### 年菜也是「讓平常下廚的人能休息」的儲備糧
 

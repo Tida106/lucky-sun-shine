@@ -107,7 +107,17 @@ draft: false
 <figcaption>数の子。粒がぎっしり詰まった卵の数が、子孫繁栄の願いにつながります。 写真：kimubert／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
 </figure>
 
+<figure class="photo sm">
+<img src="/images/posts/kurikinton-ena-1200.webp" srcset="/images/posts/kurikinton-ena-640.webp 640w, /images/posts/kurikinton-ena-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="800" loading="lazy" decoding="async" alt="赤い漆の皿にのった、栗きんとん">
+<figcaption>栗きんとん（岐阜県恵那市の店のもの）。黄金色が金運の縁起につながります。 写真：Asturio Cantabrio／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ちなみに、おせちの基本の祝い肴「三種肴」は、関東では数の子・黒豆・田作りが一般的です。関西では、黒豆または田作りの代わりに「たたきごぼう」を入れる地域もあるといわれます。
+
+<figure class="photo">
+<img src="/images/posts/osechi-datemaki-tazukuri-1200.webp" srcset="/images/posts/osechi-datemaki-tazukuri-640.webp 640w, /images/posts/osechi-datemaki-tazukuri-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="皿に盛られた伊達巻、昆布巻き、田作り">
+<figcaption>左から伊達巻、昆布巻き、田作り。巻いた形や小魚に、学問・喜び・豊作の願いが込められています。 写真：Raita Futo／Flickr（Wikimedia Commons）、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ### おせちは「お母さん（主婦）が三が日、休めるように」の保存食
 
