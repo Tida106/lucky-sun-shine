@@ -83,6 +83,11 @@ draft: false
 
 許多食材都以諧音或形狀來討吉利：
 
+<figure class="photo sm">
+<img src="/images/posts/kuromame-1200.webp" srcset="/images/posts/kuromame-640.webp 640w, /images/posts/kuromame-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1280" height="960" loading="lazy" decoding="async" alt="裝在粉紅色器皿裡、燉得油亮的年菜黑豆">
+<figcaption>燉得油亮的黑豆，寄託著「勤勞工作」的心願。 照片：A10ml／Wikimedia Commons，公有領域（已調整尺寸）</figcaption>
+</figure>
+
 - **黑豆**：祈願「勤勞（まめ）工作」，也有祈求健康之意
 - **數之子（鯡魚卵）**：卵多而象徵子孫繁盛；鯡魚（にしん）也與「二親」諧音
 - **田作り（小魚乾）**：據說過去以鰯魚當作田地的肥料，所以祈求豐收
@@ -121,6 +126,11 @@ draft: false
 | 常見配料 | 雞肉、香菇、小松菜、紅蘿蔔、鴨兒芹等 | 切成圓形的蔬菜等 |
 
 方年糕與圓年糕的分界線，據說大約在岐阜縣的關原一帶。位於邊界的岐阜、石川、福井、三重、和歌山這五縣，有些地區兩種都會使用。例外的是東側的山形縣庄內地區與岩手縣一關市，主要使用圓年糕。
+
+<figure class="photo">
+<img src="/images/posts/zoni-shiromiso-1200.webp" srcset="/images/posts/zoni-shiromiso-640.webp 640w, /images/posts/zoni-shiromiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="黑漆碗中放著柴魚片的京風白味噌雜煮">
+<figcaption>京風白味噌雜煮：白味噌湯底，年糕上放著柴魚片。 照片：Kykk wiki／Wikimedia Commons，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant" rel="noopener" target="_blank">CC0 1.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 ### 原本是圓的，方形是江戶時代以後
 

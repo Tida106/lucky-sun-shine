@@ -85,6 +85,11 @@ draft: false
 
 縁起を担いだ語呂合わせが多く、一品ずつに願いが込められています。代表的なものをご紹介します。
 
+<figure class="photo sm">
+<img src="/images/posts/kuromame-1200.webp" srcset="/images/posts/kuromame-640.webp 640w, /images/posts/kuromame-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1280" height="960" loading="lazy" decoding="async" alt="おせちの黒豆。つややかに煮上げられた黒い豆が、ピンク色の器に入っている">
+<figcaption>つやよく煮上げた黒豆。「まめに働けますように」という願いが込められています。 写真：A10ml／Wikimedia Commons、パブリックドメイン（サイズ変更あり）</figcaption>
+</figure>
+
 - **黒豆**：「まめまめしく（まじめによく）働けますように」という願い。健康を願うとも
 - **数の子**：卵がたくさんあることから子孫繁栄。ニシンの子なので「二親（にしん）の子」にも通じるとされる
 - **田作り**：カタクチイワシを田畑の肥料にしたことから、豊作を祈る
@@ -123,6 +128,11 @@ draft: false
 | 具の例 | 鶏肉、しいたけ、小松菜、にんじん、三つ葉など | 丸く切った野菜など |
 
 角餅と丸餅の境目は、岐阜県の関ヶ原あたりだといわれています。ちょうど境界にあたる岐阜・石川・福井・三重・和歌山の5県では、両方使う地域もあるようです。例外として、山形県の庄内地方や岩手県の一関市は、東側でも丸餅が主流です。
+
+<figure class="photo">
+<img src="/images/posts/zoni-shiromiso-1200.webp" srcset="/images/posts/zoni-shiromiso-640.webp 640w, /images/posts/zoni-shiromiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="黒い椀に入った、京風の白味噌雑煮。かつお節がのっている">
+<figcaption>京風の白味噌雑煮。白味噌仕立ての汁に、かつお節をのせた餅が入っています。 写真：Kykk wiki／Wikimedia Commons、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" rel="noopener" target="_blank">CC0 1.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ### 丸餅がもともと、角餅は江戸時代から
 

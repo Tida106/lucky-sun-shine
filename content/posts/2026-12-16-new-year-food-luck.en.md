@@ -83,6 +83,11 @@ Packing food into stacked boxes expresses the wish to **pile up good fortune**. 
 
 Many names and shapes are lucky puns or symbols:
 
+<figure class="photo sm">
+<img src="/images/posts/kuromame-1200.webp" srcset="/images/posts/kuromame-640.webp 640w, /images/posts/kuromame-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1280" height="960" loading="lazy" decoding="async" alt="Glossy simmered black soybeans in a pink dish, a classic osechi dish">
+<figcaption>Glossy simmered kuromame (black soybeans), eaten with the wish to "work diligently". Photo: A10ml / Wikimedia Commons, public domain (resized)</figcaption>
+</figure>
+
 - **Kuromame (black soybeans)**: "may you work diligently (*mame-mameshiku*)"; also a wish for health
 - **Kazunoko (herring roe)**: many eggs mean many descendants; herring (*nishin*) also sounds like "two parents" (*ni-oya*)
 - **Tazukuri (candied small sardines)**: sardines were once used as fertilizer, so it wishes for a good harvest
@@ -121,6 +126,11 @@ Ozoni is also a dish that shares in the offerings made to Toshigami. The mochi s
 | Typical toppings | Chicken, shiitake, komatsuna, carrot, mitsuba | Vegetables cut into round shapes |
 
 The dividing line between square and round mochi is said to run near Sekigahara in Gifu Prefecture. Five prefectures on the boundary (Gifu, Ishikawa, Fukui, Mie and Wakayama) are said to use both. Exceptions include the Shonai region of Yamagata and Ichinoseki in Iwate, which use round mochi despite being in the east.
+
+<figure class="photo">
+<img src="/images/posts/zoni-shiromiso-1200.webp" srcset="/images/posts/zoni-shiromiso-640.webp 640w, /images/posts/zoni-shiromiso-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Kyoto-style white miso ozoni in a black lacquer bowl, topped with bonito flakes">
+<figcaption>Kyoto-style white miso ozoni: a creamy white miso broth with a rice cake topped with bonito flakes. Photo: Kykk wiki / Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener" target="_blank">CC0 1.0</a> (resized)</figcaption>
+</figure>
 
 ### Round came first; square came in the Edo period
 
