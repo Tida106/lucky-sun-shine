@@ -13,6 +13,7 @@ tags:
   - 日本年中行事
 slug: new-year-food-luck
 cover: "/images/posts/new-year-food-luck.jpg"
+cardImage: "/images/cards/new-year-food-luck-wide.webp"
 draft: false
 ---
 
@@ -98,6 +99,11 @@ draft: false
 - **芋頭（里芋）**：長出許多小芋，象徵子孫繁盛
 - **蝦**：彎腰的樣子象徵長壽到彎腰
 - **鰤魚**：出世魚，寓意步步高升
+
+<figure class="photo sm">
+<img src="/images/posts/kazunoko-1200.webp" srcset="/images/posts/kazunoko-640.webp 640w, /images/posts/kazunoko-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1607" loading="lazy" decoding="async" alt="盛在盤中的數之子，布滿細小的卵粒">
+<figcaption>數之子（鯡魚卵），密密麻麻的卵象徵子孫繁盛。 照片：kimubert／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整尺寸）</figcaption>
+</figure>
 
 此外，年菜中的基本「三種下酒祝菜」，關東通常是數之子、黑豆、田作り；據說關西部分地區會用「叩きごぼう（敲碎的牛蒡）」取代黑豆或田作り。
 

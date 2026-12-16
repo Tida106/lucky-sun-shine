@@ -13,6 +13,7 @@ tags:
   - Japanese traditions
 slug: new-year-food-luck
 cover: "/images/posts/new-year-food-luck.jpg"
+cardImage: "/images/cards/new-year-food-luck-wide.webp"
 draft: false
 ---
 
@@ -98,6 +99,11 @@ Many names and shapes are lucky puns or symbols:
 - **Satoimo (taro)**: grows many small tubers, for many descendants
 - **Ebi (shrimp)**: its bent back suggests living long enough to be bent with age
 - **Buri (yellowtail)**: a "career-climbing fish" that changes names as it grows, for success
+
+<figure class="photo sm">
+<img src="/images/posts/kazunoko-1200.webp" srcset="/images/posts/kazunoko-640.webp 640w, /images/posts/kazunoko-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1607" loading="lazy" decoding="async" alt="Kazunoko herring roe in a dish, covered in tiny eggs">
+<figcaption>Kazunoko (herring roe), packed with tiny eggs, a symbol of many descendants. Photo: kimubert / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
+</figure>
 
 In eastern Japan, the traditional trio of celebratory appetizers is herring roe, black beans and tazukuri. In parts of western Japan, one of them is said to be replaced by *tataki gobo* (pounded burdock).
 

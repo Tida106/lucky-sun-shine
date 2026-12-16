@@ -13,6 +13,7 @@ tags:
   - 年中行事
 slug: new-year-food-luck
 cover: "/images/posts/new-year-food-luck.jpg"
+cardImage: "/images/cards/new-year-food-luck-wide.webp"
 draft: false
 ---
 
@@ -100,6 +101,11 @@ draft: false
 - **里芋**：土の中に小芋をたくさんつけることから子孫繁栄
 - **えび**：腰が曲がるまで長生きできるように
 - **ぶり**：出世魚であることから、出世を願う
+
+<figure class="photo sm">
+<img src="/images/posts/kazunoko-1200.webp" srcset="/images/posts/kazunoko-640.webp 640w, /images/posts/kazunoko-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1607" loading="lazy" decoding="async" alt="器に盛られた数の子。小さな粒がびっしり並んでいる">
+<figcaption>数の子。粒がぎっしり詰まった卵の数が、子孫繁栄の願いにつながります。 写真：kimubert／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ちなみに、おせちの基本の祝い肴「三種肴」は、関東では数の子・黒豆・田作りが一般的です。関西では、黒豆または田作りの代わりに「たたきごぼう」を入れる地域もあるといわれます。
 
