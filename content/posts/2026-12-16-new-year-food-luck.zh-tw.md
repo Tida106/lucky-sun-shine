@@ -1,6 +1,6 @@
 ---
-title: 日本新年料理的祈願：鏡餅、年菜、雜煮與跨年蕎麥麵的意義與由來
-description: "鏡餅是迎接年神的依代，年菜是與神明分享的料理，雜煮東西口味不同，跨年蕎麥麵是除夕的吉祥食物。帶你了解日本新年料理中蘊含的幸福祈願與由來。"
+title: "跨年蕎麥麵、鏡餅、年菜與雜煮的意義與由來｜從除夕到新年，寄託幸福的日本料理"
+description: "除夕的跨年蕎麥麵、年神寄宿的鏡餅、與神明分享的年菜，以及東西口味不同的雜煮。依照從除夕到新年的順序，介紹每一樣料理蘊含的幸福祈願與由來。"
 date: '2026-12-16'
 category: luck-habits
 tags:
@@ -30,6 +30,39 @@ draft: false
 | 年菜（御節料理） | 1月1日～3日 | 與神明分享、福氣層層疊疊 |
 | 雜煮 | 1月1日起 | 享用供奉過神明的食物 |
 
+**年末年初的流程**：12月28日擺出鏡餅 → 12月31日吃跨年蕎麥麵 → 1月1日起享用年菜與雜煮 → 1月11日開鏡。以下依序介紹。
+
+## 跨年蕎麥麵｜12月31日斬斷厄運、祈求長壽
+
+<figure class="photo">
+<img src="/images/posts/toshikoshi-soba-herring-1200.webp" srcset="/images/posts/toshikoshi-soba-herring-640.webp 640w, /images/posts/toshikoshi-soba-herring-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="放上甜煮鯡魚的跨年鯡魚蕎麥麵">
+<figcaption>放上甜鹹煮鯡魚的京都名物「鯡魚蕎麥麵」，作為跨年麵。 照片：Raita Futo／Flickr（Wikimedia Commons），<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+### 為什麼除夕要吃蕎麥麵？
+
+據說在除夕吃蕎麥麵，是從江戶時代開始的。江戶中期的商家，有每個月底吃蕎麥麵的習慣，稱為「晦日蕎麥麵」。之後每月吃的習慣逐漸消失，只有除夕這一次留了下來，成為「跨年蕎麥麵」。
+
+為什麼要吃，有幾種說法：
+
+- **細而長**：祈求像蕎麥麵一樣細水長流、健康長壽（「長壽蕎麥麵」）
+- **容易咬斷**：象徵斬斷一年的辛勞與災厄（「斷緣蕎麥麵」）
+- **金運**：據說金銀工匠用蕎麥粉團來聚集金粉，因此被視為聚財的吉祥食物
+- **清理身體**：據說蕎麥有清除體內雜質的功效，希望在新年前先把身體整理乾淨
+
+<figure class="photo sm">
+<img src="/images/posts/toshikoshi-soba-ebiten-640.webp" srcset="/images/posts/toshikoshi-soba-ebiten-640.webp 640w, /images/posts/toshikoshi-soba-ebiten-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1200" loading="lazy" decoding="async" alt="放上大蝦天婦羅的跨年蕎麥麵">
+<figcaption>放上蝦天婦羅的跨年蕎麥麵。蝦也是長壽的吉祥象徵。 照片：經濟特區／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已調整尺寸）</figcaption>
+</figure>
+
+配料也有吉祥的寓意：蔥花、與「喜ぶ」諧音的昆布絲（とろろ昆布），以及象徵長壽的蝦天婦羅。各地也有特色蕎麥麵，像是京都的鯡魚蕎麥麵、島根的釜揚蕎麥麵、新潟的片木蕎麥麵、福井的蘿蔔泥蕎麥麵等。
+
+### 什麼時候吃比較好？
+
+只要在12月31日當天，任何時間吃都可以。許多家庭在晚餐或宵夜時享用，也有人在除夕鐘聲開始敲響時吃。
+
+有一種少數的說法，認為在跨年前吃完比較吉利，所以如果想講究一點，可以在午夜12點前吃。不過並沒有嚴格的規定，想吃的時候吃就好。
+
 ## 鏡餅｜年神寄宿的「新年之魂」
 
 <figure class="photo sm">
@@ -56,12 +89,6 @@ draft: false
 - **昆布**：與日文「喜ぶ（高興）」諧音
 
 裝飾的日子以12月28日最好（日文「八」有末廣之意），最晚在30日前完成。29日會聯想到「苦餅」，31日稱為「一夜飾り」，與喪事相同，一般都會避開。
-
-### 開鏡｜不說「切」，而說「開」
-
-新年過後，要把鏡餅撤下來食用，這個習俗叫做 **鏡開（かがみびらき）**。一般在1月11日；松之內（新年期間）到15日的地區，也會在15日（或20日）進行。
-
-供奉過神明的年糕，被認為蘊含神明的力量，吃下它是祈求一年無病無災。由於「切」「割」等字眼不吉利，所以會用木槌敲碎，再做成雜煮、紅豆湯或炸年糕來吃。
 
 ## 年菜｜與神明分享、「福氣層層疊疊」的料理
 
@@ -168,36 +195,11 @@ draft: false
 
 許多人都覺得「自己家的味道最好吃」，這也是雜煮有趣的地方。今年不妨問問家人朋友，他們家的雜煮是什麼味道。
 
-## 跨年蕎麥麵｜12月31日斬斷厄運、祈求長壽
+## 開鏡｜不說「切」，而說「開」
 
-<figure class="photo">
-<img src="/images/posts/toshikoshi-soba-herring-1200.webp" srcset="/images/posts/toshikoshi-soba-herring-640.webp 640w, /images/posts/toshikoshi-soba-herring-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="放上甜煮鯡魚的跨年鯡魚蕎麥麵">
-<figcaption>放上甜鹹煮鯡魚的京都名物「鯡魚蕎麥麵」，作為跨年麵。 照片：Raita Futo／Flickr（Wikimedia Commons），<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整尺寸）</figcaption>
-</figure>
+新年過後，要把鏡餅撤下來食用，這個習俗叫做 **鏡開（かがみびらき）**。一般在1月11日；松之內（新年期間）到15日的地區，也會在15日（或20日）進行。
 
-### 為什麼除夕要吃蕎麥麵？
-
-據說在除夕吃蕎麥麵，是從江戶時代開始的。江戶中期的商家，有每個月底吃蕎麥麵的習慣，稱為「晦日蕎麥麵」。之後每月吃的習慣逐漸消失，只有除夕這一次留了下來，成為「跨年蕎麥麵」。
-
-為什麼要吃，有幾種說法：
-
-- **細而長**：祈求像蕎麥麵一樣細水長流、健康長壽（「長壽蕎麥麵」）
-- **容易咬斷**：象徵斬斷一年的辛勞與災厄（「斷緣蕎麥麵」）
-- **金運**：據說金銀工匠用蕎麥粉團來聚集金粉，因此被視為聚財的吉祥食物
-- **清理身體**：據說蕎麥有清除體內雜質的功效，希望在新年前先把身體整理乾淨
-
-<figure class="photo sm">
-<img src="/images/posts/toshikoshi-soba-ebiten-640.webp" srcset="/images/posts/toshikoshi-soba-ebiten-640.webp 640w, /images/posts/toshikoshi-soba-ebiten-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1200" loading="lazy" decoding="async" alt="放上大蝦天婦羅的跨年蕎麥麵">
-<figcaption>放上蝦天婦羅的跨年蕎麥麵。蝦也是長壽的吉祥象徵。 照片：經濟特區／Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已調整尺寸）</figcaption>
-</figure>
-
-配料也有吉祥的寓意：蔥花、與「喜ぶ」諧音的昆布絲（とろろ昆布），以及象徵長壽的蝦天婦羅。各地也有特色蕎麥麵，像是京都的鯡魚蕎麥麵、島根的釜揚蕎麥麵、新潟的片木蕎麥麵、福井的蘿蔔泥蕎麥麵等。
-
-### 什麼時候吃比較好？
-
-只要在12月31日當天，任何時間吃都可以。許多家庭在晚餐或宵夜時享用，也有人在除夕鐘聲開始敲響時吃。
-
-有一種少數的說法，認為在跨年前吃完比較吉利，所以如果想講究一點，可以在午夜12點前吃。不過並沒有嚴格的規定，想吃的時候吃就好。
+供奉過神明的年糕，被認為蘊含神明的力量，吃下它是祈求一年無病無災。由於「切」「割」等字眼不吉利，所以會用木槌敲碎，再做成雜煮、紅豆湯或炸年糕來吃。
 
 ## 今年新年，試試小小的開運行動
 

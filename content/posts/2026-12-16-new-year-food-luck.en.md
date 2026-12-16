@@ -1,6 +1,6 @@
 ---
-title: "Japanese New Year Food and Its Meaning: Kagami Mochi, Osechi, Ozoni and Toshikoshi Soba"
-description: "Why do Japanese people eat osechi, ozoni and soba at New Year? A friendly guide to the wishes behind kagami mochi, the lucky dishes in osechi, East-vs-West ozoni and year-end soba."
+title: "Toshikoshi Soba, Kagami Mochi, Osechi and Ozoni: The Meaning of Japanese New Year Food, from New Year's Eve to New Year's Day"
+description: "Year-end soba, kagami mochi (the god's seat), osechi shared with the gods and ozoni that tastes different east and west. Follow the season from New Year's Eve to New Year's Day and learn the wishes behind each dish."
 date: '2026-12-16'
 category: luck-habits
 tags:
@@ -30,6 +30,39 @@ Kagami mochi, osechi, ozoni and the soba eaten on New Year's Eve all carry the s
 | Osechi (New Year dishes) | Jan 1–3 | Shared with the god; "layers of good fortune" |
 | Ozoni (mochi soup) | From Jan 1 | A bowl of the offerings made to the god |
 
+**The flow of the season:** Dec 28 set out kagami mochi → Dec 31 toshikoshi soba → from Jan 1 osechi and ozoni → Jan 11 kagami biraki. We'll follow this order below.
+
+## Toshikoshi soba: noodles on December 31 to cut off bad luck and wish for long life
+
+<figure class="photo">
+<img src="/images/posts/toshikoshi-soba-herring-1200.webp" srcset="/images/posts/toshikoshi-soba-herring-640.webp 640w, /images/posts/toshikoshi-soba-herring-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Year-end soba noodles topped with sweet-simmered herring, a Kyoto specialty">
+<figcaption>Kyoto-style <em>nishin soba</em>, topped with sweet-simmered herring, eaten on New Year's Eve. Photo: Raita Futo / Flickr (via Wikimedia Commons), <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
+</figure>
+
+### Why soba on New Year's Eve?
+
+Eating soba on December 31 is said to have started in the Edo period. Merchant households in the mid-Edo period had a habit of eating soba at the end of every month (*misoka soba*). That monthly habit faded, and only the New Year's Eve one remained as **toshikoshi soba** ("crossing-the-year soba").
+
+There are several explanations for why:
+
+- **Thin and long**: wishing for a long, healthy life ("longevity soba")
+- **Easy to bite through**: cutting off the year's hardships and misfortune ("tie-cutting soba")
+- **Gold**: goldsmiths reportedly used buckwheat dough to gather gold dust, so soba became a symbol of money gathering
+- **Cleansing**: soba is said to clear impurities from the body before the new year
+
+<figure class="photo sm">
+<img src="/images/posts/toshikoshi-soba-ebiten-640.webp" srcset="/images/posts/toshikoshi-soba-ebiten-640.webp 640w, /images/posts/toshikoshi-soba-ebiten-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Soba noodles topped with large shrimp tempura">
+<figcaption>Toshikoshi soba with shrimp tempura. Shrimp is also a symbol of long life. Photo: 經濟特區 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized)</figcaption>
+</figure>
+
+Toppings carry meanings too: green onion, *tororo konbu* (shaved kelp, which puns on "be glad"), and shrimp tempura for long life. Regional soba is part of the fun: Kyoto's nishin soba, Shimane's kamaage soba, Niigata's hegi soba, Fukui's oroshi soba and more.
+
+### When should you eat it?
+
+Any time on December 31 is considered fine. Many families eat it at dinner or as a late-night meal, and some around the time the temple bells begin to ring.
+
+A minority view says it is luckier to finish before the year turns, so if you like to follow tradition, eating before midnight is a gentle choice. There is no strict rule; enjoy it whenever you like.
+
 ## Kagami mochi: the seat of the god, and the spirit of the new year
 
 <figure class="photo sm">
@@ -56,12 +89,6 @@ The two stacked rice cakes, one large and one small, are sometimes said to repre
 - **Konbu (kelp)**: sounds like *yorokobu* ("to be glad")
 
 The 28th of December is considered lucky for setting it out, and the 30th is the latest recommended day. The 29th is avoided because it can be read as "bitter mochi", and the 31st is avoided as *ichiya-kazari* ("one-night decoration"), which resembles funeral custom.
-
-### Kagami biraki: "opening", not breaking
-
-After New Year, the mochi is taken down and eaten in a custom called **kagami biraki**. The standard date is January 11, though in regions where the New Year period runs to the 15th, it may be held on the 15th (or 20th).
-
-Mochi offered to a god is believed to hold divine power, so eating it is a wish for health through the year. Words like "cut" and "break" are avoided as unlucky, so people hit the mochi with a mallet and enjoy it in ozoni, sweet red-bean soup or fried.
 
 ## Osechi: a feast shared with the god, with "layers of good fortune"
 
@@ -168,36 +195,11 @@ Ozoni reflects local ingredients and life. A few examples:
 
 Many people feel their own family's ozoni is the best. Asking friends how they make theirs can be a fun way to see Japan's regional variety.
 
-## Toshikoshi soba: noodles on December 31 to cut off bad luck and wish for long life
+## Kagami biraki: "opening", not breaking
 
-<figure class="photo">
-<img src="/images/posts/toshikoshi-soba-herring-1200.webp" srcset="/images/posts/toshikoshi-soba-herring-640.webp 640w, /images/posts/toshikoshi-soba-herring-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Year-end soba noodles topped with sweet-simmered herring, a Kyoto specialty">
-<figcaption>Kyoto-style <em>nishin soba</em>, topped with sweet-simmered herring, eaten on New Year's Eve. Photo: Raita Futo / Flickr (via Wikimedia Commons), <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
-</figure>
+After New Year, the mochi is taken down and eaten in a custom called **kagami biraki**. The standard date is January 11, though in regions where the New Year period runs to the 15th, it may be held on the 15th (or 20th).
 
-### Why soba on New Year's Eve?
-
-Eating soba on December 31 is said to have started in the Edo period. Merchant households in the mid-Edo period had a habit of eating soba at the end of every month (*misoka soba*). That monthly habit faded, and only the New Year's Eve one remained as **toshikoshi soba** ("crossing-the-year soba").
-
-There are several explanations for why:
-
-- **Thin and long**: wishing for a long, healthy life ("longevity soba")
-- **Easy to bite through**: cutting off the year's hardships and misfortune ("tie-cutting soba")
-- **Gold**: goldsmiths reportedly used buckwheat dough to gather gold dust, so soba became a symbol of money gathering
-- **Cleansing**: soba is said to clear impurities from the body before the new year
-
-<figure class="photo sm">
-<img src="/images/posts/toshikoshi-soba-ebiten-640.webp" srcset="/images/posts/toshikoshi-soba-ebiten-640.webp 640w, /images/posts/toshikoshi-soba-ebiten-1200.webp 1200w" sizes="(min-width: 768px) 200px, 60vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Soba noodles topped with large shrimp tempura">
-<figcaption>Toshikoshi soba with shrimp tempura. Shrimp is also a symbol of long life. Photo: 經濟特區 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized)</figcaption>
-</figure>
-
-Toppings carry meanings too: green onion, *tororo konbu* (shaved kelp, which puns on "be glad"), and shrimp tempura for long life. Regional soba is part of the fun: Kyoto's nishin soba, Shimane's kamaage soba, Niigata's hegi soba, Fukui's oroshi soba and more.
-
-### When should you eat it?
-
-Any time on December 31 is considered fine. Many families eat it at dinner or as a late-night meal, and some around the time the temple bells begin to ring.
-
-A minority view says it is luckier to finish before the year turns, so if you like to follow tradition, eating before midnight is a gentle choice. There is no strict rule; enjoy it whenever you like.
+Mochi offered to a god is believed to hold divine power, so eating it is a wish for health through the year. Words like "cut" and "break" are avoided as unlucky, so people hit the mochi with a mallet and enjoy it in ozoni, sweet red-bean soup or fried.
 
 ## Small lucky actions for this New Year
 
