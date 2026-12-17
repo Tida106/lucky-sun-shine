@@ -16,6 +16,7 @@ import ArticleCover from "@/components/ArticleCover";
 import StoneThumbEnhancer from "@/components/StoneThumbEnhancer";
 import PhoneFortuneCTA from "@/components/PhoneFortuneCTA";
 import RelatedProducts from "@/components/RelatedProducts";
+import RakutenTravelCard from "@/components/RakutenTravelCard";
 import travelLinks from "@/data/travel-links.json";
 import { travelAreasJa } from "@/data/travel-areas-ja";
 import FaqSection from "@/components/FaqSection";
@@ -229,6 +230,7 @@ export default async function BlogPostPage({ params }) {
             <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
               {`最後まで読んでくれてありがとう🌻\n行ってみたいなって思えた場所はあったかな？\n人気のエリアは、宿が早めに埋まっちゃうこともあるから、気になったらまずチェックしてみてね✨\n御朱印帳やお守りも用意して、素敵な参拝の旅になりますように💛`}
             </BlogMascotBubble>
+            <RakutenTravelCard slug={post.slug} />
             <RelatedProducts post={post} heading="旅と参拝の準備をチェック" items={spotItems} />
             <SunDivider />
           </>

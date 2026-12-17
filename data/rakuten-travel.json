@@ -1,0 +1,35 @@
+{
+  "_note": "楽天トラベル(日本語記事専用)。pc=の宛先だけ差し替えた共通アフィリエイトリンク。リンク先は確認済みのエリアページのみ。",
+  "posts": {
+    "ise-jingu-power-spot": {
+      "place": "伊勢神宮",
+      "area": "伊勢・二見",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fmie%2Fise.html&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    },
+    "itsukushima-jinja": {
+      "place": "厳島神社（宮島）",
+      "area": "宮島",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fhiroshima%2Fmiyajima.html&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    },
+    "izumo-taisha": {
+      "place": "出雲大社",
+      "area": "島根",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fshimane%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    },
+    "kasuga-taisha": {
+      "place": "春日大社",
+      "area": "奈良",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fnara%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    },
+    "fushimi-inari-goshuin-powerspot": {
+      "place": "伏見稲荷大社",
+      "area": "京都",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fkyoto%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    },
+    "dazaifu-tenmangu": {
+      "place": "太宰府天満宮",
+      "area": "福岡",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/5b08c399.979e1266.5b08c39a.022f5ad0/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ffukuoka%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9"
+    }
+  }
+}
