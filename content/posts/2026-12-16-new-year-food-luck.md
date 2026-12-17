@@ -152,6 +152,19 @@ draft: false
 
 おせちには、煮しめや酢の物、甘辛く煮たものなど、日持ちする料理が多く入っています。「主婦が三が日休むための保存食だった」という説明もよく語られます（これも諸説のひとつです）。お正月の数日間だけは、家事をがんばる人も神様に甘えてひと息つける、そんなやさしい意味合いがあるのかもしれません。
 
+### おせちを作ってみたい方へ（英語で読める作り方サイト）
+
+おせちを自分で作ってみたい方、海外のお友だちに作り方を紹介したい方には、英語で手順がていねいに紹介されているレシピサイト「Just One Cookbook」が参考になります。写真付きの手順に加えて、ほとんどのレシピに動画もあります（いずれも英語のサイトです）。
+
+<ul>
+<li><a href="https://www.justonecookbook.com/osechi-ryori-japanese-new-year-food/" target="_blank" rel="noopener">Ultimate Guide to Osechi Ryori</a>｜おせちの意味と、重箱への詰め方までまとめた総合ガイド</li>
+<li><a href="https://www.justonecookbook.com/traditional-osechi-ryori-recipes/" target="_blank" rel="noopener">Traditional Osechi Ryori Recipes</a>｜伊達巻、黒豆、栗きんとん、田作り、数の子、お雑煮（関東風・関西風）など、定番料理のレシピ集</li>
+<li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" target="_blank" rel="noopener">Osechi Cooking Timeline</a>｜お正月の4日前から、何を準備すればよいかが分かる5日間のスケジュール</li>
+<li><a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" target="_blank" rel="noopener">How to Pack Osechi Ryori</a>｜三段の重箱に、何をどの段に詰めるかの解説</li>
+</ul>
+
+おせちは全部を手作りしなくても、「黒豆だけ」「伊達巻だけ」など、気に入った一品から挑戦するのもおすすめです。
+
 ## お雑煮｜東と西で、餅も味も違う
 
 お雑煮は、年神様にお供えしたものをいただく料理でもあります。地域や家庭によって、餅の形も、汁の味も、具材もさまざまです。

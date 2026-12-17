@@ -150,6 +150,19 @@ Osechi is also said to have given the person who normally cooks every day a brea
 
 Many osechi dishes are simmered, pickled or glazed so they keep well. It is often explained that osechi was a stock of preserved food so that housewives could rest during the three days. This is one common explanation among several. It is a kind way to see it: for a few days, even the busiest person at home can lean on the gods and take a breath.
 
+### Want to make osechi yourself? Recipe sites in English
+
+If you would like to try cooking osechi at home, the recipe site Just One Cookbook explains each dish step by step in English, with photos and, for most recipes, a video.
+
+<ul>
+<li><a href="https://www.justonecookbook.com/osechi-ryori-japanese-new-year-food/" target="_blank" rel="noopener">Ultimate Guide to Osechi Ryori</a>: the meaning of each dish and how to pack them into tiered boxes</li>
+<li><a href="https://www.justonecookbook.com/traditional-osechi-ryori-recipes/" target="_blank" rel="noopener">Traditional Osechi Ryori Recipes</a>: recipes for classics such as datemaki, kuromame, kurikinton, tazukuri, kazunoko and ozoni (Kanto and Kansai styles)</li>
+<li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" target="_blank" rel="noopener">Osechi Cooking Timeline</a>: a 5-day schedule showing what to prepare, starting four days before New Year's Day</li>
+<li><a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" target="_blank" rel="noopener">How to Pack Osechi Ryori</a>: which dishes go in which tier of a three-tier box</li>
+</ul>
+
+You do not have to make everything yourself. Many families cook just one or two favorites, such as black beans or datemaki, and buy the rest.
+
 ## Ozoni: same New Year soup, different taste east and west
 
 Ozoni is also a dish that shares in the offerings made to Toshigami. The mochi shape, broth and toppings differ by region and by family.

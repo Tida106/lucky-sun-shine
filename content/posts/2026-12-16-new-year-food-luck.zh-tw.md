@@ -150,6 +150,19 @@ draft: false
 
 年菜中有許多燉煮、醋漬、甜鹹滷製等耐放的料理。常有人說「年菜是讓主婦在新年三天能休息的保存食」（這也是其中一種說法）。也許這也是一種溫柔的寓意：在這幾天，就連最辛勤持家的人，也可以把一切交給神明，喘一口氣。
 
+### 想自己動手做年菜？（英文食譜網站）
+
+如果你想自己試做年菜，或想把做法介紹給海外的朋友，可以參考食譜網站「Just One Cookbook」。每道菜都有圖文步驟，大部分食譜還附有影片（網站為英文）。
+
+<ul>
+<li><a href="https://www.justonecookbook.com/osechi-ryori-japanese-new-year-food/" target="_blank" rel="noopener">Ultimate Guide to Osechi Ryori</a>｜整理年菜的寓意與裝盒方式的完整指南</li>
+<li><a href="https://www.justonecookbook.com/traditional-osechi-ryori-recipes/" target="_blank" rel="noopener">Traditional Osechi Ryori Recipes</a>｜伊達卷、黑豆、栗金團、田作、鯡魚卵、雜煮（關東風、關西風）等經典年菜的食譜集</li>
+<li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" target="_blank" rel="noopener">Osechi Cooking Timeline</a>｜從元旦前4天開始、清楚列出每天該準備什麼的5天時程表</li>
+<li><a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" target="_blank" rel="noopener">How to Pack Osechi Ryori</a>｜三層重箱裡，每一層該裝什麼的說明</li>
+</ul>
+
+不需要每道菜都親手做，也可以只挑自己喜歡的一兩道，例如黑豆或伊達卷，其他再用買的。
+
 ## 雜煮｜東西方的年糕與口味都不同
 
 雜煮也是享用供奉給年神之物的料理。年糕的形狀、湯底、配料，會因地區與家庭而不同。
