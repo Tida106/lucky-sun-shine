@@ -143,7 +143,7 @@ export default function Header({
   ];
 
   return (
-    <header lang={isTh ? 'th' : undefined} className="sticky top-0 z-30 backdrop-blur bg-white/80 border-b border-amber-200">
+    <header lang={isTh ? 'th' : undefined} className="sticky top-0 z-30 backdrop-blur bg-[#D3F5E4]/95 border-b-[3px] border-[#5CC99A]">
       <div className="max-w-6xl mx-auto px-3 md:px-4 py-3 flex items-center justify-between gap-2 md:gap-4">
         <Link prefetch={false} href={t.home} className="group inline-flex items-center shrink-0" aria-label={t.logoAria}>
           <Logo
@@ -156,7 +156,7 @@ export default function Header({
             最終的な高さを予約してヘッダー下の本文がずれない(CLS)ようにする。
             値は各言語のフォント読み込み後の実測値(ja=3行、en・zh-tw はメニュー項目が
             少ないため画面幅で1〜2行)。メニューの項目数を変えたら測り直すこと。 */}
-        <nav className={`hidden md:flex items-center gap-x-5 gap-y-1 text-sm font-medium text-ink-700 flex-wrap justify-end ${isTh ? 'lg:min-h-[34px]' : isZhTw ? 'lg:min-h-[68px] xl:min-h-[34px]' : isEn ? 'lg:min-h-[54px] xl:min-h-[64px]' : 'lg:min-h-[92px]'}`}>
+        <nav className={`hidden md:flex items-center gap-x-5 gap-y-1 text-sm font-medium text-[#1F4A38] flex-wrap justify-end ${isTh ? 'lg:min-h-[34px]' : isZhTw ? 'lg:min-h-[68px] xl:min-h-[34px]' : isEn ? 'lg:min-h-[54px] xl:min-h-[64px]' : 'lg:min-h-[92px]'}`}>
           {visibleCategories.map((c) => (
             <Link
               key={c.slug}
@@ -244,7 +244,7 @@ export default function Header({
           </a>
         </div>
       </div>
-      <nav className="md:hidden border-t border-amber-100 bg-white/90">
+      <nav className="md:hidden border-t border-[#5CC99A]/40 bg-[#D3F5E4]/95">
         <div className="max-w-6xl mx-auto px-2 py-2 flex overflow-x-auto gap-1 text-xs">
           {visibleCategories.map((c) => (
             <Link prefetch={false}
