@@ -544,6 +544,7 @@ export default function EnHomePage() {
         </div>
       </ScrollReveal>
 
+      <div className="flow-root bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
       <PositiveBanner tone="peach" message="Thankful for today!" />
 
       {/* Latest posts + sidebar popular */}
@@ -587,6 +588,7 @@ export default function EnHomePage() {
           <PopularPosts limit={5} locale="en" />
         </div>
       </ScrollReveal>
+      </div>
 
       {/* Seasonal Feature */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">

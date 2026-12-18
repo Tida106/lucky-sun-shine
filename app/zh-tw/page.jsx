@@ -548,6 +548,7 @@ export default function ZhTwHomePage() {
         </div>
       </ScrollReveal>
 
+      <div className="flow-root bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
       <PositiveBanner tone="peach" message="感謝今天這一天！" />
 
       {/* Latest posts + sidebar popular */}
@@ -591,6 +592,7 @@ export default function ZhTwHomePage() {
           <PopularPosts limit={5} locale="zh-tw" />
         </div>
       </ScrollReveal>
+      </div>
 
       {/* Seasonal Feature */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">

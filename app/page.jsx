@@ -695,6 +695,7 @@ export default function HomePage() {
         </div>
       </ScrollReveal>
 
+      <div className="flow-root bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
       <PositiveBanner tone="peach" message="今日という日に感謝！" />
 
       {/* Latest posts + sidebar popular */}
@@ -738,6 +739,7 @@ export default function HomePage() {
           <PopularPosts limit={5} />
         </div>
       </ScrollReveal>
+      </div>
 
       {/* 季節の特集 — 今の季節(冬) */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
