@@ -427,7 +427,7 @@ export default function HomePage() {
       <SunDivider />
 
       {/* ⛩️ まず行きたいパワースポット（左: ランキング5位 / 右: 目的・エリア別ハブ） */}
-      <div className="relative isolate [&>*:not(.spot-shine)]:relative [&>*:not(.spot-shine)]:z-[1] bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate [&>*:not(.spot-shine)]:relative [&>*:not(.spot-shine)]:z-[1] bg-[radial-gradient(ellipse_80%_75%_at_50%_45%,#fffdf0_0%,#fff3bf_30%,#ffe5a8_60%,#ffd58a_100%)] [box-shadow:0_0_0_100vmax_#FFD58A] [clip-path:inset(0_-100vmax)]">
       <SpotShine />
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
         <div className="flex justify-center mb-3">
