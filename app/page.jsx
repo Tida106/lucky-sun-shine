@@ -7,6 +7,7 @@ import PopularPosts from '@/components/PopularPosts';
 import CategoryIcon from '@/components/CategoryIcon';
 import SunOrnament from '@/components/icons/SunOrnament';
 import GlitterOverlay from '@/components/GlitterOverlay';
+import SpotShine from '@/components/SpotShine';
 import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
 import ScrollReveal from '@/components/ScrollReveal';
@@ -426,7 +427,8 @@ export default function HomePage() {
       <SunDivider />
 
       {/* ⛩️ まず行きたいパワースポット（左: ランキング5位 / 右: 目的・エリア別ハブ） */}
-      <div className="bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate [&>*:not(.spot-shine)]:relative [&>*:not(.spot-shine)]:z-[1] bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
+      <SpotShine />
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
         <div className="flex justify-center mb-3">
           <RotatingSpeechBubble messages={SPOT_BUBBLES} />

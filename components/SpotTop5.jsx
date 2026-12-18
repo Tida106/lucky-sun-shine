@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
 import ScrollReveal from './ScrollReveal';
+import SpotShine from '@/components/SpotShine';
 import RotatingSpeechBubble from './RotatingSpeechBubble';
 
 // 「まず行きたい！パワースポット TOP5」の多言語版（en / zh-tw / th）。
@@ -142,7 +143,8 @@ export default function SpotTop5({ locale }) {
     .map((gi) => ({ gi, items: hubs.filter((h) => h.g === gi) }))
     .filter((g) => g.items.length > 0);
   return (
-    <div className="bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
+    <div className="relative isolate [&>*:not(.spot-shine)]:relative [&>*:not(.spot-shine)]:z-[1] bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
+    <SpotShine />
     <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
       <div className="flex justify-center mb-3">
         <RotatingSpeechBubble messages={t.bubbles} />
