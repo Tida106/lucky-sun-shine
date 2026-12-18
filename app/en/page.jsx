@@ -196,7 +196,7 @@ export default function EnHomePage() {
             </div>
           </div>
           </div>
-          <div className="mt-6 mx-auto max-w-[840px] rounded-[28px] bg-white border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-3 pb-4">
+          <div className="mt-6 mx-auto max-w-[840px] rounded-[28px] bg-[#E8F6FF] border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-3 pb-4">
           <div className="flex justify-center">
             <SunSpeechBubble>Welcome☀️ I've been waiting for you!</SunSpeechBubble>
           </div>
