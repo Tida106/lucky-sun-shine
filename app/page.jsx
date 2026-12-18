@@ -426,7 +426,7 @@ export default function HomePage() {
       <SunDivider />
 
       {/* ⛩️ まず行きたいパワースポット（左: ランキング5位 / 右: 目的・エリア別ハブ） */}
-      <div className="bg-[#FFD9A8] [box-shadow:0_0_0_100vmax_#FFD9A8] [clip-path:inset(0_-100vmax)]">
+      <div className="bg-[#FFDFA0] [box-shadow:0_0_0_100vmax_#FFDFA0] [clip-path:inset(0_-100vmax)]">
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
         <div className="flex justify-center mb-3">
           <RotatingSpeechBubble messages={SPOT_BUBBLES} />
