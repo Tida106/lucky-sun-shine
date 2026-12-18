@@ -6,6 +6,7 @@ import PostCard from '@/components/PostCard';
 import PopularPosts from '@/components/PopularPosts';
 import CategoryIcon from '@/components/CategoryIcon';
 import SunOrnament from '@/components/icons/SunOrnament';
+import GlitterOverlay from '@/components/GlitterOverlay';
 import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
 import ScrollReveal from '@/components/ScrollReveal';
@@ -170,7 +171,8 @@ export default function ZhTwHomePage() {
           />
         </picture>
         <div className="max-w-6xl mx-auto px-4 pt-6 pb-10 md:pt-10 md:pb-14 text-center">
-          <div className="mx-auto max-w-[840px] rounded-[28px] bg-white border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-4 pb-1">
+          <div className="relative overflow-hidden isolate mx-auto max-w-[840px] rounded-[28px] bg-white border-[3px] border-[#e0a82e] shadow-[0_8px_22px_rgba(120,70,0,0.25)] px-3 md:px-4 pt-4 pb-1 [&>*:not(.glitter)]:relative [&>*:not(.glitter)]:z-[1]">
+          <GlitterOverlay />
           <p className="inline-flex items-center justify-center gap-3 text-[#7a4a00] tracking-[0.3em] text-base md:text-xl font-extrabold">
             <SunOrnament className="w-5 h-5 md:w-6 md:h-6 text-amber-600" />
             <span>LUCKY SUN SHINE</span>
@@ -178,12 +180,10 @@ export default function ZhTwHomePage() {
           </p>
           <h1 className="mt-5 font-display text-3xl md:text-5xl font-extrabold text-ink-900 leading-tight">
             <span className="inline-flex items-center justify-center gap-3 md:gap-5">
-              <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
               <span className="gold-shine">
                 像太陽一般<br className="md:hidden" />
                 照亮每一天。
               </span>
-              <SunOrnament className="hidden md:inline-block w-6 h-6 text-amber-500 opacity-70 shrink-0" strokeWidth={1.1} />
             </span>
           </h1>
           <div className="mt-6 mx-auto max-w-[780px] flex items-center justify-center gap-3 md:gap-5 rounded-[28px] bg-white border-[3px] border-[#e0a82e] px-4 py-2 md:px-10 md:py-3 shadow-[0_8px_22px_rgba(120,70,0,0.25)]">

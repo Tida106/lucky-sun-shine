@@ -367,3 +367,24 @@ select:focus-visible,
   filter: drop-shadow(0 0 0.6px #d98e00) drop-shadow(0.8px 0.8px 0 #e09a00) drop-shadow(-0.8px -0.8px 0 #e09a00)
     drop-shadow(0 0 10px rgba(255, 214, 0, 0.95)) drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
 }
+
+/* ヒーローカードのグリッター */
+.glitter-star,
+.glitter-dot {
+  position: absolute;
+  opacity: 0.4;
+  animation: glitter-twinkle 2.8s ease-in-out infinite;
+}
+.glitter-star {
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+}
+.glitter-dot {
+  border-radius: 50%;
+}
+@keyframes glitter-twinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glitter-star, .glitter-dot { animation: none; opacity: 0.7; }
+}
