@@ -744,7 +744,7 @@ export default function HomePage() {
       </div>
 
       {/* 季節の特集 — 今の季節(冬) */}
-      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 pb-16">
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14">
         <Link prefetch={false}
           href="/blog/winter-stones/"
           className="group block rounded-2xl overflow-hidden border border-indigo-200 bg-gradient-to-br from-indigo-50 via-sky-50 to-white shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
