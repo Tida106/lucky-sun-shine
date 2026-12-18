@@ -5,16 +5,16 @@ const STAR = 'polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 
 
 // [left, top, size, color, 表示条件]
 const STARS = [
-  ['calc(50% - 300px)', '34px', 24, '#ffffff', 'hidden md:block'],
-  ['calc(50% - 340px)', '84px', 13, '#ffb400', 'hidden md:block'],
-  ['calc(50% + 280px)', '28px', 26, '#ffffff', 'hidden md:block'],
-  ['calc(50% + 330px)', '80px', 14, '#ff9f1c', 'hidden md:block'],
-  ['1.6%', '170px', 22, '#ffffff', 'hidden xl:block'],
-  ['3.2%', '330px', 13, '#ffb400', 'hidden xl:block'],
-  ['1.8%', '520px', 20, '#ffffff', 'hidden xl:block'],
-  ['97%', '200px', 22, '#ffffff', 'hidden xl:block'],
-  ['96%', '360px', 13, '#ff9f1c', 'hidden xl:block'],
-  ['97.4%', '540px', 20, '#ffffff', 'hidden xl:block'],
+  ['calc(50% - 300px)', '34px', 31, '#ffb400', 'hidden md:block'],
+  ['calc(50% - 340px)', '84px', 17, '#ff9f1c', 'hidden md:block'],
+  ['calc(50% + 280px)', '28px', 34, '#ffc933', 'hidden md:block'],
+  ['calc(50% + 330px)', '80px', 18, '#ff9f1c', 'hidden md:block'],
+  ['1.6%', '170px', 29, '#ffb400', 'hidden xl:block'],
+  ['3.2%', '330px', 17, '#ff8c1a', 'hidden xl:block'],
+  ['1.8%', '520px', 26, '#ffc933', 'hidden xl:block'],
+  ['97%', '200px', 29, '#ffb400', 'hidden xl:block'],
+  ['96%', '360px', 17, '#ff9f1c', 'hidden xl:block'],
+  ['97.4%', '540px', 26, '#ffc933', 'hidden xl:block'],
 ];
 
 export default function SpotShine() {
