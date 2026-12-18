@@ -5,16 +5,16 @@ const STAR = 'polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 
 
 // [left, top, size, color, 表示条件]
 const STARS = [
-  ['calc(50% - 300px)', '34px', 31, '#ffb400', 'hidden md:block'],
-  ['calc(50% - 340px)', '84px', 17, '#ff9f1c', 'hidden md:block'],
-  ['calc(50% + 280px)', '28px', 34, '#ffc933', 'hidden md:block'],
-  ['calc(50% + 330px)', '80px', 18, '#ff9f1c', 'hidden md:block'],
-  ['1.6%', '170px', 29, '#ffb400', 'hidden xl:block'],
-  ['3.2%', '330px', 17, '#ff8c1a', 'hidden xl:block'],
-  ['1.8%', '520px', 26, '#ffc933', 'hidden xl:block'],
-  ['97%', '200px', 29, '#ffb400', 'hidden xl:block'],
-  ['96%', '360px', 17, '#ff9f1c', 'hidden xl:block'],
-  ['97.4%', '540px', 26, '#ffc933', 'hidden xl:block'],
+  ['calc(50% - 300px)', '34px', 31, '#ffffff', 'hidden md:block'],
+  ['calc(50% - 340px)', '84px', 17, '#ffffff', 'hidden md:block'],
+  ['calc(50% + 280px)', '28px', 34, '#ffffff', 'hidden md:block'],
+  ['calc(50% + 330px)', '80px', 18, '#ffffff', 'hidden md:block'],
+  ['1.6%', '170px', 29, '#ffffff', 'hidden xl:block'],
+  ['3.2%', '330px', 17, '#ffffff', 'hidden xl:block'],
+  ['1.8%', '520px', 26, '#ffffff', 'hidden xl:block'],
+  ['97%', '200px', 29, '#ffffff', 'hidden xl:block'],
+  ['96%', '360px', 17, '#ffffff', 'hidden xl:block'],
+  ['97.4%', '540px', 26, '#ffffff', 'hidden xl:block'],
 ];
 
 export default function SpotShine() {
@@ -30,17 +30,19 @@ export default function SpotShine() {
       {STARS.map(([left, top, size, color, show], i) => (
         <span
           key={i}
-          className={`glitter-star ${show}`}
+          className={`glitter-glow ${show}`}
           style={{
             left,
             top,
             width: size,
             height: size,
             marginLeft: -size / 2,
-            background: color,
+            filter: 'drop-shadow(0 0 3px rgba(255,160,0,.9)) drop-shadow(0 0 6px rgba(255,190,40,.6))',
             animationDelay: `${(i * 0.37).toFixed(2)}s`,
           }}
-        />
+        >
+          <span style={{ display: 'block', width: '100%', height: '100%', background: color, clipPath: STAR }} />
+        </span>
       ))}
     </div>
   );
