@@ -142,7 +142,7 @@ export default function SpotTop5({ locale }) {
     .map((gi) => ({ gi, items: hubs.filter((h) => h.g === gi) }))
     .filter((g) => g.items.length > 0);
   return (
-    <div className="bg-[#EAF3FB] [box-shadow:0_0_0_100vmax_#EAF3FB] [clip-path:inset(0_-100vmax)]">
+    <div className="bg-[#FFD9A8] [box-shadow:0_0_0_100vmax_#FFD9A8] [clip-path:inset(0_-100vmax)]">
     <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 -mt-10 pt-[26px] pb-0">
       <div className="flex justify-center mb-3">
         <RotatingSpeechBubble messages={t.bubbles} />
