@@ -11,6 +11,7 @@ import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
 import ScrollReveal from '@/components/ScrollReveal';
 import PositiveBanner from '@/components/PositiveBanner';
+import WinterBand from '@/components/WinterBand';
 import SunMascot from '@/components/SunMascot';
 import SunSpeechBubble from '@/components/SunSpeechBubble';
 import DailyMessage from '@/components/DailyMessage';
@@ -591,6 +592,7 @@ export default function EnHomePage() {
       </div>
 
       {/* Seasonal Feature */}
+      <WinterBand>
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14">
         <Link prefetch={false}
           href="/en/blog/winter-stones/"
@@ -621,6 +623,7 @@ export default function EnHomePage() {
           </div>
         </Link>
       </ScrollReveal>
+      </WinterBand>
 
       {/* Gift Guide */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FDEEF2] [box-shadow:0_0_0_100vmax_#FDEEF2] [clip-path:inset(0_-100vmax)]">

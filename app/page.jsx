@@ -12,6 +12,7 @@ import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
 import ScrollReveal from '@/components/ScrollReveal';
 import PositiveBanner from '@/components/PositiveBanner';
+import WinterBand from '@/components/WinterBand';
 import SunMascot from '@/components/SunMascot';
 import RotatingSpeechBubble from '@/components/RotatingSpeechBubble';
 import SunSpeechBubble from '@/components/SunSpeechBubble';
@@ -744,6 +745,7 @@ export default function HomePage() {
       </div>
 
       {/* 季節の特集 — 今の季節(冬) */}
+      <WinterBand>
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14">
         <Link prefetch={false}
           href="/blog/winter-stones/"
@@ -774,6 +776,7 @@ export default function HomePage() {
           </div>
         </Link>
       </ScrollReveal>
+      </WinterBand>
 
       {/* 贈り物・ギフト — ギフト3本 */}
       <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FDEEF2] [box-shadow:0_0_0_100vmax_#FDEEF2] [clip-path:inset(0_-100vmax)]">
