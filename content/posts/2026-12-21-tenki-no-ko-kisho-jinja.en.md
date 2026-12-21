@@ -106,6 +106,13 @@ If you can't visit in person, mail delivery of offerings may be available. Pleas
 * **Address and access:** On the roof of the Daiko Asahi Building, 3-8-12 Ginza, Chuo-ku, Tokyo. It is said to be about a 2-minute walk from Higashi-Ginza Station.
 * **A request from Sun-chan:** It stands on the roof of a private building, so please visit quietly and be considerate of the people there. Please check beforehand when and how you can visit. (Current access: not verified)
 
+On the roof, a red torii and a small shrine stand surrounded by green hedges and red banners reading "Asahi."
+
+<figure class="photo">
+<img src="/images/posts/asahi-inari-800.webp" srcset="/images/posts/asahi-inari-480.webp 480w, /images/posts/asahi-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1067" loading="lazy" decoding="async" alt="The rooftop Asahi Inari Shrine in Ginza, with a small shrine seen through a red torii">
+<figcaption>Asahi Inari Shrine (Chuo, Tokyo). A red torii and a small shrine sit on the roof, surrounded by green hedges and red banners reading "Asahi". Photo: <a href="https://flickr.com/photos/36749444@N06/48941383633" rel="noopener" target="_blank">Kanesue</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/deed.en" rel="noopener" target="_blank">CC BY 2.0</a> (resized)</figcaption>
+</figure>
+
 ---
 
 ## 🌈 Tips for your visit to Kisho Shrine

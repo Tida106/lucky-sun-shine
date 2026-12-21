@@ -106,6 +106,13 @@ draft: false
 * **【地址與交通】：** 東京都中央區銀座 3 丁目 8-12，大廣朝日大樓屋頂。相傳從地鐵「東銀座站」步行約 2 分鐘。
 * **【太陽醬的請求】：** 這是位在私人大樓屋頂的神社，請安靜參拜，不要打擾大樓與周圍的人。出發前請先確認可以參拜的時間與方式。（目前的開放狀況：未確認）
 
+屋頂上有紅色鳥居與小社，周圍是綠色植栽和寫著「朝日」的旗幟。
+
+<figure class="photo">
+<img src="/images/posts/asahi-inari-800.webp" srcset="/images/posts/asahi-inari-480.webp 480w, /images/posts/asahi-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1067" loading="lazy" decoding="async" alt="銀座朝日稻荷神社的屋頂，紅色鳥居後方可見小社">
+<figcaption>朝日稻荷神社（東京都中央區）。屋頂上有紅色鳥居與小社，周圍有綠色植栽和寫著「朝日」的旗幟。照片：<a href="https://flickr.com/photos/36749444@N06/48941383633" rel="noopener" target="_blank">Kanesue</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY 2.0</a>（已調整大小）</figcaption>
+</figure>
+
 ---
 
 ## 🌈 參拜氣象神社的小重點

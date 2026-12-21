@@ -105,6 +105,13 @@ draft: false
 * **【所在地・アクセス】：** 東京都中央区銀座3丁目8-12、大広朝日ビルの屋上。地下鉄「東銀座駅」から徒歩2分ほどと言われています。
 * **【太陽ちゃんからのお願い】：** 民間のビルの屋上にある神社なので、ビルや周りの方の迷惑にならないよう、静かに参拝しましょう。参拝できる時間や入り方は、行く前に確認してください。（現在の公開状況は未確認）
 
+屋上には赤い鳥居と小さな社が並び、緑の植え込みと「朝日」ののぼりに囲まれています。
+
+<figure class="photo">
+<img src="/images/posts/asahi-inari-800.webp" srcset="/images/posts/asahi-inari-480.webp 480w, /images/posts/asahi-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1067" loading="lazy" decoding="async" alt="銀座の朝日稲荷神社の屋上。赤い鳥居の奥に小さな社が見える">
+<figcaption>朝日稲荷神社（東京都中央区）。屋上には赤い鳥居と小さな社が並び、まわりに緑の植え込みと「朝日」ののぼりが見えます。写真：<a href="https://flickr.com/photos/36749444@N06/48941383633" rel="noopener" target="_blank">Kanesue</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by/2.0/deed.ja" rel="noopener" target="_blank">CC BY 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ---
 
 ## 🌈 気象神社をめぐるときのポイント
