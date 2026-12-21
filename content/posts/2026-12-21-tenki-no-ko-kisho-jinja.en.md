@@ -33,12 +33,29 @@ Note: the models have not been officially confirmed. These are theories shared b
 
 ## ☀️ Kisho Shrine (Koenji Hikawa Shrine): Japan's only weather shrine
 
+<figure class="photo">
+<img src="/images/posts/hikawa-torii-1200.webp" srcset="/images/posts/hikawa-torii-640.webp 640w, /images/posts/hikawa-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The black torii gate of Koenji Hikawa Shrine, with the shrine building behind it">
+<figcaption>The entrance torii of Koenji Hikawa Shrine (Suginami, Tokyo). Photo: <a href="https://flickr.com/photos/65947222@N00/49290414916" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
+
 ### What kind of shrine is it?
 * **Features:** A shrine inside Koenji Hikawa Shrine that is dedicated to the weather, the only one of its kind in Japan. It stands in the city, about a 2-minute walk from JR Koenji Station.
 * **Deity:** Omoikane-no-mikoto, the god of wisdom. In Japanese myth, when the sun goddess Amaterasu hid in a cave and the world went dark, he came up with the plan to bring her out. Because that brought the sun back, he is also known as a god of weather.
 * **History:** The shrine began in 1944 inside the grounds of the army's weather department. Weather strongly affected wartime operations, and the staff who made observations are said to have prayed for accurate forecasts. After the war it was moved into Koenji Hikawa Shrine, where it stands today.
 * **Sun-chan's tip:** People pray here for sunny weddings, concerts and big events, as well as for work related to weather. Visiting before a day you want to be sunny is a nice way to set your mind at ease ☀️
 * **Official info:** <a href="https://koenji-hikawa.com/item/" target="_blank" rel="noopener">Koenji Hikawa Shrine official site (offerings list, in Japanese)</a>
+
+There is also a small shrine to the god Inari in the grounds.
+
+<figure class="photo">
+<img src="/images/posts/hikawa-haiden-1200.webp" srcset="/images/posts/hikawa-haiden-640.webp 640w, /images/posts/hikawa-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="The worship hall at the top of stone steps, with lanterns reading "Hikawa Shrine"">
+<figcaption>The worship hall of Koenji Hikawa Shrine. A signboard beside it points the way to Kisho Shrine. Photo: <a href="https://flickr.com/photos/65947222@N00/49290424321" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/hikawa-inari-800.webp" srcset="/images/posts/hikawa-inari-480.webp 480w, /images/posts/hikawa-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1200" loading="lazy" decoding="async" alt="A small Inari shrine with red banners and a low stone base">
+<figcaption>The Inari shrine in the grounds. Photo: <a href="https://flickr.com/photos/65947222@N00/49290428851" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
 
 ---
 
@@ -61,10 +78,20 @@ These are the Kisho Shrine items and offering prices listed on the official site
 Note: gold and silver teru-teru charms are said to be offered only in January and June. Prices and availability can change, so please check the official site before you go.
 
 ### Teru-teru omikuji
-This fortune comes with a teru-teru bozu doll in one of 8 colors. It is said to be based on the belief that the shrine's deity governs eight weather phenomena, with a meaning for each color. Some people write a face or a wish on the doll and tie it up in the shrine grounds.
+This fortune comes with a teru-teru bozu doll in one of 8 colors. It is said to be based on the belief that the shrine's deity governs eight weather phenomena, with a meaning for each color. Some people write a face or a wish on the doll and tie it up in the shrine grounds. Many colorful dolls with faces and wishes written on them are tied up in the grounds, and just looking at them lifts your mood.
+
+<figure class="photo">
+<img src="/images/posts/kisho-teruteru-1200.webp" srcset="/images/posts/kisho-teruteru-640.webp 640w, /images/posts/kisho-teruteru-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Many colorful teru-teru bozu dolls tied to a board">
+<figcaption>Colorful teru-teru bozu dolls tied up in the grounds. Photo: <a href="https://flickr.com/photos/65947222@N00/49290630307" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
 
 ### Geta ema
-In the old days, people are said to have tossed a geta sandal in the air and read tomorrow's weather from how it landed. That custom is why the shrine's ema are shaped like geta. A geta ema for praying for sunshine also appears in the film.
+In the old days, people are said to have tossed a geta sandal in the air and read tomorrow's weather from how it landed. That custom is why the shrine's ema are shaped like geta. A geta ema for praying for sunshine also appears in the film. On the ema racks in the grounds you can see wishes like "Goodbye, rain woman!" and drawings of the sun.
+
+<figure class="photo">
+<img src="/images/posts/kisho-ema-1200.webp" srcset="/images/posts/kisho-ema-640.webp 640w, /images/posts/kisho-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Wooden ema with wishes such as "Goodbye, rain woman!" and a sun drawing">
+<figcaption>Ema marked "Kisho Shrine," with wishes and sun drawings. Photo: <a href="https://flickr.com/photos/65947222@N00/49289933238" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (resized)</figcaption>
+</figure>
 
 ### Monthly goshuin
 Koenji Hikawa Shrine is popular for its colorful goshuin (shrine stamps), which change design every month. They are said to be given as pre-written sheets, so bring a sheet or a way to attach it to your goshuin book.

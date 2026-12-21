@@ -32,12 +32,29 @@ draft: false
 
 ## ☀️ 気象神社（高円寺氷川神社）｜日本で唯一の「天気の神社」
 
+<figure class="photo">
+<img src="/images/posts/hikawa-torii-1200.webp" srcset="/images/posts/hikawa-torii-640.webp 640w, /images/posts/hikawa-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="高円寺氷川神社の黒い鳥居と、奥に見える社殿">
+<figcaption>高円寺氷川神社の入口の鳥居（東京都杉並区）。写真：<a href="https://flickr.com/photos/65947222@N00/49290414916" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
 ### 気象神社ってどんな神社？
 * **【特徴】：** 高円寺氷川神社の境内に鎮座する、天気にまつわる日本で唯一の神社です。JR高円寺駅から徒歩2分ほどの、街なかにあります。
 * **【祭神】：** 八意思兼命（やごころおもいかねのみこと）。日本神話で、天照大御神が天岩戸に隠れて世の中が暗闇になったとき、岩戸を開けて外に戻すための知恵を考えた「知恵の神様」です。太陽を取り戻したことから、気象の神様としても知られています。
 * **【由緒】：** 始まりは1944年（昭和19年）、陸軍の気象部の敷地内に造られた神社でした。戦時中は天気が軍事行動に大きく影響したため、気象観測に携わる人たちが、正確な天気予報を祈願していたと言われています。戦後、高円寺氷川神社の境内に移されて、今に至ります。
 * **【太陽ちゃんのイチオシ解説】：** 気象に関わる仕事の方はもちろん、「結婚式の日は晴れてほしい」「大切なライブやイベントを晴れで迎えたい」という願いも多く寄せられているそうです。晴れてほしい日の前に参拝して、気持ちを整えるのもおすすめですよ☀️
 * **【公式案内】：** <a href="https://koenji-hikawa.com/item/" target="_blank" rel="noopener">高円寺氷川神社 公式サイト（授与品のご案内）</a>
+
+境内には、稲荷大明神をお祀りする小さなお社もあります。
+
+<figure class="photo">
+<img src="/images/posts/hikawa-haiden-1200.webp" srcset="/images/posts/hikawa-haiden-640.webp 640w, /images/posts/hikawa-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="「氷川神社」と書かれた提灯が下がる、石段の上の拝殿">
+<figcaption>高円寺氷川神社の拝殿。脇に「気象神社」へ向かう案内板が立っています。写真：<a href="https://flickr.com/photos/65947222@N00/49290424321" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/hikawa-inari-800.webp" srcset="/images/posts/hikawa-inari-480.webp 480w, /images/posts/hikawa-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1200" loading="lazy" decoding="async" alt="石の基壇の上に建つ小さな稲荷社と、赤いのぼり">
+<figcaption>境内にある稲荷大明神のお社。写真：<a href="https://flickr.com/photos/65947222@N00/49290428851" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ---
 
@@ -60,10 +77,20 @@ draft: false
 ※このほか、1月・6月だけ授与されるてるてる守り（金・銀）があると言われています。初穂料や授与の有無は変わることがあるため、参拝前に公式サイトで確認してくださいね。
 
 ### 照々みくじ
-てるてる坊主の姿をしたおみくじで、8色のてるてる坊主が入っています。ご祭神の八意思兼命が八つの気象現象を司るという言い伝えにちなんで作られていて、色ごとに意味が込められていると言われています。てるてる坊主に顔や願い事を書いて、境内のおみくじ掛けに結んでいく楽しみ方もあります。
+てるてる坊主の姿をしたおみくじで、8色のてるてる坊主が入っています。ご祭神の八意思兼命が八つの気象現象を司るという言い伝えにちなんで作られていて、色ごとに意味が込められていると言われています。てるてる坊主に顔や願い事を書いて、境内のおみくじ掛けに結んでいく楽しみ方もあります。境内の掛け所には、顔や願い事が書かれたカラフルなてるてる坊主がたくさん結ばれていて、見ているだけで楽しい気分になります。
+
+<figure class="photo">
+<img src="/images/posts/kisho-teruteru-1200.webp" srcset="/images/posts/kisho-teruteru-640.webp 640w, /images/posts/kisho-teruteru-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="絵馬掛けの板に、たくさんのカラフルなてるてる坊主が結ばれている">
+<figcaption>境内に結ばれたカラフルなてるてる坊主。写真：<a href="https://flickr.com/photos/65947222@N00/49290630307" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ### 下駄絵馬
-昔は、下駄を空に向かって投げて、落ちた向きで明日の天気を占っていたと言われています。気象神社の絵馬が下駄の形をしているのは、この風習にちなんでいます。映画の中にも、晴天祈願の下駄の絵馬が登場しています。
+昔は、下駄を空に向かって投げて、落ちた向きで明日の天気を占っていたと言われています。気象神社の絵馬が下駄の形をしているのは、この風習にちなんでいます。映画の中にも、晴天祈願の下駄の絵馬が登場しています。境内の絵馬掛けには、「脱！雨女」といった願い事や、太陽のイラストを描いた絵馬が並んでいます。
+
+<figure class="photo">
+<img src="/images/posts/kisho-ema-1200.webp" srcset="/images/posts/kisho-ema-640.webp 640w, /images/posts/kisho-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="「脱！雨女」などの願い事と太陽のイラストが書かれた絵馬">
+<figcaption>「気象神社」と書かれた絵馬。願い事や太陽のイラストが書かれています。写真：<a href="https://flickr.com/photos/65947222@N00/49289933238" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 2.0</a>（サイズ変更あり）</figcaption>
+</figure>
 
 ### 月替わりの御朱印
 高円寺氷川神社では、毎月デザインが変わる、カラフルな御朱印が人気です。書き置きでの授与と言われているので、御朱印帳に貼る用の紙を持っていくと安心です。

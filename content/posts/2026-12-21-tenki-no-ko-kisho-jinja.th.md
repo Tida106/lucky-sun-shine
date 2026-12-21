@@ -33,12 +33,29 @@ draft: false
 
 ## ☀️ ศาลเจ้าเคโชะ (ศาลเจ้าโคเอ็นจิ ฮิคาวะ) | ศาลเจ้าสภาพอากาศแห่งเดียวของญี่ปุ่น
 
+<figure class="photo">
+<img src="/images/posts/hikawa-torii-1200.webp" srcset="/images/posts/hikawa-torii-640.webp 640w, /images/posts/hikawa-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="โทริอิสีดำของศาลเจ้าโคเอ็นจิ ฮิคาวะ และอาคารศาลเจ้าที่อยู่ด้านหลัง">
+<figcaption>โทริอิทางเข้าศาลเจ้าโคเอ็นจิ ฮิคาวะ (เขตซูงินามิ โตเกียว). ภาพ: <a href="https://flickr.com/photos/65947222@N00/49290414916" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาดภาพ)</figcaption>
+</figure>
+
 ### เป็นศาลเจ้าแบบไหน
 * **【จุดเด่น】：** ตั้งอยู่ในบริเวณศาลเจ้าโคเอ็นจิ ฮิคาวะ เป็นศาลเจ้าเกี่ยวกับสภาพอากาศแห่งเดียวของญี่ปุ่น อยู่กลางเมือง เดินจากสถานี JR โคเอ็นจิประมาณ 2 นาที
 * **【เทพประธาน】：** ยาโกโคโระ โอโมอิคาเนะ โนะ มิโคโตะ เทพแห่งปัญญา ในเทพนิยายญี่ปุ่น เมื่อเทพีอามาเทราสึซ่อนตัวในถ้ำจนโลกมืดมิด พระองค์คิดอุบายให้เทพีกลับออกมา เพราะนำดวงอาทิตย์กลับคืนมา จึงเป็นที่รู้จักในฐานะเทพแห่งสภาพอากาศด้วย
 * **【ที่มา】：** เริ่มต้นเมื่อปี 1944 (โชวะ 19) ในพื้นที่ของกองพยากรณ์อากาศของกองทัพบก เพราะสภาพอากาศส่งผลต่อการปฏิบัติการทางทหารอย่างมาก จึงเล่ากันว่าผู้ทำงานตรวจวัดอากาศได้อธิษฐานขอให้พยากรณ์แม่นยำ หลังสงครามจึงย้ายมาอยู่ในบริเวณศาลเจ้าโคเอ็นจิ ฮิคาวะ จนถึงปัจจุบัน
 * **【คำแนะนำจากน้องตะวัน】：** นอกจากคนที่ทำงานเกี่ยวกับสภาพอากาศแล้ว ยังมีคนมาขอพรให้วันแต่งงาน คอนเสิร์ต หรืองานสำคัญแดดดีอีกมาก ลองไปไหว้ก่อนวันที่อยากให้ฟ้าใส เพื่อให้ใจสงบก็น่าสนใจนะคะ☀️
 * **【ข้อมูลทางการ】：** <a href="https://koenji-hikawa.com/item/" target="_blank" rel="noopener">เว็บไซต์ทางการของศาลเจ้าโคเอ็นจิ ฮิคาวะ (รายการเครื่องราง ภาษาญี่ปุ่น)</a>
+
+ในบริเวณศาลเจ้ายังมีศาลเจ้าเล็ก ๆ ที่บูชาเทพอินาริด้วย
+
+<figure class="photo">
+<img src="/images/posts/hikawa-haiden-1200.webp" srcset="/images/posts/hikawa-haiden-640.webp 640w, /images/posts/hikawa-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="ศาลาสักการะบนบันไดหิน มีโคมเขียนว่า "ศาลเจ้าฮิคาวะ"">
+<figcaption>ศาลาสักการะของศาลเจ้าโคเอ็นจิ ฮิคาวะ ข้าง ๆ มีป้ายบอกทางไปศาลเจ้าเคโชะ. ภาพ: <a href="https://flickr.com/photos/65947222@N00/49290424321" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาดภาพ)</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/hikawa-inari-800.webp" srcset="/images/posts/hikawa-inari-480.webp 480w, /images/posts/hikawa-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1200" loading="lazy" decoding="async" alt="ศาลเจ้าอินาริหลังเล็ก มีธงสีแดง">
+<figcaption>ศาลเจ้าอินาริในบริเวณศาลเจ้า. ภาพ: <a href="https://flickr.com/photos/65947222@N00/49290428851" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาดภาพ)</figcaption>
+</figure>
 
 ---
 
@@ -61,10 +78,20 @@ draft: false
 ※นอกจากนี้ เล่ากันว่ามีเทรุเทรุมาโมริสีทองและสีเงินให้เฉพาะเดือนมกราคมและมิถุนายน ราคาและการมีให้อาจเปลี่ยนแปลงได้ ก่อนไปโปรดตรวจสอบเว็บไซต์ทางการนะคะ
 
 ### เทรุเทรุโอมิคุจิ
-เซียมซีรูปตุ๊กตาเทรุเทรุโบซุ มีตุ๊กตา 8 สี เล่ากันว่าทำขึ้นตามความเชื่อที่ว่าเทพประธานดูแลปรากฏการณ์อากาศ 8 อย่าง และแต่ละสีมีความหมายของตัวเอง บางคนเขียนหน้าตาหรือคำอธิษฐานลงบนตุ๊กตา แล้วผูกไว้ในบริเวณศาลเจ้า
+เซียมซีรูปตุ๊กตาเทรุเทรุโบซุ มีตุ๊กตา 8 สี เล่ากันว่าทำขึ้นตามความเชื่อที่ว่าเทพประธานดูแลปรากฏการณ์อากาศ 8 อย่าง และแต่ละสีมีความหมายของตัวเอง บางคนเขียนหน้าตาหรือคำอธิษฐานลงบนตุ๊กตา แล้วผูกไว้ในบริเวณศาลเจ้ามีตุ๊กตาเทรุเทรุหลากสีที่วาดหน้าและเขียนคำอธิษฐานผูกไว้มากมาย แค่ได้มองก็ทำให้อารมณ์ดีขึ้น
+
+<figure class="photo">
+<img src="/images/posts/kisho-teruteru-1200.webp" srcset="/images/posts/kisho-teruteru-640.webp 640w, /images/posts/kisho-teruteru-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="ตุ๊กตาเทรุเทรุโบซุหลากสีสันผูกไว้บนแผ่นไม้จำนวนมาก">
+<figcaption>ตุ๊กตาเทรุเทรุโบซุหลากสีที่ผูกไว้ในบริเวณศาลเจ้า. ภาพ: <a href="https://flickr.com/photos/65947222@N00/49290630307" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาดภาพ)</figcaption>
+</figure>
 
 ### เอมะรูปเกี๊ยะ
-เล่ากันว่าสมัยก่อนผู้คนโยนเกี๊ยะขึ้นฟ้า แล้วดูทิศทางที่ตกลงมาเพื่อทำนายอากาศของวันพรุ่งนี้ เอมะของศาลเจ้าเคโชะจึงทำเป็นรูปเกี๊ยะตามธรรมเนียมนี้ ในหนังก็มีเอมะรูปเกี๊ยะสำหรับขอให้ฟ้าใสปรากฏอยู่ด้วย
+เล่ากันว่าสมัยก่อนผู้คนโยนเกี๊ยะขึ้นฟ้า แล้วดูทิศทางที่ตกลงมาเพื่อทำนายอากาศของวันพรุ่งนี้ เอมะของศาลเจ้าเคโชะจึงทำเป็นรูปเกี๊ยะตามธรรมเนียมนี้ ในหนังก็มีเอมะรูปเกี๊ยะสำหรับขอให้ฟ้าใสปรากฏอยู่ด้วยที่ราวแขวนเอมะในบริเวณศาลเจ้า จะเห็นเอมะที่เขียนคำอธิษฐานอย่าง "ขอหายจากสาวฝน!" และเอมะที่วาดรูปดวงอาทิตย์
+
+<figure class="photo">
+<img src="/images/posts/kisho-ema-1200.webp" srcset="/images/posts/kisho-ema-640.webp 640w, /images/posts/kisho-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="เอมะที่เขียนคำอธิษฐานอย่าง "ขอหายจากสาวฝน!" และรูปดวงอาทิตย์">
+<figcaption>เอมะที่เขียนว่า "ศาลเจ้าเคโชะ" มีคำอธิษฐานและรูปดวงอาทิตย์. ภาพ: <a href="https://flickr.com/photos/65947222@N00/49289933238" rel="noopener" target="_blank">Wei-Te Wong</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener" target="_blank">CC BY-SA 2.0</a> (ปรับขนาดภาพ)</figcaption>
+</figure>
 
 ### โกชูอินที่เปลี่ยนทุกเดือน
 ศาลเจ้าโคเอ็นจิ ฮิคาวะ ได้รับความนิยมจากโกชูอินหลากสีสันที่เปลี่ยนลายทุกเดือน เล่ากันว่าให้เป็นแบบกระดาษที่เขียนไว้ล่วงหน้า จึงควรเตรียมวิธีนำไปติดสมุดโกชูอินไปด้วย

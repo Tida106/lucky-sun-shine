@@ -33,12 +33,29 @@ draft: false
 
 ## ☀️ 氣象神社（高円寺氷川神社）｜日本唯一的「天氣神社」
 
+<figure class="photo">
+<img src="/images/posts/hikawa-torii-1200.webp" srcset="/images/posts/hikawa-torii-640.webp 640w, /images/posts/hikawa-torii-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="高円寺氷川神社的黑色鳥居，後方可見社殿">
+<figcaption>高円寺氷川神社入口的鳥居（東京都杉並區）。照片：<a href="https://flickr.com/photos/65947222@N00/49290414916" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整大小）</figcaption>
+</figure>
+
 ### 是什麼樣的神社？
 * **【特色】：** 位在高円寺氷川神社境內，是日本唯一與天氣有關的神社。位在市區，從 JR 高円寺站步行約 2 分鐘。
 * **【祭神】：** 八意思兼命（やごころおもいかねのみこと）。日本神話中，天照大御神躲進天岩戶、世界陷入黑暗時，他想出了讓祂重回世間的智慧，是「智慧之神」。因為讓太陽重現，也被稱為氣象之神。
 * **【由來】：** 1944 年（昭和 19 年）建於陸軍氣象部的園區內。戰時天氣對軍事行動影響很大，相傳從事氣象觀測的人們曾在此祈求天氣預報準確。戰後遷至高円寺氷川神社境內，延續至今。
 * **【太陽醬的推薦重點】：** 除了氣象相關工作的人，也有很多人為了「婚禮當天要放晴」「重要的演唱會或活動要放晴」而來祈願。在希望放晴的日子之前來參拜，讓心情安定下來也很不錯☀️
 * **【官方資訊】：** <a href="https://koenji-hikawa.com/item/" target="_blank" rel="noopener">高円寺氷川神社 官方網站（授與品介紹，日文）</a>
+
+境內也有一座供奉稻荷大明神的小社。
+
+<figure class="photo">
+<img src="/images/posts/hikawa-haiden-1200.webp" srcset="/images/posts/hikawa-haiden-640.webp 640w, /images/posts/hikawa-haiden-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="掛著寫有「氷川神社」燈籠的石階上方拜殿">
+<figcaption>高円寺氷川神社的拜殿。旁邊立著前往「氣象神社」的指示牌。照片：<a href="https://flickr.com/photos/65947222@N00/49290424321" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整大小）</figcaption>
+</figure>
+
+<figure class="photo">
+<img src="/images/posts/hikawa-inari-800.webp" srcset="/images/posts/hikawa-inari-480.webp 480w, /images/posts/hikawa-inari-800.webp 800w" sizes="(min-width: 768px) 400px, 100vw" width="800" height="1200" loading="lazy" decoding="async" alt="紅色旗幟與小型稻荷社">
+<figcaption>境內的稻荷大明神小社。照片：<a href="https://flickr.com/photos/65947222@N00/49290428851" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整大小）</figcaption>
+</figure>
 
 ---
 
@@ -61,10 +78,20 @@ draft: false
 ※另外，相傳 1 月與 6 月限定授與金色與銀色的照照守。初穗料與是否授與可能會改變，出發前請先查看官方網站。
 
 ### 照照籤
-這是晴天娃娃造型的籤，裡面有 8 種顏色的晴天娃娃。相傳是依據祭神八意思兼命掌管八種氣象現象的說法而製作，每種顏色都有各自的意義。也有人會在晴天娃娃上畫臉、寫願望，再綁在境內。
+這是晴天娃娃造型的籤，裡面有 8 種顏色的晴天娃娃。相傳是依據祭神八意思兼命掌管八種氣象現象的說法而製作，每種顏色都有各自的意義。也有人會在晴天娃娃上畫臉、寫願望，再綁在境內。境內綁著許多畫了臉、寫了願望的彩色晴天娃娃，光是看著就讓人心情變好。
+
+<figure class="photo">
+<img src="/images/posts/kisho-teruteru-1200.webp" srcset="/images/posts/kisho-teruteru-640.webp 640w, /images/posts/kisho-teruteru-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="許多彩色晴天娃娃綁在板子上">
+<figcaption>綁在境內的彩色晴天娃娃。照片：<a href="https://flickr.com/photos/65947222@N00/49290630307" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整大小）</figcaption>
+</figure>
 
 ### 木屐繪馬
-相傳古時候人們會把木屐往天上拋，用落地的方向占卜明天的天氣。氣象神社的繪馬做成木屐形狀，就是來自這個習俗。電影中也出現了祈求晴天的木屐繪馬。
+相傳古時候人們會把木屐往天上拋，用落地的方向占卜明天的天氣。氣象神社的繪馬做成木屐形狀，就是來自這個習俗。電影中也出現了祈求晴天的木屐繪馬。境內的繪馬架上，掛著寫了「脫離雨女！」等願望，以及畫著太陽插圖的繪馬。
+
+<figure class="photo">
+<img src="/images/posts/kisho-ema-1200.webp" srcset="/images/posts/kisho-ema-640.webp 640w, /images/posts/kisho-ema-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="寫有「脫離雨女！」等願望與太陽插圖的繪馬">
+<figcaption>印著「氣象神社」的繪馬，寫著願望與太陽插圖。照片：<a href="https://flickr.com/photos/65947222@N00/49289933238" rel="noopener" target="_blank">Wei-Te Wong</a>／Wikimedia Commons、<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 2.0</a>（已調整大小）</figcaption>
+</figure>
 
 ### 每月更換的御朱印
 高円寺氷川神社的御朱印每個月都會換設計，色彩繽紛很受歡迎。相傳是以書寫好的紙張授與，建議帶著可以貼在御朱印帳上的方法前往。
