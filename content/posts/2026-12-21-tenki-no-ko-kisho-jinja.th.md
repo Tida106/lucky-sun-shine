@@ -5,6 +5,7 @@ date: "2026-12-21"
 category: "powerspots"
 tags: ["ศาลเจ้าเคโชะ", "ศาลเจ้าโคเอ็นจิ ฮิคาวะ", "Weathering With You", "ตามรอยอนิเมะ", "เครื่องราง", "ขอให้ฟ้าใส", "ศาลเจ้าอาซาฮิ อินาริ"]
 slug: "tenki-no-ko-kisho-jinja"
+cardImage: "/images/cards/tenki-no-ko-kisho-jinja-wide.webp"
 author: "ซันจัง"
 draft: false
 ---

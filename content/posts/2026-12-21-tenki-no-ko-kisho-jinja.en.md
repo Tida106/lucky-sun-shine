@@ -5,6 +5,7 @@ date: "2026-12-21"
 category: "powerspots"
 tags: ["Kisho Shrine", "Koenji Hikawa Shrine", "Weathering With You", "Pilgrimage", "Lucky Charms", "Sunny Weather", "Asahi Inari Shrine"]
 slug: "tenki-no-ko-kisho-jinja"
+cardImage: "/images/cards/tenki-no-ko-kisho-jinja-wide.webp"
 author: "Sun-chan"
 draft: false
 ---

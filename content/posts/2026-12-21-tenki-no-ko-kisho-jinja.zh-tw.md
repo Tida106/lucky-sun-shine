@@ -5,6 +5,7 @@ date: "2026-12-21"
 category: "powerspots"
 tags: ["氣象神社", "高円寺氷川神社", "天氣之子", "聖地巡禮", "御守", "晴天祈願", "朝日稻荷神社"]
 slug: "tenki-no-ko-kisho-jinja"
+cardImage: "/images/cards/tenki-no-ko-kisho-jinja-wide.webp"
 author: "太陽醬"
 draft: false
 ---
