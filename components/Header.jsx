@@ -148,7 +148,7 @@ export default function Header({
         <Link prefetch={false} href={t.home} className="group inline-flex items-center shrink-0" aria-label={t.logoAria}>
           <Logo
             size={28}
-            wordmarkClassName="text-sm sm:text-base md:text-lg group-hover:text-amber-700 transition-colors"
+            wordmarkClassName="text-lg group-hover:text-amber-700 transition-colors"
             className="transition-transform group-hover:[&_svg]:rotate-12 [&_svg]:transition-transform [&_svg]:duration-500"
           />
         </Link>
