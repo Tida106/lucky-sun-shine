@@ -12,6 +12,7 @@ import Sparkles from '@/components/icons/Sparkles';
 import SunDivider from '@/components/SunDivider';
 import ScrollReveal from '@/components/ScrollReveal';
 import PositiveBanner from '@/components/PositiveBanner';
+import CrystalBall from '@/components/CrystalBall';
 import WinterBand from '@/components/WinterBand';
 import SunMascot from '@/components/SunMascot';
 import RotatingSpeechBubble from '@/components/RotatingSpeechBubble';
@@ -509,6 +510,7 @@ export default function HomePage() {
       </ScrollReveal>
       </div>
 
+      <div className="flow-root bg-[#D3EFFF] [box-shadow:0_0_0_100vmax_#D3EFFF] [clip-path:inset(0_-100vmax)]">
       <SunDivider />
 
       {/* 🔮 九星気学 本命星診断への導線 */}
@@ -518,26 +520,26 @@ export default function HomePage() {
         </div>
         <Link prefetch={false}
           href="/kyusei/"
-          className="group block rounded-2xl overflow-hidden border border-violet-200 bg-gradient-to-br from-violet-50 via-white to-amber-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+          className="group block rounded-2xl overflow-hidden border-2 border-[#E0A82E] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
         >
           <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
             <div className="flex items-center justify-center">
               <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
-                🔮
+                <CrystalBall className="w-14 h-14 md:w-16 md:h-16" />
               </div>
             </div>
             <div>
-              <p className="inline-flex items-center gap-2 text-violet-700 text-xs font-bold tracking-widest">
-                <Sparkles className="w-4 h-4 text-violet-600" />
+              <p className="inline-flex items-center gap-2 text-sky-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-sky-600" />
                 <span>NEW</span>
               </p>
-              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-violet-700 transition-colors">
+              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
                 九星気学 本命星診断
               </h3>
               <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
                 生年月日を入れるだけで、あなたの本命星・性格・ラッキーストーン・今年の吉方位がわかるよ☀️
               </p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-violet-700 group-hover:underline">
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-sky-700 group-hover:underline">
                 本命星を調べる
                 <span aria-hidden="true">→</span>
               </span>
@@ -547,6 +549,7 @@ export default function HomePage() {
       </div>
 
       <SunDivider />
+      </div>
 
       {/* Categories */}
       <div className="bg-[#F3EEFB] [box-shadow:0_0_0_100vmax_#F3EEFB] [clip-path:inset(0_-100vmax)]">
