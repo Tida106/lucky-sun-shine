@@ -45,6 +45,8 @@ Note: the models have not been officially confirmed. These are theories shared b
 * **History:** The shrine began in 1944 inside the grounds of the army's weather department. Weather strongly affected wartime operations, and the staff who made observations are said to have prayed for accurate forecasts. After the war it was moved into Koenji Hikawa Shrine, where it stands today.
 * **Sun-chan's tip:** People pray here for sunny weddings, concerts and big events, as well as for work related to weather. Visiting before a day you want to be sunny is a nice way to set your mind at ease ☀️
 * **Official info:** <a href="https://koenji-hikawa.com/item/" target="_blank" rel="noopener">Koenji Hikawa Shrine official site (offerings list, in Japanese)</a>
+* **Kisho Shrine page:** <a href="https://koenji-hikawa.com/kisho_jinja/" target="_blank" rel="noopener">Koenji Hikawa Shrine official site, Kisho Shrine page (in Japanese)</a>
+* **Further reading:** <a href="https://co-trip.jp/article/578004" target="_blank" rel="noopener">Kotrip: "Kisho Shrine, Japan's only weather shrine" (in Japanese, published 2022, so prices and hours may have changed)</a>
 
 There is also a small shrine to the god Inari in the grounds.
 
