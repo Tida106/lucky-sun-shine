@@ -352,7 +352,7 @@ export default function HomePage() {
           </Link>
 
           {/* 🥈 2位 */}
-          <Link prefetch={false} href="/blog/zodiac-guardian-stone-chart/" className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/zodiac-guardian-stone-chart/" className="group block rounded-2xl border-2 border-sky-400 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">2位</span></div>
             <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">星座で選ぶ定番</div>
             <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-sky-700 transition-colors">
@@ -364,7 +364,7 @@ export default function HomePage() {
           </Link>
 
           {/* 🥉 3位 */}
-          <Link prefetch={false} href="/blog/fengshui-direction-stones/" className="group block rounded-2xl border-2 border-pink-300 bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/fengshui-direction-stones/" className="group block rounded-2xl border-2 border-pink-400 bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥉</span><span className="text-sm font-extrabold text-orange-700">3位</span></div>
             <div className="text-[11px] font-bold tracking-widest text-pink-700 mb-1">風水の定番早見表</div>
             <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-pink-700 transition-colors">
@@ -376,7 +376,7 @@ export default function HomePage() {
           </Link>
 
           {/* 🏅 4位 */}
-          <Link prefetch={false} href="/blog/amulet-accessories-shrines/" className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/amulet-accessories-shrines/" className="group block rounded-2xl border-2 border-emerald-400 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-emerald-700">4位</span></div>
             <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">神社で選ぶ定番</div>
             <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-emerald-700 transition-colors">
@@ -388,7 +388,7 @@ export default function HomePage() {
           </Link>
 
           {/* 🏅 5位 */}
-          <Link prefetch={false} href="/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-orange-400 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-sky-700">5位</span></div>
             <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">浄化の定番アイテム</div>
             <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-orange-700 transition-colors">
