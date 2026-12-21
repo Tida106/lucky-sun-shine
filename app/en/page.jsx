@@ -364,7 +364,7 @@ export default function EnHomePage() {
         </div>
         <Link prefetch={false}
           href="/en/kyusei/"
-          className="group block rounded-2xl overflow-hidden border-2 border-[#E0A82E] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+          className="group block rounded-2xl overflow-hidden border-2 border-[#F08FB0] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
         >
           <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
             <div className="flex items-center justify-center">
