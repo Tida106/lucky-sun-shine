@@ -628,7 +628,7 @@ export default function HomePage() {
       </ScrollReveal>
 
       {/* 目的から探す — 6部作の purpose ハブ */}
-      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E8F3FB] [box-shadow:0_0_0_100vmax_#E8F3FB] [clip-path:inset(0_-100vmax)]">
+      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FFEAF2] [box-shadow:0_0_0_100vmax_#FFEAF2] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>叶えたい運から選んでみて✨</SunSpeechBubble>
         </div>

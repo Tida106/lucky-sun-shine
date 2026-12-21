@@ -479,7 +479,7 @@ export default function ZhTwHomePage() {
       </ScrollReveal>
 
       {/* Find by Purpose */}
-      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E8F3FB] [box-shadow:0_0_0_100vmax_#E8F3FB] [clip-path:inset(0_-100vmax)]">
+      <ScrollReveal as="section" delay={50} className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FFEAF2] [box-shadow:0_0_0_100vmax_#FFEAF2] [clip-path:inset(0_-100vmax)]">
         <div className="mb-5">
           <SunSpeechBubble>依想要的運氣來挑選✨</SunSpeechBubble>
         </div>
