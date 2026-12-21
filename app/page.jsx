@@ -552,7 +552,7 @@ export default function HomePage() {
       </div>
 
       {/* Categories */}
-      <div className="bg-[#F3EEFB] [box-shadow:0_0_0_100vmax_#F3EEFB] [clip-path:inset(0_-100vmax)]">
+      <div className="bg-[#F8F3FF] [box-shadow:0_0_0_100vmax_#F8F3FF] [clip-path:inset(0_-100vmax)]">
         <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-10 md:py-12">
           <div className="mb-5">
             <SunSpeechBubble>どこから運気上げる？</SunSpeechBubble>
