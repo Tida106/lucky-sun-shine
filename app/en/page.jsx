@@ -291,7 +291,7 @@ export default function EnHomePage() {
           <Link prefetch={false} href="/en/blog/birthday-stone-365/" className="group block rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥇</span><span className="text-sm font-extrabold text-amber-700">#1</span></div>
             <div className="text-[11px] font-bold tracking-widest text-amber-700 mb-1">A CLASSIC TO START WITH</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-amber-700 transition-colors">
               365 Days of Birthstones
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
@@ -300,50 +300,50 @@ export default function EnHomePage() {
           </Link>
 
           {/* 🥈 #2 */}
-          <Link prefetch={false} href="/en/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/en/blog/zodiac-guardian-stone-chart/" className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">#2</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">PURIFICATION STAPLE</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
-              Crushed Stones Guide
+            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">FIND YOUR ZODIAC STONE</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-sky-700 transition-colors">
+              Zodiac Guardian Stones and Birthstones Chart
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              From purification to interior design. The essential item to extend your stone's life.
+              Guardian and compatible stones for all 12 signs, Aries to Pisces, in one quick chart.
             </p>
           </Link>
 
           {/* 🥉 #3 */}
-          <Link prefetch={false} href="/en/blog/bad-combination-stones/" className="group block rounded-2xl border-2 border-slate-300 bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/en/blog/fengshui-direction-stones/" className="group block rounded-2xl border-2 border-pink-300 bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥉</span><span className="text-sm font-extrabold text-orange-700">#3</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-slate-600 mb-1">GOOD TO KNOW</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-slate-700 transition-colors">
-              Bad Stone Combinations?
+            <div className="text-[11px] font-bold tracking-widest text-pink-700 mb-1">FENG SHUI QUICK CHART</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-pink-700 transition-colors">
+              Feng Shui Stones by Direction
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              The truth about stones that supposedly don't mix. The right knowledge to keep your luck up.
+              Eight directions × five elements × wishes. A placement guide so you never wonder where to put them.
             </p>
           </Link>
 
           {/* 🏅 #4 */}
-          <Link prefetch={false} href="/en/blog/fengshui-room-stones/" className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/en/blog/amulet-accessories-shrines/" className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-emerald-700">#4</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">FOR EVERY ROOM</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
-              Feng Shui Stones by Room
+            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">CHOOSE BY SHRINE</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-emerald-700 transition-colors">
+              10 Shrines with Wearable Lucky Charms
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              Living room, bedroom, kitchen. A quick chart for placing selected stones in 7 spaces.
+              Rings, necklaces and bracelets: shrines that offer lucky charms (omamori) you can wear and carry.
             </p>
           </Link>
 
           {/* 🏅 #5 */}
-          <Link prefetch={false} href="/en/blog/genkan-powerstone-guide/" className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/en/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-sky-700">#5</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">FOR YOUR ENTRANCE</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-orange-700 transition-colors">
-              Entrance Crystals Guide
+            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">PURIFICATION STAPLE</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-orange-700 transition-colors">
+              Sazare-ishi Guide: Uses and Lifespan
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              Invite good energy and block the bad. How to choose and place stones at your entrance.
+              From purification to interior and charm use, plus when to replace and how to dispose of them.
             </p>
           </Link>
         </div>

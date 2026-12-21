@@ -295,7 +295,7 @@ export default function ZhTwHomePage() {
           <Link prefetch={false} href={bl('birthday-stone-365')} className="group block rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥇</span><span className="text-sm font-extrabold text-amber-700">第1名</span></div>
             <div className="text-[11px] font-bold tracking-widest text-amber-700 mb-1">首先必讀的經典！</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-amber-700 transition-colors">
               365天誕生石一覽
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
@@ -304,50 +304,50 @@ export default function ZhTwHomePage() {
           </Link>
 
           {/* 🥈 #2 */}
-          <Link prefetch={false} href={bl('sazare-ishi-guide')} className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href={bl('zodiac-guardian-stone-chart')} className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">第2名</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">淨化的經典道具</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
-              碎石（Sazare-ishi）使用完全指南
+            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">依星座挑選的經典</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-sky-700 transition-colors">
+              12星座守護石・誕生石早見表
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              從能量石淨化到室內裝飾，延長石頭壽命的必備物品。
+              牡羊座到雙魚座的守護石、相合石一覽。找到屬於你星座的守護石。
             </p>
           </Link>
 
           {/* 🥉 #3 */}
-          <Link prefetch={false} href={bl('bad-combination-stones')} className="group block rounded-2xl border-2 border-slate-300 bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href={bl('fengshui-direction-stones')} className="group block rounded-2xl border-2 border-pink-300 bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥉</span><span className="text-sm font-extrabold text-orange-700">第3名</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-slate-600 mb-1">必知的基礎知識</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-slate-700 transition-colors">
-              NG的搭配組合？
+            <div className="text-[11px] font-bold tracking-widest text-pink-700 mb-1">風水的經典速查表</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-pink-700 transition-colors">
+              依方位擺放的能量石速查表
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              傳說「相剋」的石頭真相，以及不降低運氣的正確知識。
+              八方位 × 五行 × 願望別。擺放位置不再猶豫的配置指南。
             </p>
           </Link>
 
           {/* 🏅 #4 */}
-          <Link prefetch={false} href={bl('fengshui-room-stones')} className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href={bl('amulet-accessories-shrines')} className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-emerald-700">第4名</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">居家布置的經典</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
-              依房間擺放的風水能量石
+            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">依神社挑選的經典</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-emerald-700 transition-colors">
+              有飾品型御守的神社10選
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              客廳、臥室、廚房。7個空間與精選石頭的擺放速查表。
+              整理戒指、項鍊、手環等可以戴在身上隨身攜帶的御守，以及授與的神社。
             </p>
           </Link>
 
           {/* 🏅 #5 */}
-          <Link prefetch={false} href={bl('genkan-powerstone-guide')} className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href={bl('sazare-ishi-guide')} className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-sky-700">第5名</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">玄關布置的經典</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-orange-700 transition-colors">
-              玄關能量石完全指南
+            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">淨化的經典道具</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-orange-700 transition-colors">
+              碎石（Sazare-ishi）使用完全指南
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              迎進好氣、擋住壞氣。從依目的挑選到擺放方式。
+              從淨化、居家擺飾到護身用法，連更換時機與處理方式都一次看懂。
             </p>
           </Link>
         </div>

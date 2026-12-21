@@ -334,7 +334,7 @@ export default function HomePage() {
             ✨ 定番の人気記事
           </h2>
           <p className="mt-3 text-sm md:text-base text-ink-700">
-            Lucky Sun Shineの定番記事を、編集部がピックアップしました！
+            直近3か月でよく読まれた記事を、アクセスの多い順に並べました。
           </p>
         </div>
         {/* TOP5に合わせて grid の列数を調整 (スマホ1列, タブレット2列, PC3列) */}
@@ -343,7 +343,7 @@ export default function HomePage() {
           <Link prefetch={false} href="/blog/birthday-stone-365/" className="group block rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥇</span><span className="text-sm font-extrabold text-amber-700">1位</span></div>
             <div className="text-[11px] font-bold tracking-widest text-amber-700 mb-1">まず読みたい定番！</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-amber-700 transition-colors">
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-amber-700 transition-colors">
               365日の誕生石一覧
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
@@ -352,50 +352,50 @@ export default function HomePage() {
           </Link>
 
           {/* 🥈 2位 */}
-          <Link prefetch={false} href="/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/zodiac-guardian-stone-chart/" className="group block rounded-2xl border-2 border-sky-300 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">2位</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">浄化の定番アイテム</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
-              さざれ石の使い方完全ガイド
+            <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">星座で選ぶ定番</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-sky-700 transition-colors">
+              12星座の守護石・誕生石早見表
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              パワーストーンの浄化からインテリアまで。石の寿命を延ばす必須アイテム。
+              牡羊座〜魚座の守護石・相性石を早見表で一覧。あなたの星座の守り石を見つけよう。
             </p>
           </Link>
 
           {/* 🥉 3位 */}
-          <Link prefetch={false} href="/blog/bad-combination-stones/" className="group block rounded-2xl border-2 border-slate-300 bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/fengshui-direction-stones/" className="group block rounded-2xl border-2 border-pink-300 bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🥉</span><span className="text-sm font-extrabold text-orange-700">3位</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-slate-600 mb-1">知っておきたい基礎知識</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-slate-700 transition-colors">
-              NGな組み合わせって？
+            <div className="text-[11px] font-bold tracking-widest text-pink-700 mb-1">風水の定番早見表</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-pink-700 transition-colors">
+              方角別パワーストーン早見表
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              「相性が悪い」と言われる石の真実。運気を下げないための正しい知識。
+              八方位×五行×願い別。置き場所で迷わない配置ガイド。
             </p>
           </Link>
 
           {/* 🏅 4位 */}
-          <Link prefetch={false} href="/blog/fengshui-room-stones/" className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/amulet-accessories-shrines/" className="group block rounded-2xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 via-teal-50 to-emerald-100 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-emerald-700">4位</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">お部屋づくりの定番</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
-              風水で部屋別に置くパワーストーン
+            <div className="text-[11px] font-bold tracking-widest text-emerald-700 mb-1">神社で選ぶ定番</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-emerald-700 transition-colors">
+              アクセサリー型のお守りがある神社10選
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              リビング、寝室、キッチン。7つの空間と厳選石の配置早見表。
+              指輪・ネックレス・ブレスレット別に、身につけて持ち歩けるお守りを授与する神社をまとめました。
             </p>
           </Link>
 
           {/* 🏅 5位 */}
-          <Link prefetch={false} href="/blog/genkan-powerstone-guide/" className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+          <Link prefetch={false} href="/blog/sazare-ishi-guide/" className="group block rounded-2xl border-2 border-orange-300 bg-gradient-to-br from-orange-50 via-amber-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><span className="text-4xl drop-shadow-sm">🏅</span><span className="text-sm font-extrabold text-sky-700">5位</span></div>
-            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">玄関づくりの定番</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-orange-700 transition-colors">
-              玄関のパワーストーン完全ガイド
+            <div className="text-[11px] font-bold tracking-widest text-orange-700 mb-1">浄化の定番アイテム</div>
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-orange-700 transition-colors">
+              さざれ石の使い方と寿命のサイン
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
-              良い気を呼び込み悪い気を防ぐ。目的別の選び方から置き方まで。
+              浄化・インテリア・お守りの使い方から、交換時期・処分の仕方まで。
             </p>
           </Link>
 
@@ -403,7 +403,7 @@ export default function HomePage() {
           <Link prefetch={false} href="/blog/lucky-stones-2027/" className="group block rounded-2xl border-4 border-violet-500 bg-gradient-to-br from-violet-50 via-fuchsia-50 to-rose-50 p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-2 mb-3"><img src="/images/mascot-sheep-2027.png" alt="" width="360" height="358" loading="lazy" decoding="async" className="w-14 h-14 object-contain drop-shadow-sm" /><span className="text-sm font-extrabold text-violet-700">NEW</span></div>
             <div className="text-[11px] font-bold tracking-widest text-violet-700 mb-1">来年に備える一本</div>
-            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-violet-700 transition-colors">
+            <h3 className="font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-violet-700 transition-colors">
               2027年の運勢と開運パワーストーン
             </h3>
             <p className="mt-3 text-sm text-ink-700 leading-relaxed">
