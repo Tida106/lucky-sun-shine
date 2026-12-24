@@ -440,7 +440,7 @@ export default function HomePage() {
             ⛩️ まず行きたいパワースポット
           </h2>
           <p className="mt-2 text-sm md:text-base text-ink-700">
-            縁結びや心を整えたい日に。行きやすい神社を、編集部が選びました。
+            縁結びや心を整えたい日に。行きやすい神社を集めました。
           </p>
         </div>
         <div className="grid gap-6 lg:gap-8">

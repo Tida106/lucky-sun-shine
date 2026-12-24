@@ -5,18 +5,18 @@ import { getCategory, getCategoryTitle } from '@/lib/categories';
 import CategoryIcon from './CategoryIcon';
 import SunOrnament from './icons/SunOrnament';
 
-// Display name is "編集部おすすめ" — the underlying list is a curated
+// Display name is "おすすめ" — the underlying list is a curated
 // editorial pick (lib/featured.js), not real popularity data. The component
 // name is kept as `PopularPosts` for git-blame continuity; the user-facing
 // label is what matters and is set in the default `heading` prop.
-export default function PopularPosts({ limit = 5, heading = '編集部おすすめ', locale = 'ja' }) {
+export default function PopularPosts({ limit = 5, heading = 'おすすめ', locale = 'ja' }) {
   const isEn = locale === 'en';
   const isZhTw = locale === 'zh-tw';
   const isTh = locale === 'th';
 
   // 英語・繁体中文環境の場合は見出しを切り替える
-  const displayHeading = heading === '編集部おすすめ'
-    ? (isTh ? 'บทความแนะนำจากกองบรรณาธิการ' : isZhTw ? '編輯部精選' : isEn ? "Editor's Picks" : heading)
+  const displayHeading = heading === 'おすすめ'
+    ? (isTh ? 'บทความแนะนำ' : isZhTw ? '推薦文章' : isEn ? 'Recommended' : heading)
     : heading;
 
   // ロケールを渡して記事を取得する（未翻訳の記事は自動で除外される）

@@ -59,7 +59,7 @@ const T = {
   en: {
     prefix: '/en',
     heading: '⛩️ Power Spots to Visit First',
-    sub: 'For days you want love luck or a calmer mind. Easy-to-visit shrines, picked by our editors.',
+    sub: 'For days you want love luck or a calmer mind. Easy-to-visit shrines, picked just for you.',
     more: 'See more power spots →',
     groupTitles: [{ title: '🎯 Choose by Purpose', sub: 'Find shrines by your wish or theme' }, { title: '🗾 Choose by Area', sub: 'From north to south, pick a region' }],
     hubLabels: { 'shrine-kinun-guide': '💰 Money Luck', 'shrine-enmusubi-guide': '💕 Love & Bonds', 'shrine-gakugyo-guide': '📚 Study & Exams', 'shrine-kenko-guide': '🍑 Health & Protection', 'shrine-milestone-guide': '🌅 Life Milestones', 'shrine-shigoto-guide': '🏹 Career & Success', 'shrine-anime-guide': '🎬 Anime Pilgrimage', 'shrine-tohoku-hokkaido-guide': '❄️ Tohoku & Hokkaido', 'shrine-kanto-guide': '🗼 Kanto', 'shrine-chubu-guide': '🏔️ Chubu', 'shrine-kansai-guide': '🏯 Kansai', 'shrine-chugoku-shikoku-guide': '🌊 Chugoku & Shikoku', 'shrine-kyushu-guide': '🌺 Kyushu & Okinawa' },
@@ -85,7 +85,7 @@ const T = {
   'zh-tw': {
     prefix: '/zh-tw',
     heading: '⛩️ 先去這裡！能量景點',
-    sub: '想求好姻緣、想讓心安定下來的日子，編輯部精選了好去的神社。',
+    sub: '想求好姻緣、想讓心安定下來的日子，精選了好去的神社。',
     more: '看更多能量景點 →',
     groupTitles: [{ title: '🎯 依願望挑選', sub: '用心願與主題找神社' }, { title: '🗾 依地區挑選', sub: '由北到南，找想去的地方' }],
     hubLabels: { 'shrine-kinun-guide': '💰 財運', 'shrine-enmusubi-guide': '💕 結緣', 'shrine-gakugyo-guide': '📚 學業', 'shrine-kenko-guide': '🍑 健康・消災解厄', 'shrine-milestone-guide': '🌅 人生轉捩點', 'shrine-shigoto-guide': '🏹 事業運・升遷', 'shrine-anime-guide': '🎬 動漫聖地', 'shrine-tohoku-hokkaido-guide': '❄️ 東北・北海道', 'shrine-kanto-guide': '🗼 關東', 'shrine-chubu-guide': '🏔️ 中部', 'shrine-kansai-guide': '🏯 關西', 'shrine-chugoku-shikoku-guide': '🌊 中國・四國', 'shrine-kyushu-guide': '🌺 九州・沖繩' },

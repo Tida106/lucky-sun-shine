@@ -287,7 +287,7 @@ export default function ZhTwHomePage() {
             ✨ 經典人氣文章
           </h2>
           <p className="mt-3 text-sm md:text-base text-ink-700">
-            編輯部精選的 Lucky Sun Shine 經典文章！
+            精選的 Lucky Sun Shine 經典文章！
           </p>
         </div>
         <div className="grid gap-4 md:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
