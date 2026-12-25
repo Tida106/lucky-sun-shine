@@ -1,8 +1,8 @@
 // 電話占いデスティニー（A8.net経由）の共通CTAコンポーネント。
 // パワースポット記事・九星気学診断ページなど、複数箇所から同じ
 // アフィリエイトリンクを使うためここに共通化している。
-const A8_LINK = 'https://px.a8.net/svt/ejp?a8mat=4BCJJV+2W6VN6+1SZG+5ZMCI';
-const A8_IMPRESSION = 'https://www14.a8.net/0.gif?a8mat=4BCJJV+2W6VN6+1SZG+5ZMCI';
+export const A8_LINK = 'https://px.a8.net/svt/ejp?a8mat=4BCJJV+2W6VN6+1SZG+5ZMCI';
+export const A8_IMPRESSION = 'https://www14.a8.net/0.gif?a8mat=4BCJJV+2W6VN6+1SZG+5ZMCI';
 
 export default function PhoneFortuneCTA({
   lead,

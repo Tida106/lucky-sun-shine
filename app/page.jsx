@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getAllPosts } from '@/lib/posts';
 import { mainCategories as categories } from '@/lib/categories';
 import PostCard from '@/components/PostCard';
+import { A8_LINK, A8_IMPRESSION } from '@/components/PhoneFortuneCTA';
 import Year2027Band from '@/components/Year2027Band';
 import PopularPosts from '@/components/PopularPosts';
 import CategoryIcon from '@/components/CategoryIcon';
@@ -520,14 +521,15 @@ export default function HomePage() {
         <div className="flex justify-center mb-8 md:mb-11">
           <SunSpeechBubble mascotSrc="/images/mascot-sun-good.png" size={80} large>あなたの事を知るのに役に立つかも</SunSpeechBubble>
         </div>
+        <div className="grid gap-4 md:gap-6 md:grid-cols-2 items-stretch">
         <Link prefetch={false}
           href="/kyusei/"
-          className="group block rounded-2xl overflow-hidden border-2 border-[#F08FB0] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+          className="group block h-full rounded-2xl overflow-hidden border-2 border-[#F08FB0] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
         >
-          <div className="grid gap-6 md:grid-cols-[auto_minmax(0,1fr)] items-center p-6 md:p-8">
+          <div className="grid gap-4 grid-cols-[auto_minmax(0,1fr)] items-center p-5 md:p-6 h-full">
             <div className="flex items-center justify-center">
-              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
-                <CrystalBall className="w-14 h-14 md:w-16 md:h-16" />
+              <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/80 flex items-center justify-center shadow-inner text-4xl md:text-5xl" aria-hidden="true">
+                <CrystalBall className="w-11 h-11 md:w-14 md:h-14" />
               </div>
             </div>
             <div>
@@ -535,10 +537,10 @@ export default function HomePage() {
                 <Sparkles className="w-4 h-4 text-sky-600" />
                 <span>NEW</span>
               </p>
-              <h3 className="mt-2 font-display text-xl md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
+              <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
                 九星気学 本命星診断
               </h3>
-              <p className="mt-3 text-sm md:text-base text-ink-700 leading-relaxed">
+              <p className="mt-2 text-sm text-ink-700 leading-relaxed">
                 生年月日を入れるだけで、あなたの本命星・性格・ラッキーストーン・今年の吉方位がわかるよ☀️
               </p>
               <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-sky-700 group-hover:underline">
@@ -548,6 +550,19 @@ export default function HomePage() {
             </div>
           </div>
         </Link>
+        <div className="relative h-full rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 to-orange-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-5 md:p-6 flex flex-col justify-center">
+          <span className="absolute top-3 right-4 text-[10px] font-bold tracking-widest text-ink-500 bg-white border border-amber-200 rounded px-1.5 py-0.5">PR</span>
+          <p className="text-orange-700 text-xs font-bold tracking-widest">プロに相談</p>
+          <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug">電話占いデスティニー</h3>
+          <p className="mt-2 text-sm text-ink-700 leading-relaxed">診断のあとは、プロの占い師さんにじっくり相談してみるのもいいかも✨</p>
+          <div className="mt-3">
+            <a href={A8_LINK} target="_blank" rel="sponsored noopener nofollow" className="inline-block bg-orange-400 text-white text-sm font-bold py-2.5 px-5 rounded-full hover:bg-orange-500 hover:shadow-md transition-all duration-300">電話占いで相談してみる</a>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img border="0" width="1" height="1" src={A8_IMPRESSION} alt="" />
+          </div>
+          <p className="mt-2 text-[11px] text-ink-500">無料登録でお試し鑑定を体験できます。特典の内容は公式サイトでご確認ください。</p>
+        </div>
+        </div>
       </div>
 
       <SunDivider />
