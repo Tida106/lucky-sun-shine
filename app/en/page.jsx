@@ -358,7 +358,7 @@ export default function EnHomePage() {
       </div>
       </div>
 
-      <SunDivider blend={['#FFFFFF', '#FFE0A0']} />
+      <SunDivider />
 
       <SpotTop5 locale="en" />
 
