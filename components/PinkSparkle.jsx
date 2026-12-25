@@ -37,7 +37,7 @@ function makeItems(variant) {
     return items;
   }
   if (variant === 'dust') {
-    for (let i = 0; i < 60; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffd24a', { strong: true });
+    for (let i = 0; i < 50; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 3 === 1 ? '#ffffff' : '#ffd24a', { strong: true });
     return items;
   }
   for (let i = 0; i < 16; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
@@ -94,8 +94,8 @@ export default function PinkSparkle({ variant = 'pink' }) {
           style={{
             left: it.left,
             top: it.top,
-            width: it.size,
-            height: it.size,
+            width: it.strong && it.kind === 'star' ? Math.round(it.size * 1.4) : it.size,
+            height: it.strong && it.kind === 'star' ? Math.round(it.size * 1.4) : it.size,
             background: it.color,
             borderRadius: it.kind === 'star' ? 0 : '50%',
             clipPath: it.kind === 'star' ? STAR : undefined,
