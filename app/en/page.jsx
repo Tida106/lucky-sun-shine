@@ -305,7 +305,7 @@ export default function EnHomePage() {
 
           {/* 🥈 #2 */}
           <Link prefetch={false} href="/en/blog/zodiac-guardian-stone-chart/" className="group block rounded-2xl border-2 border-sky-400 bg-gradient-to-br from-sky-50 via-blue-50 to-sky-100 p-4 md:p-5 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <div className="flex items-center gap-2 mb-2"><span className="text-3xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-slate-600">#2</span></div>
+            <div className="flex items-center gap-2 mb-2"><span className="text-3xl drop-shadow-sm">🥈</span><span className="text-sm font-extrabold text-ink-500">#2</span></div>
             <div className="text-[11px] font-bold tracking-widest text-sky-700 mb-1">FIND YOUR ZODIAC STONE</div>
             <h3 className="font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug [text-wrap:balance] [word-break:auto-phrase] group-hover:text-sky-700 transition-colors">
               Zodiac Guardian Stones and Birthstones Chart

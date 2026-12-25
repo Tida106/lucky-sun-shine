@@ -55,7 +55,7 @@ export default function GoldenRouteArticles() {
                 
                 {/* 右側のテキストエリア */}
                 <div className="flex-1">
-                  <h4 className="font-bold text-gray-800 text-sm sm:text-base leading-snug group-hover:text-amber-600 transition-colors line-clamp-2">
+                  <h4 className="font-bold text-ink-700 text-sm sm:text-base leading-snug group-hover:text-amber-600 transition-colors line-clamp-2">
                     {post.title}
                   </h4>
                   <p className="mt-1.5 text-[11px] sm:text-xs text-gray-500 line-clamp-2 leading-relaxed">

@@ -18,7 +18,7 @@ export default function PhoneFortuneCTA({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/mascot-sun.png" alt="太陽ちゃん" className="w-full h-auto drop-shadow-sm" />
       </div>
-      <div className="flex-1 text-gray-800 leading-relaxed text-sm md:text-base text-center sm:text-left">
+      <div className="flex-1 text-ink-700 leading-relaxed text-sm md:text-base text-center sm:text-left">
         <p className="mb-4 font-bold whitespace-pre-line">{lead}</p>
 
         <div className="my-5 flex flex-wrap items-center justify-center sm:justify-start gap-2">

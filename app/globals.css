@@ -28,7 +28,7 @@
 
 :root {
   --color-bg: #FAF4E6;
-  --color-fg: #1a1410;
+  --color-fg: #4a1530;
   --color-accent: #C9A96E;
 }
 
@@ -182,7 +182,7 @@ select:focus-visible,
   font-family: 'Noto Serif JP', 'Noto Serif JP Fallback', 'Hiragino Mincho ProN', 'Hiragino Mincho Pro', Georgia, serif;
   line-height: 1.9;
   font-size: 1.0625rem;
-  color: #2b2018;
+  color: #6b2c48;
 }
 .prose-article > * + * {
   margin-top: 1.25rem;
@@ -196,7 +196,7 @@ select:focus-visible,
   margin-bottom: 1rem;
   padding-left: 0.85rem;
   border-left: 6px solid #C9A96E;
-  color: #1a1410;
+  color: #4a1530;
 }
 .prose-article h3 {
   font-family: var(--font-serif-jp), 'Noto Serif JP', 'Noto Serif JP Fallback', Georgia, serif;
@@ -205,7 +205,7 @@ select:focus-visible,
   letter-spacing: 0.05em;
   margin-top: 2rem;
   margin-bottom: 0.5rem;
-  color: #3b322a;
+  color: #6b2c48;
 }
 .prose-article h4 {
   font-weight: 700;

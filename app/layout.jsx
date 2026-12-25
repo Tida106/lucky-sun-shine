@@ -146,7 +146,7 @@ export default function RootLayout({ children }) {
       <head>
         {/* Critical CSS: 描画直前に必要な最小スタイルをインライン化。
             外部CSSに先行して確実に適用され、FCP/LCPを短縮する。 */}
-        <style dangerouslySetInnerHTML={{ __html: `*,*::before,*::after{box-sizing:border-box}body{background-color:#FAF4E6;color:#1a1410;margin:0;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;font-family:'Noto Sans JP','Noto Sans JP Fallback',system-ui,-apple-system,'Hiragino Kaku Gothic ProN',Meiryo,sans-serif;line-height:1.8}.sunray-bg{background:radial-gradient(ellipse at 50% -10%,rgba(201,169,110,.35) 0%,transparent 55%),linear-gradient(180deg,#FAF4E6 0%,#fff 60%)}h1,h2,h3{font-family:'Noto Serif JP','Noto Serif JP Fallback','Hiragino Mincho ProN',Georgia,serif;letter-spacing:.05em}${FALLBACK_FONT_FACES}` }} />
+        <style dangerouslySetInnerHTML={{ __html: `*,*::before,*::after{box-sizing:border-box}body{background-color:#FAF4E6;color:#4a1530;margin:0;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;font-family:'Noto Sans JP','Noto Sans JP Fallback',system-ui,-apple-system,'Hiragino Kaku Gothic ProN',Meiryo,sans-serif;line-height:1.8}.sunray-bg{background:radial-gradient(ellipse at 50% -10%,rgba(201,169,110,.35) 0%,transparent 55%),linear-gradient(180deg,#FAF4E6 0%,#fff 60%)}h1,h2,h3{font-family:'Noto Serif JP','Noto Serif JP Fallback','Hiragino Mincho ProN',Georgia,serif;letter-spacing:.05em}${FALLBACK_FONT_FACES}` }} />
         {/* AdSense: preconnect で事前接続だけ済ませておく。
             実際の読み込みは window の load 後 (deferredLoadScript) まで遅延。
             Webフォントは自己ホスト化したため fonts.googleapis.com 等への
