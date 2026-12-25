@@ -21,14 +21,19 @@ function makeItems(variant) {
     });
   if (variant === 'flow') {
     // 左下から右上へ、気が流れるように連なる（風水セクション用）
-    for (let i = 0; i < 80; i++) {
+    for (let i = 0; i < 48; i++) {
       const t = r();
       const left = (4 + t * 92).toFixed(1) + '%';
       const top = Math.min(96, Math.max(2, 88 - t * 74 + (r() - 0.5) * 34)).toFixed(1) + '%';
       const delay = (r() * 2.8).toFixed(2) + 's';
-      if (r() < 0.22) items.push({ kind: 'star', size: r() < 0.5 ? 12 : 16, color: r() < 0.5 ? '#ffffff' : '#f6dc8a', left, top, delay });
-      else items.push({ kind: 'dot', size: r() < 0.3 ? 5 : 3, color: r() < 0.55 ? '#ffffff' : '#f3d27a', left, top, delay });
+      const sz = r() < 0.45 ? 14 : r() < 0.6 ? 20 : 28;
+      items.push({ kind: 'star', size: sz, color: r() < 0.5 ? '#fff4b8' : '#ffd24a', left, top, delay, strong: true });
     }
+    return items;
+  }
+  if (variant === 'gift') {
+    // 贈り物セクション用: 白＋薄い黄色のキラキラ（リボン・ハートは別途SVGで配置）
+    for (let i = 0; i < 40; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffd24a', { strong: true });
     return items;
   }
   if (variant === 'dust') {
@@ -44,9 +49,43 @@ function makeItems(variant) {
 const ITEMS = makeItems('pink');
 const DUST = makeItems('dust');
 const FLOW = makeItems('flow');
+const GIFT = makeItems('gift');
+
+const HEART = 'M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2 0 3.6 1.1 5.3 3.2 1.7-2.1 3.3-3.2 5.3-3.2 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z';
+const DECOS = [
+  { k: 'bow', left: '3%', top: '70%', size: 44, rot: -15 },
+  { k: 'bow', left: '90%', top: '5%', size: 44, rot: 15 },
+  { k: 'heart', left: '92%', top: '68%', size: 30, rot: 10 },
+  { k: 'heart', left: '46%', top: '88%', size: 24, rot: -8 },
+  { k: 'heart', left: '72%', top: '3%', size: 26, rot: 12 },
+  { k: 'heart', left: '6%', top: '8%', size: 22, rot: -12 },
+];
+
+function Deco({ d }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width={d.size}
+      height={d.size}
+      className="hidden sm:block absolute drop-shadow-[0_2px_4px_rgba(236,106,165,.35)]"
+      style={{ left: d.left, top: d.top, transform: `rotate(${d.rot}deg)` }}
+    >
+      {d.k === 'heart' ? (
+        <path d={HEART} fill="#F58BB8" />
+      ) : (
+        <g>
+          <path d="M12 12C9 6 3 5 2.5 8.5 2 12 7 13.5 12 12z" fill="#EC6AA5" />
+          <path d="M12 12c3-6 9-7 9.5-3.5C22 12 17 13.5 12 12z" fill="#EC6AA5" />
+          <path d="M12 12L7 20.5l2.2.3L12 15.5l2.8 5.3 2.2-.3z" fill="#F58BB8" />
+          <circle cx="12" cy="12" r="2.3" fill="#D94A8A" />
+        </g>
+      )}
+    </svg>
+  );
+}
 
 export default function PinkSparkle({ variant = 'pink' }) {
-  const list = variant === 'dust' ? DUST : variant === 'flow' ? FLOW : ITEMS;
+  const list = variant === 'dust' ? DUST : variant === 'flow' ? FLOW : variant === 'gift' ? GIFT : ITEMS;
   return (
     <div aria-hidden="true" className="pink-sparkle pointer-events-none absolute inset-0 z-0 overflow-hidden">
       {list.map((it, i) => (
@@ -61,11 +100,13 @@ export default function PinkSparkle({ variant = 'pink' }) {
             background: it.color,
             borderRadius: it.kind === 'star' ? 0 : '50%',
             clipPath: it.kind === 'star' ? STAR : undefined,
-            filter: it.blur ? `blur(${it.blur}px)` : it.kind === 'star' ? 'drop-shadow(0 0 3px rgba(255,214,90,.9))' : undefined,
+            filter: it.blur ? `blur(${it.blur}px)` : it.kind === 'star' ? (it.strong ? 'drop-shadow(0 0 6px rgba(255,190,40,1)) drop-shadow(0 0 2px #fff)' : 'drop-shadow(0 0 3px rgba(255,214,90,.9))') : undefined,
+            boxShadow: it.strong && it.kind === 'dot' ? `0 0 ${it.size * 2}px ${it.size / 2}px rgba(255,214,90,.85)` : undefined,
             animationDelay: it.delay,
           }}
         />
       ))}
+      {variant === 'gift' && DECOS.map((d, i) => <Deco key={'d' + i} d={d} />)}
     </div>
   );
 }

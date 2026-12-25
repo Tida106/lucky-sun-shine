@@ -646,7 +646,9 @@ export default function ZhTwHomePage() {
       </WinterBand>
 
       {/* Gift Guide */}
-      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#FDEEF2] [box-shadow:0_0_0_100vmax_#FDEEF2] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#FFD9E6] [box-shadow:0_0_0_100vmax_#FFD9E6] [clip-path:inset(0_-100vmax)]">
+      <PinkSparkle variant="gift" />
+      <ScrollReveal as="section" className="cv-section max-w-6xl mx-auto px-4 py-12 md:py-14">
         <div className="mb-5">
           <SunSpeechBubble>送給重要的人🎁</SunSpeechBubble>
         </div>
@@ -665,7 +667,7 @@ export default function ZhTwHomePage() {
             <Link prefetch={false}
               key={pick.slug}
               href={bl(pick.slug)}
-              className="group block rounded-2xl border border-rose-200 bg-white p-5 md:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-rose-400 transition-all duration-300 ease-out"
+              className="group block rounded-2xl border-2 border-[#EC6AA5] bg-white p-5 md:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-[#D94A8A] transition-all duration-300 ease-out"
             >
               <div className="text-[11px] font-bold tracking-widest text-rose-700">
                 {pick.label}
@@ -684,6 +686,7 @@ export default function ZhTwHomePage() {
           ))}
         </div>
       </ScrollReveal>
+      </div>
 
       <PositiveBanner
         tone="cream"
