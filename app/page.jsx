@@ -412,7 +412,9 @@ export default function HomePage() {
             </p>
           </Link>
         </div>
-        <div className="mt-8 text-center">
+      </ScrollReveal>
+      <Year2027Band locale="ja" />
+        <div className="max-w-6xl mx-auto px-4 pb-8 md:pb-12 text-center">
           <Link prefetch={false} href="/category/powerstones/" className="inline-flex items-center gap-1 text-sm md:text-base font-bold text-amber-700 hover:underline">
             パワーストーンの記事をもっと見る
             <span aria-hidden="true">→</span>
@@ -424,8 +426,6 @@ export default function HomePage() {
             <Link prefetch={false} href="/category/luck-habits/" className="rounded-full bg-white border border-sky-300 px-4 py-1.5 text-sm text-sky-700 hover:bg-sky-50 transition-colors">🌅 運気アップ習慣</Link>
           </div>
         </div>
-      </ScrollReveal>
-      <Year2027Band locale="ja" />
       </div>
 
       <SunDivider />
