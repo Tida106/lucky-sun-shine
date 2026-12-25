@@ -16,7 +16,7 @@ const T = {
       ['🧭', '2027年の吉方位', '本命星別の方位と、吉方位の数ランキング'],
       ['⭐', '星座ランキング', '2027年の12星座の運勢をチェック'],
       ['🐑', '干支ランキング', '未年に向けて、干支別の運勢をチェック'],
-      ['🌕', '次のスーパームーン', (d) => `${d}｜月の浄化と満ち欠けをチェック`],
+      ['🌕', '次のスーパームーン', (d) => `${d}｜パワーストーンの浄化に良い日を月の満ち欠けでチェック`],
     ],
     fmt: (d) => `${d.getMonth() + 1}月${d.getDate()}日`,
   },
@@ -28,7 +28,7 @@ const T = {
       ['🧭', '2027 Lucky Directions', 'Directions for each star, plus a ranking'],
       ['⭐', 'Star Sign Ranking', 'Check the 2027 fortunes of the 12 signs'],
       ['🐑', 'Zodiac Ranking', 'Check the Year of the Sheep by zodiac'],
-      ['🌕', 'Next Supermoon', (d) => `${d} | Moon cleansing and phases`],
+      ['🌕', 'Next Supermoon', (d) => `${d} | Check the best days to cleanse crystals by the moon phase`],
     ],
     fmt: (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
   },
@@ -40,7 +40,7 @@ const T = {
       ['🧭', '2027年的吉方位', '各本命星的方位與吉方位數量排行'],
       ['⭐', '星座排行', '看看2027年12星座的運勢'],
       ['🐑', '生肖排行', '迎接羊年，看看各生肖運勢'],
-      ['🌕', '下一次超級月亮', (d) => `${d}｜月亮淨化與月相`],
+      ['🌕', '下一次超級月亮', (d) => `${d}｜用月相查看適合淨化能量石的日子`],
     ],
     fmt: (d) => `${d.getMonth() + 1}月${d.getDate()}日`,
   },
@@ -52,7 +52,7 @@ const T = {
       ['🧭', 'ทิศมงคลปี 2027', 'ทิศของแต่ละดาว พร้อมอันดับ'],
       ['⭐', 'อันดับดวงราศี', 'ดูดวง 12 ราศีปี 2027'],
       ['🐑', 'อันดับดวงนักษัตร', 'ดูดวงตามนักษัตรในปีแพะ'],
-      ['🌕', 'ซูเปอร์มูนครั้งถัดไป', (d) => `${d} | ล้างพลังด้วยแสงจันทร์ (EN)`],
+      ['🌕', 'ซูเปอร์มูนครั้งถัดไป', (d) => `${d} | ดูวันที่เหมาะล้างพลังหินด้วยดวงจันทร์ (EN)`],
     ],
     fmt: (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
   },
@@ -106,7 +106,14 @@ export default function Year2027Band({ locale = 'ja' }) {
               href={hrefs[i]}
               className={`group flex flex-col rounded-2xl border-2 p-4 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all ${STYLE[i]}`}
             >
-              <span className="text-3xl" aria-hidden="true">{icon}</span>
+              {icon === '🌕' ? (
+                <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" className="block">
+                  <circle cx="18" cy="18" r="15" fill="#FFE08A" stroke="#E9B949" strokeWidth="2" />
+                  <circle cx="13" cy="12" r="6" fill="#FFF1B8" opacity="0.7" />
+                </svg>
+              ) : (
+                <span className="text-3xl leading-9" aria-hidden="true">{icon}</span>
+              )}
               <span className="mt-1 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug">{title}</span>
               <span className="mt-1 text-xs md:text-sm text-ink-700 leading-relaxed">
                 {typeof desc === 'function' ? desc(moonDate || '…') : desc}
