@@ -32,7 +32,7 @@ export const metadata = {
 const WORRY_PICKS = [
   {
     slug: 'powerstone-broken-meaning',
-    emoji: '💔',
+    emoji: '😢',
     headline: '石が割れちゃった…',
     body: '身代わりかも？意味と次の一歩を、やさしく整理します。',
   },
@@ -628,7 +628,28 @@ export default function HomePage() {
             「これって大丈夫？」と検索された方の多い質問に、まっすぐ答えます。
           </p>
         </div>
-        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <a
+            href={A8_LINK}
+            target="_blank"
+            rel="sponsored noopener nofollow"
+            className="group block overflow-hidden rounded-2xl border border-pink-300 bg-white shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 hover:border-pink-400 transition-all duration-300 ease-out"
+          >
+            <div className="bg-[#EC6AA5] px-5 py-1.5 text-xs font-bold text-white">PR｜プロの占い師に相談</div>
+            <div className="p-5">
+              <div className="text-3xl" aria-hidden="true">❤️</div>
+              <h3 className="mt-3 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug group-hover:text-pink-700 transition-colors">
+                誰かに悩みを聞いてほしい
+              </h3>
+              <p className="mt-2 text-xs md:text-sm text-ink-700 leading-relaxed">
+                恋愛・仕事・人間関係。石の話じゃない悩みも、聞いてもらえます。
+              </p>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-pink-700 group-hover:underline">
+                電話占いを見る
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
           {WORRY_PICKS.map((pick) => (
             <Link prefetch={false}
               key={pick.slug}
