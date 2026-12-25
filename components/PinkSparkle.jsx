@@ -19,6 +19,18 @@ function makeItems(variant) {
       delay: (r() * 2.8).toFixed(2) + 's',
       ...extra,
     });
+  if (variant === 'flow') {
+    // 左下から右上へ、気が流れるように連なる（風水セクション用）
+    for (let i = 0; i < 80; i++) {
+      const t = r();
+      const left = (4 + t * 92).toFixed(1) + '%';
+      const top = Math.min(96, Math.max(2, 88 - t * 74 + (r() - 0.5) * 34)).toFixed(1) + '%';
+      const delay = (r() * 2.8).toFixed(2) + 's';
+      if (r() < 0.22) items.push({ kind: 'star', size: r() < 0.5 ? 12 : 16, color: r() < 0.5 ? '#ffffff' : '#f6dc8a', left, top, delay });
+      else items.push({ kind: 'dot', size: r() < 0.3 ? 5 : 3, color: r() < 0.55 ? '#ffffff' : '#f3d27a', left, top, delay });
+    }
+    return items;
+  }
   if (variant === 'dust') {
     for (let i = 0; i < 90; i++) add('dot', i % 5 === 0 ? 5 : 3, i % 3 ? '#ffffff' : '#f3d27a');
     for (let i = 0; i < 6; i++) add('star', i % 2 ? 12 : 16, i % 2 ? '#ffffff' : '#f6dc8c');
@@ -31,9 +43,10 @@ function makeItems(variant) {
 }
 const ITEMS = makeItems('pink');
 const DUST = makeItems('dust');
+const FLOW = makeItems('flow');
 
 export default function PinkSparkle({ variant = 'pink' }) {
-  const list = variant === 'dust' ? DUST : ITEMS;
+  const list = variant === 'dust' ? DUST : variant === 'flow' ? FLOW : ITEMS;
   return (
     <div aria-hidden="true" className="pink-sparkle pointer-events-none absolute inset-0 z-0 overflow-hidden">
       {list.map((it, i) => (

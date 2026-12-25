@@ -707,7 +707,9 @@ export default function HomePage() {
       </ScrollReveal>
 
       {/* 風水で開運 — 方角・部屋・玄関・デスク */}
-      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-12 md:py-14 bg-[#E4F5EC] [box-shadow:0_0_0_100vmax_#E4F5EC] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#E4F5EC] [box-shadow:0_0_0_100vmax_#E4F5EC] [clip-path:inset(0_-100vmax)]">
+      <PinkSparkle variant="flow" />
+      <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-12 md:py-14">
         <div className="mb-5">
           <SunSpeechBubble>気の流れ、整えていこ〜🌬️</SunSpeechBubble>
         </div>
@@ -745,6 +747,7 @@ export default function HomePage() {
           ))}
         </div>
       </ScrollReveal>
+      </div>
 
       <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
       <PinkSparkle />
