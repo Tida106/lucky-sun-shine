@@ -43,8 +43,8 @@ const HUBS = [
   { slug: 'shrine-kyushu-guide', g: 1, box: 'border-yellow-500 hover:border-yellow-700', bar: 'bg-yellow-200 group-hover:bg-yellow-300 text-yellow-900' },
 ];
 const GROUP_STYLES = [
-  { box: 'border-orange-300 bg-orange-50/70', chip: 'bg-orange-500' },
-  { box: 'border-sky-300 bg-sky-50/70', chip: 'bg-sky-600' },
+  { box: 'border-orange-300 bg-white', chip: 'bg-orange-500' },
+  { box: 'border-sky-300 bg-white', chip: 'bg-sky-600' },
 ];
 // その言語のカード画像（-wide-<locale>.webp）がある神社まとめだけを出す。画像が無い言語では自動で省く。
 function hasCard(slug, locale) {
