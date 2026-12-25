@@ -16,6 +16,7 @@ import WinterBand from '@/components/WinterBand';
 import SunMascot from '@/components/SunMascot';
 import SunSpeechBubble from '@/components/SunSpeechBubble';
 import DailyMessage from '@/components/DailyMessage';
+import PinkSparkle from '@/components/PinkSparkle';
 import Year2027Band from '@/components/Year2027Band';
 import SpotTop5 from '@/components/SpotTop5';
 
@@ -556,7 +557,8 @@ export default function ZhTwHomePage() {
         </div>
       </ScrollReveal>
 
-      <div className="flow-root bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
+      <PinkSparkle />
       <PositiveBanner tone="peach" message="感謝今天這一天！" />
 
       {/* Latest posts + sidebar popular */}

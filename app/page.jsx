@@ -4,6 +4,7 @@ import { getAllPosts } from '@/lib/posts';
 import { mainCategories as categories } from '@/lib/categories';
 import PostCard from '@/components/PostCard';
 import { A8_LINK, A8_IMPRESSION } from '@/components/PhoneFortuneCTA';
+import PinkSparkle from '@/components/PinkSparkle';
 import Year2027Band from '@/components/Year2027Band';
 import PopularPosts from '@/components/PopularPosts';
 import CategoryIcon from '@/components/CategoryIcon';
@@ -720,7 +721,8 @@ export default function HomePage() {
         </div>
       </ScrollReveal>
 
-      <div className="flow-root bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#FFD6E4] [box-shadow:0_0_0_100vmax_#FFD6E4] [clip-path:inset(0_-100vmax)]">
+      <PinkSparkle />
       <PositiveBanner tone="peach" message="今日という日に感謝！" />
 
       {/* Latest posts + sidebar popular */}
