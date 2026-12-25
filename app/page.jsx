@@ -553,9 +553,9 @@ export default function HomePage() {
             </div>
           </div>
         </Link>
-        <div className="relative h-full rounded-2xl border-2 border-[#F2B705] bg-gradient-to-br from-[#FFFDE6] to-[#FFF09E] shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-5 md:p-6 flex flex-col justify-center">
+        <div className="relative h-full rounded-2xl border-2 border-[#EC6AA5] bg-gradient-to-br from-[#FFF0F6] to-[#FFCFE3] shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-5 md:p-6 flex flex-col justify-center">
           <span className="absolute top-3 right-4 text-[10px] font-bold tracking-widest text-ink-500 bg-white border border-amber-200 rounded px-1.5 py-0.5">PR</span>
-          <p className="text-amber-800 text-xs font-bold tracking-widest">プロに相談</p>
+          <p className="text-pink-800 text-xs font-bold tracking-widest">プロに相談</p>
           <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug">電話占いデスティニー</h3>
           <p className="mt-2 text-sm text-ink-700 leading-relaxed">診断のあとは、プロの占い師さんにじっくり相談してみるのもいいかも✨</p>
           <div className="mt-3">
