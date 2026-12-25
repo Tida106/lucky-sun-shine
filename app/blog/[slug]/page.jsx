@@ -16,6 +16,9 @@ import ArticleCover from "@/components/ArticleCover";
 import MoonToday from "@/components/MoonToday";
 import StoneThumbEnhancer from "@/components/StoneThumbEnhancer";
 import PhoneFortuneCTA from "@/components/PhoneFortuneCTA";
+
+// 記事下を商品リンクではなく電話占いCTAにする占い系記事
+const FORTUNE_SLUGS = ["kyusei-2027-direction", "eto-ranking-2027", "zodiac-ranking-2027"];
 import RelatedProducts from "@/components/RelatedProducts";
 import RakutenTravelCard from "@/components/RakutenTravelCard";
 import travelLinks from "@/data/travel-links.json";
@@ -277,7 +280,21 @@ export default async function BlogPostPage({ params }) {
 
         <ShareButtons url={`${site.url}/blog/${post.slug}/`} title={post.title} image={`${site.url}/og-image.jpg`} className="mt-12" />
 
-        {!isSpotPost && (
+        {!isSpotPost && FORTUNE_SLUGS.includes(post.slug) && (
+          <>
+            {/* ▼占い系記事の記事下: 商品リンクの代わりに電話占いのCTA */}
+            <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
+              {`最後まで読んでくれてありがとう🌻\n2027年をどう過ごすか、ちょっと気になってきたかな？\nもっと詳しく自分の運の流れを知りたくなったら、プロの占い師さんに相談してみるのもいいかもね✨`}
+            </BlogMascotBubble>
+            <PhoneFortuneCTA
+              className="mt-6 mb-8"
+              lead={'2027年を、いい年のスタートにしたいあなたへ☀️\n人に話すと、気持ちが整理できることもあるよ。'}
+              buttonText="電話占いで相談してみる"
+            />
+          </>
+        )}
+
+        {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && (
           <>
             {/* ▼通常の記事下固定メッセージ（パワーストーン購入誘導など） */}
             <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
