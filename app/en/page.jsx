@@ -275,6 +275,9 @@ export default function EnHomePage() {
 
       {/* Trending */}
       <div className="bg-white">
+      <div className="pt-8 md:pt-10">
+        <Year2027Band locale="en" />
+      </div>
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-8 md:py-12">
         <div className="flex justify-center mb-4">
           <SunSpeechBubble>Our go-to reads, picked for you!✨</SunSpeechBubble>
@@ -349,7 +352,6 @@ export default function EnHomePage() {
           </Link>
         </div>
       </ScrollReveal>
-      <Year2027Band locale="en" />
       </div>
 
       <SunDivider />

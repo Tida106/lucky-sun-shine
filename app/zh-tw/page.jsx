@@ -279,6 +279,9 @@ export default function ZhTwHomePage() {
 
       {/* Trending */}
       <div className="bg-white">
+      <div className="pt-8 md:pt-10">
+        <Year2027Band locale="zh-tw" />
+      </div>
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-8 md:py-12">
         <div className="flex justify-center mb-4">
           <SunSpeechBubble>一定要先讀的經典文章喔✨</SunSpeechBubble>
@@ -353,7 +356,6 @@ export default function ZhTwHomePage() {
           </Link>
         </div>
       </ScrollReveal>
-      <Year2027Band locale="zh-tw" />
       </div>
 
       <SunDivider />

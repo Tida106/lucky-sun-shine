@@ -326,6 +326,9 @@ export default function HomePage() {
       <SunDivider />
 
       <div className="bg-white">
+      <div className="pt-8 md:pt-10">
+        <Year2027Band locale="ja" />
+      </div>
       {/* 🔥 2. 今週の急上昇ランキング（間に挟んで視線をリセットさせる） */}
       <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-8 md:py-12">
         <div className="flex justify-center mb-4">
@@ -414,7 +417,6 @@ export default function HomePage() {
           </Link>
         </div>
       </ScrollReveal>
-      <Year2027Band locale="ja" />
         <div className="max-w-6xl mx-auto px-4 pb-8 md:pb-12 text-center">
           <Link prefetch={false} href="/category/powerstones/" className="inline-flex items-center gap-1 text-sm md:text-base font-bold text-amber-700 hover:underline">
             パワーストーンの記事をもっと見る
