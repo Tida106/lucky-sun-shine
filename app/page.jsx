@@ -576,7 +576,8 @@ export default function HomePage() {
       </div>
 
       {/* Categories */}
-      <div className="bg-[#F8F3FF] [box-shadow:0_0_0_100vmax_#F8F3FF] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#F8F3FF] [box-shadow:0_0_0_100vmax_#F8F3FF] [clip-path:inset(0_-100vmax)]">
+        <PinkSparkle variant="milky" />
         <ScrollReveal as="section" className="max-w-6xl mx-auto px-4 py-10 md:py-12">
           <div className="mb-5">
             <SunSpeechBubble>どこから運気上げる？</SunSpeechBubble>

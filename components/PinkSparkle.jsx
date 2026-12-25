@@ -31,6 +31,24 @@ function makeItems(variant) {
     }
     return items;
   }
+  if (variant === 'milky') {
+    // 天の川風: 左下から右上へ流れる星の帯（光の帯は描画側で追加）
+    const cols = ['#ffeaa0', '#ffffff', '#c9b6ff', '#ffeaa0', '#a9cfff'];
+    for (let i = 0; i < 90; i++) {
+      const t = r();
+      const top = Math.max(2, Math.min(94, 82 - t * 62 + (r() - 0.5) * 26));
+      items.push({
+        kind: 'star',
+        size: i % 4 === 0 ? 26 : i % 4 === 1 ? 17 : 11,
+        color: cols[Math.floor(r() * 5)],
+        left: (t * 100).toFixed(1) + '%',
+        top: top.toFixed(1) + '%',
+        delay: (r() * 2.8).toFixed(2) + 's',
+        glow: true,
+      });
+    }
+    return items;
+  }
   if (variant === 'gift') {
     // 贈り物セクション用: 白＋薄い黄色のキラキラ（リボン・ハートは別途SVGで配置）
     for (let i = 0; i < 40; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffeaa0', { strong: true });
@@ -49,6 +67,7 @@ const ITEMS = makeItems('pink');
 const DUST = makeItems('dust');
 const FLOW = makeItems('flow');
 const GIFT = makeItems('gift');
+const MILKY = makeItems('milky');
 
 const HEART = 'M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2 0 3.6 1.1 5.3 3.2 1.7-2.1 3.3-3.2 5.3-3.2 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z';
 const DECOS = [
@@ -84,9 +103,15 @@ function Deco({ d }) {
 }
 
 export default function PinkSparkle({ variant = 'pink' }) {
-  const list = variant === 'dust' ? DUST : variant === 'flow' ? FLOW : variant === 'gift' ? GIFT : ITEMS;
+  const list = variant === 'dust' ? DUST : variant === 'flow' ? FLOW : variant === 'gift' ? GIFT : variant === 'milky' ? MILKY : ITEMS;
   return (
     <div aria-hidden="true" className="pink-sparkle pointer-events-none absolute inset-0 z-0 overflow-hidden">
+      {variant === 'milky' && (
+        <>
+          <span className="absolute" style={{ left: '-20%', top: '38%', width: '140%', height: 90, transform: 'rotate(-14deg)', background: 'linear-gradient(90deg,rgba(213,199,255,0),rgba(213,199,255,.75) 30%,rgba(190,215,255,.8) 60%,rgba(255,214,235,.6) 85%,rgba(255,214,235,0))', filter: 'blur(18px)' }} />
+          <span className="absolute" style={{ left: '-20%', top: '42%', width: '140%', height: 32, transform: 'rotate(-14deg)', background: 'linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.9) 50%,rgba(255,255,255,0))', filter: 'blur(10px)' }} />
+        </>
+      )}
       {list.map((it, i) => (
         <span
           key={i}
@@ -99,7 +124,7 @@ export default function PinkSparkle({ variant = 'pink' }) {
             background: it.color,
             borderRadius: it.kind === 'star' ? 0 : '50%',
             clipPath: it.kind === 'star' ? STAR : undefined,
-            filter: it.blur ? `blur(${it.blur}px)` : it.kind === 'star' ? (it.strong ? 'drop-shadow(0 0 6px rgba(255,205,80,.95)) drop-shadow(0 0 2px #fff)' : 'drop-shadow(0 0 3px rgba(255,214,90,.9))') : undefined,
+            filter: it.blur ? `blur(${it.blur}px)` : it.glow ? `drop-shadow(0 0 4px ${it.color})` : it.kind === 'star' ? (it.strong ? 'drop-shadow(0 0 6px rgba(255,205,80,.95)) drop-shadow(0 0 2px #fff)' : 'drop-shadow(0 0 3px rgba(255,214,90,.9))') : undefined,
             boxShadow: it.strong && it.kind === 'dot' ? `0 0 ${it.size * 2}px ${it.size / 2}px rgba(255,214,90,.85)` : undefined,
             animationDelay: it.delay,
           }}
