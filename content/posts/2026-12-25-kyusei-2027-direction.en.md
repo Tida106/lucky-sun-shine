@@ -4,6 +4,7 @@ description: "In 2027, 9 Purple Fire Star sits in the center. The 5 Yellow direc
 date: "2026-12-25"
 category: "luck-habits"
 tags: ["2027", "Nine Star Ki", "lucky directions", "directions", "good luck"]
+cardImage: "/images/cards/kyusei-2027-direction-wide.webp"
 slug: "kyusei-2027-direction"
 draft: false
 ---

@@ -439,7 +439,7 @@ export default function HomePage() {
         </div>
         <div className="text-center mb-8 md:mb-[50px]">
           <h2 className="mt-1 font-display text-2xl md:text-3xl font-extrabold text-ink-900">
-            ⛩️ まず行きたいパワースポット
+            ⛩️ もう新年に行くところは決まった！？
           </h2>
           <p className="mt-2 text-sm md:text-base text-ink-700">
             縁結びや心を整えたい日に。おすすめ神社を選びました。

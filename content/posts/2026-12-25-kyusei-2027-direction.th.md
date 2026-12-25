@@ -4,6 +4,7 @@ description: "ปี 2027 ดาวม่วงไฟ (9) อยู่ตรง�
 date: "2026-12-25"
 category: "luck-habits"
 tags: ["2027", "โหราศาสตร์ 9 ดาว", "ทิศมงคล", "ทิศ", "เสริมดวง"]
+cardImage: "/images/cards/kyusei-2027-direction-wide.webp"
 slug: "kyusei-2027-direction"
 draft: false
 ---

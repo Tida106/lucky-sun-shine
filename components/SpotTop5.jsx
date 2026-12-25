@@ -58,7 +58,7 @@ function hasCard(slug, locale) {
 const T = {
   en: {
     prefix: '/en',
-    heading: '⛩️ Power Spots to Visit First',
+    heading: '⛩️ Have You Decided Where to Go This New Year?',
     sub: 'For days you want love luck or a calmer mind. Recommended shrines, picked for you.',
     more: 'See more power spots →',
     groupTitles: [{ title: '🎯 Choose by Purpose', sub: 'Find shrines by your wish or theme' }, { title: '🗾 Choose by Area', sub: 'From north to south, pick a region' }],
@@ -84,7 +84,7 @@ const T = {
   },
   'zh-tw': {
     prefix: '/zh-tw',
-    heading: '⛩️ 先去這裡！能量景點',
+    heading: '⛩️ 新年要去哪裡，決定好了嗎？',
     sub: '想求好姻緣、想讓心安定下來的日子，為你精選了推薦的神社。',
     more: '看更多能量景點 →',
     groupTitles: [{ title: '🎯 依願望挑選', sub: '用心願與主題找神社' }, { title: '🗾 依地區挑選', sub: '由北到南，找想去的地方' }],
@@ -110,7 +110,7 @@ const T = {
   },
   th: {
     prefix: '/th',
-    heading: '⛩️ พาวเวอร์สปอตที่อยากไปก่อน!',
+    heading: '⛩️ ปีใหม่นี้ ตัดสินใจหรือยังว่าจะไปที่ไหน?',
     sub: 'ในวันที่อยากได้ความรัก หรืออยากให้ใจสงบ เราคัดศาลเจ้าแนะนำมาให้',
     more: 'ดูพาวเวอร์สปอตเพิ่มเติม →',
     groupTitles: [{ title: '🎯 เลือกตามความตั้งใจ', sub: 'หาศาลเจ้าตามความปรารถนาและหัวข้อ' }, { title: '🗾 เลือกตามพื้นที่', sub: 'จากเหนือลงใต้ เลือกภูมิภาคที่อยากไป' }],

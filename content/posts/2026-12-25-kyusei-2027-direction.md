@@ -4,6 +4,7 @@ description: "2027年は九紫火星が中宮に入る年。五黄殺は北、�
 date: "2026-12-25"
 category: "luck-habits"
 tags: ["2027年", "九星気学", "吉方位", "方位", "開運"]
+cardImage: "/images/cards/kyusei-2027-direction-wide.webp"
 slug: "kyusei-2027-direction"
 draft: false
 ---
