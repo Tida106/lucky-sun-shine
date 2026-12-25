@@ -37,8 +37,7 @@ function makeItems(variant) {
     return items;
   }
   if (variant === 'dust') {
-    for (let i = 0; i < 90; i++) add('dot', i % 5 === 0 ? 5 : 3, i % 3 ? '#ffffff' : '#f3d27a');
-    for (let i = 0; i < 6; i++) add('star', i % 2 ? 12 : 16, i % 2 ? '#ffffff' : '#f6dc8c');
+    for (let i = 0; i < 60; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffd24a', { strong: true });
     return items;
   }
   for (let i = 0; i < 16; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
