@@ -12,6 +12,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import ShareButtons from "@/components/ShareButtons";
 import ArticleCover from "@/components/ArticleCover";
+import MoonToday from "@/components/MoonToday";
 import StoneThumbEnhancer from "@/components/StoneThumbEnhancer";
 import ViatorTours from "@/components/ViatorTours";
 import TravelAffiliate from "@/components/TravelAffiliate";
@@ -132,6 +133,7 @@ export default async function BlogPostPage({ params }) {
         />
         <Breadcrumbs items={breadcrumbItems} className="mb-6" locale={LOCALE} />
         <ArticleCover post={post} variant="hero" locale={LOCALE} className="mb-8" />
+        {post.slug === "moon-purification-guide" && <MoonToday locale={LOCALE} />}
 
         <header className="mb-8">
           <div className="flex flex-wrap items-center gap-2 text-xs">
