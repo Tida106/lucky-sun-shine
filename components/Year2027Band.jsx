@@ -59,11 +59,26 @@ const T = {
 };
 
 const STYLE = [
-  'border-amber-400 bg-amber-50 hover:border-amber-500',
-  'border-pink-400 bg-pink-50 hover:border-pink-500',
-  'border-sky-400 bg-sky-50 hover:border-sky-500',
-  'border-violet-400 bg-violet-50 hover:border-violet-500',
+  'border-amber-400 bg-white hover:border-amber-500',
+  'border-pink-400 bg-white hover:border-pink-500',
+  'border-sky-400 bg-white hover:border-sky-500',
+  'border-violet-400 bg-white hover:border-violet-500',
 ];
+
+// 初日の出の放射光＋金の星（装飾のみ。文字・タイルに重ならない左右の端だけに置く）
+const STAR = 'polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)';
+const STARS = [
+  ['2.5%', '14%', 24, 'block'],
+  ['5.5%', '64%', 14, 'hidden md:block'],
+  ['96%', '14%', 26, 'block'],
+  ['93%', '62%', 14, 'hidden md:block'],
+  ['13%', '9%', 12, 'hidden md:block'],
+  ['87%', '9%', 12, 'hidden md:block'],
+  ['22%', '95%', 12, 'hidden md:block'],
+  ['76%', '94%', 12, 'hidden md:block'],
+];
+const BG =
+  'repeating-conic-gradient(from 0deg at 50% 0%, rgba(255,255,255,.55) 0deg 6deg, rgba(255,255,255,0) 6deg 14deg), linear-gradient(180deg,#d9f3ff 0%,#e4fbf0 55%,#fff6d6 100%)';
 
 export default function Year2027Band({ locale = 'ja' }) {
   const t = T[locale] || T.ja;
@@ -89,16 +104,27 @@ export default function Year2027Band({ locale = 'ja' }) {
 
   return (
     <section className="max-w-6xl mx-auto px-4 pb-8 md:pb-12">
-      <div className="rounded-3xl border-2 border-amber-300 bg-[#FFF3C4] px-4 py-6 md:px-8 md:py-8 shadow-md">
-        <div className="text-center mb-5">
+      <div className="relative isolate overflow-hidden rounded-3xl border-2 border-sky-200 px-4 py-6 md:px-8 md:py-8 shadow-md" style={{ background: BG }}>
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
+          {STARS.map(([left, top, size, show], i) => (
+            <span
+              key={i}
+              className={`glitter-glow ${show}`}
+              style={{ left, top, width: size, height: size, marginLeft: -size / 2, filter: 'drop-shadow(0 0 3px rgba(255,150,0,.85))', animationDelay: `${(i * 0.4).toFixed(1)}s` }}
+            >
+              <span style={{ display: 'block', width: '100%', height: '100%', background: '#ffd23f', clipPath: STAR }} />
+            </span>
+          ))}
+        </div>
+        <div className="relative z-[1] text-center mb-5">
           <h2 className="font-display text-xl md:text-2xl font-extrabold text-ink-900 [text-wrap:balance]">
             🎍 {started ? t.after : t.before}
           </h2>
-          <p className="mt-2 inline-block rounded-full bg-white/80 border border-amber-300 px-4 py-1 text-sm font-bold text-amber-800 min-h-[28px]">
+          <p className="mt-2 inline-block rounded-full bg-white/85 border border-sky-300 px-4 py-1 text-sm font-bold text-sky-800 min-h-[28px]">
             {days === null ? '\u00a0' : t.cd(days)}
           </p>
         </div>
-        <div className="grid gap-3 md:gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="relative z-[1] grid gap-3 md:gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
           {t.tiles.map(([icon, title, desc], i) => (
             <Link
               prefetch={false}
