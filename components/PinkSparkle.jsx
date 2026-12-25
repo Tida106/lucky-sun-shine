@@ -27,17 +27,17 @@ function makeItems(variant) {
       const top = Math.min(96, Math.max(2, 88 - t * 74 + (r() - 0.5) * 34)).toFixed(1) + '%';
       const delay = (r() * 2.8).toFixed(2) + 's';
       const sz = r() < 0.45 ? 14 : r() < 0.6 ? 20 : 28;
-      items.push({ kind: 'star', size: sz, color: r() < 0.5 ? '#fff4b8' : '#ffd24a', left, top, delay, strong: true });
+      items.push({ kind: 'star', size: sz, color: r() < 0.5 ? '#fff4b8' : '#ffeaa0', left, top, delay, strong: true });
     }
     return items;
   }
   if (variant === 'gift') {
     // 贈り物セクション用: 白＋薄い黄色のキラキラ（リボン・ハートは別途SVGで配置）
-    for (let i = 0; i < 40; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffd24a', { strong: true });
+    for (let i = 0; i < 40; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 2 ? '#ffffff' : '#ffeaa0', { strong: true });
     return items;
   }
   if (variant === 'dust') {
-    for (let i = 0; i < 50; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 3 === 1 ? '#ffffff' : '#ffd24a', { strong: true });
+    for (let i = 0; i < 50; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 3 === 1 ? '#ffffff' : '#ffeaa0', { strong: true });
     return items;
   }
   for (let i = 0; i < 16; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
@@ -99,7 +99,7 @@ export default function PinkSparkle({ variant = 'pink' }) {
             background: it.color,
             borderRadius: it.kind === 'star' ? 0 : '50%',
             clipPath: it.kind === 'star' ? STAR : undefined,
-            filter: it.blur ? `blur(${it.blur}px)` : it.kind === 'star' ? (it.strong ? 'drop-shadow(0 0 6px rgba(255,190,40,1)) drop-shadow(0 0 2px #fff)' : 'drop-shadow(0 0 3px rgba(255,214,90,.9))') : undefined,
+            filter: it.blur ? `blur(${it.blur}px)` : it.kind === 'star' ? (it.strong ? 'drop-shadow(0 0 6px rgba(255,205,80,.95)) drop-shadow(0 0 2px #fff)' : 'drop-shadow(0 0 3px rgba(255,214,90,.9))') : undefined,
             boxShadow: it.strong && it.kind === 'dot' ? `0 0 ${it.size * 2}px ${it.size / 2}px rgba(255,214,90,.85)` : undefined,
             animationDelay: it.delay,
           }}
