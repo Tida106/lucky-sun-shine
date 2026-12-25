@@ -526,7 +526,7 @@ export default function HomePage() {
         <div className="grid gap-4 md:gap-6 md:grid-cols-2 items-stretch">
         <Link prefetch={false}
           href="/kyusei/"
-          className="group block h-full rounded-2xl overflow-hidden border-2 border-[#F08FB0] bg-gradient-to-br from-white to-[#E6F6FF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
+          className="group block h-full rounded-2xl overflow-hidden border-2 border-[#34C38F] bg-gradient-to-br from-[#EFFCF6] to-[#C9F3DE] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_14px_32px_rgba(0,0,0,0.10)] hover:-translate-y-1 transition-all duration-300 ease-out"
         >
           <div className="grid gap-4 grid-cols-[auto_minmax(0,1fr)] items-center p-5 md:p-6 h-full">
             <div className="flex items-center justify-center">
@@ -535,26 +535,26 @@ export default function HomePage() {
               </div>
             </div>
             <div>
-              <p className="inline-flex items-center gap-2 text-sky-700 text-xs font-bold tracking-widest">
-                <Sparkles className="w-4 h-4 text-sky-600" />
+              <p className="inline-flex items-center gap-2 text-emerald-700 text-xs font-bold tracking-widest">
+                <Sparkles className="w-4 h-4 text-emerald-600" />
                 <span>NEW</span>
               </p>
-              <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-sky-700 transition-colors">
+              <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug group-hover:text-emerald-700 transition-colors">
                 九星気学 本命星診断
               </h3>
               <p className="mt-2 text-sm text-ink-700 leading-relaxed">
                 生年月日を入れるだけで、あなたの本命星・性格・ラッキーストーン・今年の吉方位がわかるよ☀️
               </p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-sky-700 group-hover:underline">
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-emerald-700 group-hover:underline">
                 本命星を調べる
                 <span aria-hidden="true">→</span>
               </span>
             </div>
           </div>
         </Link>
-        <div className="relative h-full rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 to-orange-50 shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-5 md:p-6 flex flex-col justify-center">
+        <div className="relative h-full rounded-2xl border-2 border-[#F2B705] bg-gradient-to-br from-[#FFFDE6] to-[#FFF09E] shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-5 md:p-6 flex flex-col justify-center">
           <span className="absolute top-3 right-4 text-[10px] font-bold tracking-widest text-ink-500 bg-white border border-amber-200 rounded px-1.5 py-0.5">PR</span>
-          <p className="text-orange-700 text-xs font-bold tracking-widest">プロに相談</p>
+          <p className="text-amber-800 text-xs font-bold tracking-widest">プロに相談</p>
           <h3 className="mt-2 font-display text-lg md:text-xl font-extrabold text-ink-900 leading-snug">電話占いデスティニー</h3>
           <p className="mt-2 text-sm text-ink-700 leading-relaxed">診断のあとは、プロの占い師さんにじっくり相談してみるのもいいかも✨</p>
           <div className="mt-3">
