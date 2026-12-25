@@ -327,7 +327,7 @@ export default function HomePage() {
       </div>
       </div>
 
-      <SunDivider />
+      <SunDivider blend={['#FBF6EB', '#FFFFFF']} />
 
       <div className="bg-white">
       <div className="pt-8 md:pt-10">
@@ -435,7 +435,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <SunDivider />
+      <SunDivider blend={['#FFFFFF', '#FFE0A0']} />
 
       {/* ⛩️ まず行きたいパワースポット（左: ランキング5位 / 右: 目的・エリア別ハブ） */}
       <div className="relative isolate [&>*:not(.spot-shine)]:relative [&>*:not(.spot-shine)]:z-[1] bg-[radial-gradient(ellipse_80%_75%_at_50%_45%,#fffdf0_0%,#fff3bf_30%,#ffe5a8_60%,#ffd58a_100%)] [box-shadow:0_0_0_100vmax_#FFD58A] [clip-path:inset(0_-100vmax)]">

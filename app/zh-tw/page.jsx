@@ -362,7 +362,7 @@ export default function ZhTwHomePage() {
       </div>
       </div>
 
-      <SunDivider />
+      <SunDivider blend={['#FFFFFF', '#FFE0A0']} />
 
       <SpotTop5 locale="zh-tw" />
 
