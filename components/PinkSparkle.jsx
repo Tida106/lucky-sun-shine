@@ -2,7 +2,7 @@
 // 位置は固定の疑似乱数で決めるので、ビルドごとに変わらない。動きは globals.css の glitter-glow を使う。
 const STAR = 'polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)';
 
-function makeItems() {
+function makeItems(variant) {
   let seed = 11;
   const r = () => {
     seed = (seed * 9301 + 49297) % 233280;
@@ -19,17 +19,24 @@ function makeItems() {
       delay: (r() * 2.8).toFixed(2) + 's',
       ...extra,
     });
+  if (variant === 'dust') {
+    for (let i = 0; i < 90; i++) add('dot', i % 5 === 0 ? 5 : 3, i % 3 ? '#ffffff' : '#f3d27a');
+    for (let i = 0; i < 6; i++) add('star', i % 2 ? 12 : 16, i % 2 ? '#ffffff' : '#f6dc8c');
+    return items;
+  }
   for (let i = 0; i < 16; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
   for (let i = 0; i < 70; i++) add('dot', i % 5 === 0 ? 5 : 3, i % 3 ? '#ffffff' : '#fff3b0');
   for (let i = 0; i < 14; i++) add('star', i % 2 ? 12 : 16, i % 2 ? '#ffffff' : '#fff3b0');
   return items;
 }
-const ITEMS = makeItems();
+const ITEMS = makeItems('pink');
+const DUST = makeItems('dust');
 
-export default function PinkSparkle() {
+export default function PinkSparkle({ variant = 'pink' }) {
+  const list = variant === 'dust' ? DUST : ITEMS;
   return (
     <div aria-hidden="true" className="pink-sparkle pointer-events-none absolute inset-0 z-0 overflow-hidden">
-      {ITEMS.map((it, i) => (
+      {list.map((it, i) => (
         <span
           key={i}
           className={`glitter-glow ${it.kind === 'dot' ? 'hidden sm:block' : ''}`}

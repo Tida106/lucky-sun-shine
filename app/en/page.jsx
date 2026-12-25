@@ -242,6 +242,8 @@ export default function EnHomePage() {
 
       <SunDivider />
 
+      <div className="relative isolate [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1]">
+        <PinkSparkle variant="dust" />
       <DailyMessage locale="en" />
 
       {/* LINE Stickers */}
@@ -354,12 +356,14 @@ export default function EnHomePage() {
         </div>
       </ScrollReveal>
       </div>
+      </div>
 
       <SunDivider />
 
       <SpotTop5 locale="en" />
 
-      <div className="flow-root bg-[#D3EFFF] [box-shadow:0_0_0_100vmax_#D3EFFF] [clip-path:inset(0_-100vmax)]">
+      <div className="relative isolate flow-root [&>*:not(.pink-sparkle)]:relative [&>*:not(.pink-sparkle)]:z-[1] bg-[#D3EFFF] [box-shadow:0_0_0_100vmax_#D3EFFF] [clip-path:inset(0_-100vmax)]">
+      <PinkSparkle variant="dust" />
       <SunDivider />
 
       {/* 🔮 Nine Star Ki Calculator entry point */}
