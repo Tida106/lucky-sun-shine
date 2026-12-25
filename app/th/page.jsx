@@ -3,6 +3,7 @@ import PostCard from '@/components/PostCard';
 import SunMascot from '@/components/SunMascot';
 import SunOrnament from '@/components/icons/SunOrnament';
 import SunDivider from '@/components/SunDivider';
+import Year2027Band from '@/components/Year2027Band';
 import SpotTop5 from '@/components/SpotTop5';
 
 export const metadata = {
@@ -39,7 +40,11 @@ export default function ThTopPage() {
         </p>
       </section>
 
-      <div className="mt-10">
+      <div className="mt-10 -mx-4">
+        <Year2027Band locale="th" />
+      </div>
+
+      <div className="mt-4">
         <SunDivider />
         <SpotTop5 locale="th" />
       </div>

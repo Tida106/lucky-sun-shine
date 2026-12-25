@@ -1,0 +1,120 @@
+'use client';
+
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { moonState } from '@/lib/moon';
+
+// トップページの「2027年への入口」帯。新年までのカウントダウンと、2027年に向けた4つの入口。
+const P = { ja: '', en: '/en', 'zh-tw': '/zh-tw', th: '/th' };
+
+const T = {
+  ja: {
+    before: '2027年がもうすぐ来るよ。いい年にしようよ！',
+    after: '2027年がはじまったよ。いい年にしようよ！',
+    cd: (d) => (d > 0 ? `新年まで あと${d}日` : '今日から新年！'),
+    tiles: [
+      ['🧭', '2027年の吉方位', '本命星別の方位と、吉方位の数ランキング'],
+      ['⭐', '星座ランキング', '2027年の12星座の運勢をチェック'],
+      ['🐑', '干支ランキング', '未年に向けて、干支別の運勢をチェック'],
+      ['🌕', '次のスーパームーン', (d) => `${d}｜月の浄化と満ち欠けをチェック`],
+    ],
+    fmt: (d) => `${d.getMonth() + 1}月${d.getDate()}日`,
+  },
+  en: {
+    before: "2027 is almost here. Let's make it a great year!",
+    after: "2027 has begun. Let's make it a great year!",
+    cd: (d) => (d > 0 ? `${d} days until the New Year` : 'The New Year starts today!'),
+    tiles: [
+      ['🧭', '2027 Lucky Directions', 'Directions for each star, plus a ranking'],
+      ['⭐', 'Star Sign Ranking', 'Check the 2027 fortunes of the 12 signs'],
+      ['🐑', 'Zodiac Ranking', 'Check the Year of the Sheep by zodiac'],
+      ['🌕', 'Next Supermoon', (d) => `${d} | Moon cleansing and phases`],
+    ],
+    fmt: (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
+  },
+  'zh-tw': {
+    before: '2027年就要到了，一起把它變成好年吧！',
+    after: '2027年開始了，一起把它變成好年吧！',
+    cd: (d) => (d > 0 ? `距離新年還有${d}天` : '今天開始就是新年！'),
+    tiles: [
+      ['🧭', '2027年的吉方位', '各本命星的方位與吉方位數量排行'],
+      ['⭐', '星座排行', '看看2027年12星座的運勢'],
+      ['🐑', '生肖排行', '迎接羊年，看看各生肖運勢'],
+      ['🌕', '下一次超級月亮', (d) => `${d}｜月亮淨化與月相`],
+    ],
+    fmt: (d) => `${d.getMonth() + 1}月${d.getDate()}日`,
+  },
+  th: {
+    before: 'ปี 2027 ใกล้มาถึงแล้ว มาทำให้เป็นปีที่ดีกันเถอะ!',
+    after: 'ปี 2027 เริ่มต้นแล้ว มาทำให้เป็นปีที่ดีกันเถอะ!',
+    cd: (d) => (d > 0 ? `อีก ${d} วันถึงปีใหม่` : 'วันนี้คือปีใหม่!'),
+    tiles: [
+      ['🧭', 'ทิศมงคลปี 2027', 'ทิศของแต่ละดาว พร้อมอันดับ'],
+      ['⭐', 'อันดับดวงราศี', 'ดูดวง 12 ราศีปี 2027'],
+      ['🐑', 'อันดับดวงนักษัตร', 'ดูดวงตามนักษัตรในปีแพะ'],
+      ['🌕', 'ซูเปอร์มูนครั้งถัดไป', (d) => `${d} | ล้างพลังด้วยแสงจันทร์ (EN)`],
+    ],
+    fmt: (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
+  },
+};
+
+const STYLE = [
+  'border-amber-400 bg-amber-50 hover:border-amber-500',
+  'border-pink-400 bg-pink-50 hover:border-pink-500',
+  'border-sky-400 bg-sky-50 hover:border-sky-500',
+  'border-violet-400 bg-violet-50 hover:border-violet-500',
+];
+
+export default function Year2027Band({ locale = 'ja' }) {
+  const t = T[locale] || T.ja;
+  const p = P[locale] ?? '';
+  const [now, setNow] = useState(null);
+  useEffect(() => setNow(Date.now()), []);
+
+  const JST = 9 * 3600000;
+  const started = now !== null && now + JST >= Date.UTC(2027, 0, 1);
+  const days = now === null ? null : Math.max(0, Math.ceil((Date.UTC(2027, 0, 1) - (now + JST)) / 86400000));
+  let moonDate = '';
+  if (now !== null) {
+    const s = moonState(now).nextSuper;
+    if (s) moonDate = t.fmt(new Date(s.t + JST + new Date().getTimezoneOffset() * 60000));
+  }
+  const moonBase = locale === 'th' ? '/en' : p;
+  const hrefs = [
+    `${p}/blog/kyusei-2027-direction/`,
+    `${p}/blog/zodiac-ranking-2027/`,
+    `${p}/blog/eto-ranking-2027/`,
+    `${moonBase}/blog/moon-purification-guide/`,
+  ];
+
+  return (
+    <section className="max-w-6xl mx-auto px-4 pb-8 md:pb-12">
+      <div className="rounded-3xl border-2 border-amber-300 bg-[#FFF3C4] px-4 py-6 md:px-8 md:py-8 shadow-md">
+        <div className="text-center mb-5">
+          <h2 className="font-display text-xl md:text-2xl font-extrabold text-ink-900 [text-wrap:balance]">
+            🎍 {started ? t.after : t.before}
+          </h2>
+          <p className="mt-2 inline-block rounded-full bg-white/80 border border-amber-300 px-4 py-1 text-sm font-bold text-amber-800 min-h-[28px]">
+            {days === null ? '\u00a0' : t.cd(days)}
+          </p>
+        </div>
+        <div className="grid gap-3 md:gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          {t.tiles.map(([icon, title, desc], i) => (
+            <Link
+              prefetch={false}
+              key={i}
+              href={hrefs[i]}
+              className={`group flex flex-col rounded-2xl border-2 p-4 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all ${STYLE[i]}`}
+            >
+              <span className="text-3xl" aria-hidden="true">{icon}</span>
+              <span className="mt-1 font-display text-base md:text-lg font-extrabold text-ink-900 leading-snug">{title}</span>
+              <span className="mt-1 text-xs md:text-sm text-ink-700 leading-relaxed">
+                {typeof desc === 'function' ? desc(moonDate || '…') : desc}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
