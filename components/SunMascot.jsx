@@ -36,8 +36,9 @@ export default function SunMascot({
   const resolvedSrc = useSmall ? src.replace(/\.png$/i, '-160.png') : src;
   const webpSrc = isPng ? resolvedSrc.replace(/\.png$/i, '.webp') : null;
 
+  // <picture> が flex の子になる場所で横に縮んで潰れないよう shrink-0 を付ける
   return (
-    <picture>
+    <picture className="shrink-0">
       {webpSrc && <source srcSet={webpSrc} type="image/webp" />}
       <img
         src={resolvedSrc}
