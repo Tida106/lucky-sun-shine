@@ -238,9 +238,9 @@ export default function Header({
             rel="noopener noreferrer"
             aria-label="Lucky Sun Shine の Instagram を開く"
             title="Instagram"
-            className="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-amber-200 hover:bg-amber-50 transition-colors text-[#C9A96E] hover:text-[#9C7A47]"
+            className="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-pink-300 hover:bg-pink-50 transition-colors"
           >
-            <InstagramIcon className="w-[18px] h-[18px]" />
+            <InstagramIcon gradient className="w-[18px] h-[18px]" />
           </a>
         </div>
       </div>

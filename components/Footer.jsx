@@ -128,7 +128,7 @@ export default function Footer({ localizedCategories = { en: [], 'zh-tw': [], th
             aria-label="Lucky Sun Shine の Instagram を開く"
             className="mt-3 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-300 bg-white text-amber-700 hover:bg-amber-50 hover:text-amber-900 text-sm font-bold shadow-sm transition-colors"
           >
-            <InstagramIcon className="w-4 h-4 text-amber-600" />
+            <InstagramIcon gradient className="w-4 h-4" />
             Instagram
             <span aria-hidden="true">→</span>
           </a>
@@ -157,7 +157,7 @@ export default function Footer({ localizedCategories = { en: [], 'zh-tw': [], th
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 hover:text-amber-700"
               >
-                <InstagramIcon className="w-3.5 h-3.5 text-amber-600" />
+                <InstagramIcon gradient className="w-3.5 h-3.5" />
                 Instagram
               </a>
             </li>
