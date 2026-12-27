@@ -39,7 +39,7 @@ export default function ArticleCover({ post, variant = 'card', locale = 'ja', cl
 
   if (cardImage) {
     return (
-      <div className={`relative w-full h-44 overflow-hidden bg-gradient-to-br ${gradient} ${className}`}>
+      <div className={`relative w-full h-36 sm:h-44 overflow-hidden bg-gradient-to-br ${gradient} ${className}`}>
         <img
           src={cardImage}
           alt=""

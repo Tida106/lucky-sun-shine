@@ -575,15 +575,18 @@ export default function ZhTwHomePage() {
           <div className="mb-5">
             <SunSpeechBubble>想稍微提升一下運氣的日子，歡迎來看看✨</SunSpeechBubble>
           </div>
-          <div className="flex items-end justify-between mb-8">
-            <div>
-              <h2 className="font-display text-2xl font-bold text-ink-900 flex items-center gap-3">
+          <div className="flex flex-wrap items-end justify-between gap-3 mb-8">
+            <div className="w-full sm:w-auto">
+              <h2 className="font-display text-xl sm:text-2xl font-bold text-ink-900 flex items-center gap-3">
                 <SunOrnament className="w-6 h-6 text-amber-500 shrink-0" />
                 <span>今天想讀的開運故事</span>
               </h2>
               <span aria-hidden="true" className="heading-rule mt-3 ml-9" />
             </div>
-            <span className="text-sm text-ink-500">最新 {latest.length} 篇</span>
+            <Link prefetch={false} href="/zh-tw/blog/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amber-500 text-white font-bold text-sm shadow-[0_4px_14px_rgba(245,158,11,0.35)] hover:bg-amber-600 hover:shadow-[0_8px_22px_rgba(245,158,11,0.45)] transition-all shrink-0 mb-1">
+              查看所有文章
+              <span aria-hidden="true">→</span>
+            </Link>
           </div>
           {latest.length === 0 ? (
             <p className="text-ink-500 text-sm">文章準備中。</p>

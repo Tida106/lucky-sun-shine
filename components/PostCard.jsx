@@ -21,7 +21,7 @@ export default function PostCard({ post, locale = 'ja' }) {
             <ArticleCover post={post} variant="card" locale={locale} />
           </div>
         </div>
-        <div className="p-6">
+        <div className="p-4 sm:p-6">
           <div className="flex items-center gap-2 text-xs mb-2">
             <span className={`px-2 py-0.5 rounded-full font-medium ${cat?.pastel ? `${cat.pastel.accentBg} ${cat.pastel.accent}` : 'bg-amber-100 text-amber-700'}`}>
               {catName}
@@ -32,10 +32,10 @@ export default function PostCard({ post, locale = 'ja' }) {
             {post.title}
           </h2>
           {post.description && (
-            <p className="mt-2 text-sm text-ink-700 line-clamp-3">{post.description}</p>
+            <p className="mt-2 text-sm text-ink-700 line-clamp-2 sm:line-clamp-3">{post.description}</p>
           )}
           {post.tags?.length > 0 && (
-            <div className="mt-3 flex flex-wrap gap-1">
+            <div className="mt-3 hidden sm:flex flex-wrap gap-1">
               {post.tags.slice(0, 3).map((t) => (
                 <span key={t} className="text-[10px] px-2 py-0.5 rounded bg-amber-50 text-amber-800">
                   #{t}
