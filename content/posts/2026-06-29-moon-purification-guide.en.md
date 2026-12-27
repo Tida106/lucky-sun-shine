@@ -1,10 +1,11 @@
 ---
-title: "Moonlight Crystal Cleansing: How Long, Cloudy Nights & Full vs New Moon"
-description: "How long to leave crystals in the moonlight (one night, about 4-8 hours, is a common guideline). Steps for full and new moons, cloudy or rainy nights, window-sill cleansing, and which stones need care."
+title: "How Long to Cleanse Crystals in Moonlight? 4–8 Hours, Plus Cloudy Night Tips"
+description: "Leave crystals in moonlight for one night, about 4–8 hours, as a common guideline. Easy steps for full and new moons, what to do on cloudy or rainy nights, window-sill cleansing, and stones to keep out of the light."
 date: "2026-06-29"
 category: "powerstones"
 tags: ["Cleansing Methods", "Moonlight Cleansing", "Full Moon", "New Moon", "Crystal Care"]
 cover: "/images/posts/moon-purification-guide.jpg"
+updated: "2026-12-27"
 draft: false
 ---
 

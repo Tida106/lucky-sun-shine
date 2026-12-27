@@ -1,11 +1,12 @@
 ---
-title: "能量石的月光浴要幾小時？滿月・新月・陰天的做法"
-description: "能量石的月光浴，以一晚（4～8小時）為準。溫柔解說滿月・新月的步驟、陰天或雨天・沒有陽台時能否以窗邊代替、石頭的注意事項、每個月查詢月亮的方法。"
+title: "能量石月光浴要幾小時？一晚4～8小時為準｜滿月・新月・陰天做法"
+description: "能量石的月光浴，以一晚（4～8小時）為準。滿月・新月的步驟、陰天或雨天・沒有陽台時能否改放窗邊、不適合月光浴的石頭，新手也能輕鬆看懂。"
 date: "2026-06-29"
 category: "powerstones"
 tags: ["淨化方法", "月光浴", "滿月", "新月", "保養"]
 slug: "moon-purification-guide"
 cover: "/images/posts/moon-purification-guide.jpg"
+updated: "2026-12-27"
 draft: false
 ---
 
