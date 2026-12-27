@@ -1,8 +1,8 @@
 ---
-title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Girls und Panzer, Fruits Basket, Chihayafuru & Lucky Star Locations"
-description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Oarai Isosaki Shrine (Girls und Panzer), Nikko Toshogu (Fruits Basket), Omi Jingu (Chihayafuru) and Washinomiya Shrine (Lucky Star), with highlights and visiting manners."
+title: "Anime Pilgrimage Shrines in Japan: Demon Slayer, Your Name, Weathering With You, Girls und Panzer, Fruits Basket, Chihayafuru & Lucky Star Locations"
+description: "A guide to shrines and temples known as anime pilgrimage spots, sorted by series. Visit Kamado Shrine and Sensoji (Demon Slayer), Suwa Taisha and Suga Shrine (Your Name), Kisho Shrine (Weathering With You), Oarai Isosaki Shrine (Girls und Panzer), Nikko Toshogu (Fruits Basket), Omi Jingu (Chihayafuru) and Washinomiya Shrine (Lucky Star), with highlights and visiting manners."
 date: "2026-11-30"
-updated: "2026-11-30"
+updated: "2026-12-27"
 category: powerspots
 tags:
   - Anime Pilgrimage
@@ -29,6 +29,7 @@ This page gathers the anime-related shrines and temples we cover on this site, *
 | *Demon Slayer* | [Sensoji](#kimetsu) | Tokyo | Kaminarimon gate and an evening visit |
 | *Your Name.* | [Suwa Taisha](#kiminonawa) | Nagano | Lake Suwa and an ancient shrine of four sanctuaries |
 | *Your Name.* | [Keta Wakamiya Shrine & Suga Shrine](#kiminonawa) | Gifu / Tokyo | A stone-stairway shrine, and the staircase from the final scene |
+| *Weathering With You* | [Kisho Shrine (Koenji Hikawa Shrine)](#tenki) | Tokyo | Japan's only weather shrine, with sunshine charms and geta ema |
 | *Girls und Panzer* | [Oarai Isosaki Shrine](#garupan) | Ibaraki | The Kamiiso Torii and the stairs from the movie |
 | *Fruits Basket* | [Nikko Toshogu](#fruba) | Tochigi | Zodiac carvings and the "Sleeping Cat" |
 | *Chihayafuru* | [Omi Jingu](#chihaya) | Shiga | The home of competitive karuta and its title matches |
@@ -55,6 +56,16 @@ This page gathers the anime-related shrines and temples we cover on this site, *
 - **Highlights**: Lake Suwa at dusk, the Onbashira pillars, the Seto River and white-walled storehouse district of Hida-Furukawa, and braided-cord (kumihimo) workshops
 - **Blessings traditionally associated**: Suga Shrine is said to be loved for warding off misfortune, bringing good luck, business prosperity and good relationships
 - **Detailed guide**: [Your Name. Pilgrimage: Suwa Taisha, Hida-Furukawa & Suga Shrine](/blog/kiminonawa-suwa-hida/)
+
+## <span id="tenki"></span>*Weathering With You* — Kisho Shrine (Koenji Hikawa Shrine, Tokyo)
+
+**Kisho Shrine** (inside Koenji Hikawa Shrine, Suginami, Tokyo) is known as a pilgrimage spot for the film *Weathering With You*, and it is **Japan's only shrine dedicated to the weather**. It stands in the middle of town, about a 2-minute walk from JR Koenji Station, and enshrines Yagokoro Omoikane no Mikoto.
+
+The rooftop shrine in the film is most often linked to **Asahi Inari Shrine** on top of a building in Ginza. As it sits on a private rooftop, please visit quietly.
+
+- **Highlights**: sunshine charms, teru-teru omikuji with a teru-teru bozu doll inside, geta-shaped ema, and monthly-changing goshuin
+- **Blessings traditionally associated**: prayers for fine weather and other weather-related wishes
+- **Detailed guide**: [Weathering With You Pilgrimage: Kisho Shrine](/blog/tenki-no-ko-kisho-jinja/)
 
 ## <span id="garupan"></span>*Girls und Panzer* — Oarai Isosaki Shrine (Ibaraki)
 
@@ -238,7 +249,7 @@ A. Yes. Every place is appealing for its history and scenery as a shrine or temp
 ## Summary
 
 - Shrines and temples that are anime pilgrimage spots are also **historic places of prayer**
-- *Demon Slayer*: **Kamado Shrine (Fukuoka) and Sensoji (Tokyo)**. *Your Name.*: **Suwa Taisha (Nagano), Keta Wakamiya Shrine (Gifu) and Suga Shrine (Tokyo)**
+- *Demon Slayer*: **Kamado Shrine (Fukuoka) and Sensoji (Tokyo)**. *Your Name.*: **Suwa Taisha (Nagano), Keta Wakamiya Shrine (Gifu) and Suga Shrine (Tokyo)**. *Weathering With You*: **Kisho Shrine (Tokyo)**
 - *Girls und Panzer*: **Oarai Isosaki Shrine (Ibaraki)**. *Fruits Basket*: **Nikko Toshogu (Tochigi)**. *Chihayafuru*: **Omi Jingu (Shiga)**. *Lucky Star*: **Washinomiya Shrine (Saitama)**
 - The keys to a good pilgrimage: **pray first, follow the photo rules, and check the latest information**
 
