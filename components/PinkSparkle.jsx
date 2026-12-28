@@ -58,21 +58,12 @@ function makeItems(variant) {
     for (let i = 0; i < 50; i++) add('star', i % 3 === 0 ? 14 : i % 3 === 1 ? 20 : 28, i % 3 === 1 ? '#ffffff' : '#ffeaa0', { strong: true });
     return items;
   }
-  for (let i = 0; i < 16; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
+  for (let i = 0; i < 90; i++) add('glow', i % 2 ? 44 : 30, i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(255,243,176,.55)', { blur: 8 });
   for (let i = 0; i < 70; i++) add('dot', i % 5 === 0 ? 5 : 3, i % 3 ? '#ffffff' : '#fff3b0');
   for (let i = 0; i < 14; i++) add('star', i % 2 ? 12 : 16, i % 2 ? '#ffffff' : '#fff3b0');
   return items;
 }
 const ITEMS = makeItems('pink');
-// 大きな光の靄（ピンクのセクション用）。x,y は%、w,h は px
-const HAZE = Array.from({ length: 24 }, (_, i) => [
-  [14, 78, 30, 62, 20, 90, 46, 8][i % 8] + ((i * 7) % 5),
-  3 + i * 4.1,
-  520 + ((i * 53) % 4) * 90,
-  360 + ((i * 37) % 4) * 70,
-  [0.85, 0.8, 0.9, 0.75][i % 4],
-  i % 3 === 1 ? '255,244,200' : '255,255,255',
-]);
 const DUST = makeItems('dust');
 const FLOW = makeItems('flow');
 const GIFT = makeItems('gift');
@@ -121,10 +112,6 @@ export default function PinkSparkle({ variant = 'pink' }) {
           <span className="absolute" style={{ left: '-20%', top: '42%', width: '140%', height: 32, transform: 'rotate(-14deg)', background: 'linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.9) 50%,rgba(255,255,255,0))', filter: 'blur(10px)' }} />
         </>
       )}
-      {variant === 'pink' &&
-        HAZE.map(([x, y, w, h, a, c], i) => (
-          <span key={'h' + i} className="absolute" style={{ left: x + '%', top: y + '%', width: w, height: h, transform: 'translate(-50%,-50%)', background: `radial-gradient(closest-side,rgba(${c},${a}),rgba(${c},0))` }} />
-        ))}
       {list.map((it, i) => (
         <span
           key={i}
