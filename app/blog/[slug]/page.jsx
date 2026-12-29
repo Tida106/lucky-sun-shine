@@ -297,7 +297,7 @@ export default async function BlogPostPage({ params }) {
 
         {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
           <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
-            {`最後まで読んでくれてありがとう🌻\n干支にちなんだ授与品は、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\nでも、干支の限定授与品は、なくなり次第おしまいになることも多いから要注意💦\n気になる神社があったら、公式ページで最新の授与状況をチェックして、早めに会いに行ってみてね！💛`}
+            {`最後まで読んでくれてありがとう🌻\n干支にちなんだものは、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\n神社の授与品は、なくなり次第おしまいになることも多いよ\n遠くて行けないときは、下のリンクから、ひつじの置物や、参拝のおともになるかわいいグッズもチェックしてみてね！💛`}
           </BlogMascotBubble>
         )}
         {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
@@ -307,8 +307,8 @@ export default async function BlogPostPage({ params }) {
             items={[
               { title: '未年の干支置物・飾りを楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('干支 置物 未 ひつじ')}/`) },
               { title: '未年の干支置物・飾りをAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('干支 置物 未 ひつじ')}&tag=${amazonTag}` },
-              { title: 'かわいい御朱印帳を楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('御朱印帳 かわいい')}/`) },
-              { title: 'かわいい御朱印帳をAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('御朱印帳 かわいい')}&tag=${amazonTag}` },
+              { title: 'ひつじのかわいいグッズを楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('ひつじ 雑貨 かわいい')}/`) },
+              { title: 'ひつじのかわいいグッズをAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('ひつじ 雑貨 かわいい')}&tag=${amazonTag}` },
             ]}
           />
         )}
