@@ -297,7 +297,7 @@ export default async function BlogPostPage({ params }) {
 
         {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
           <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
-            {`最後まで読んでくれてありがとう🌻\n干支にちなんだものは、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\n神社の授与品は、なくなり次第おしまいになることも多いよ\n遠くて行けないときは、下のリンクから、ひつじの置物や、参拝のおともになるかわいいグッズもチェックしてみてね！💛`}
+            {`最後まで読んでくれてありがとう🌻\n干支にちなんだものは、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\n神社の授与品は、なくなり次第おしまいになることも多いよ\n下のリンクから、ひつじの置物や、かわいいグッズもチェックしてみてね！💛`}
           </BlogMascotBubble>
         )}
         {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
