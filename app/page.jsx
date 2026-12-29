@@ -480,6 +480,27 @@ export default function HomePage() {
                 </li>
               );
             })}
+            <li>
+              <Link prefetch={false} href="/blog/hitsuji-jinja-2027/" className="group flex items-center gap-3 md:gap-4 rounded-2xl border-[3px] border-amber-500 bg-gradient-to-br from-pink-50 via-violet-50 to-yellow-50 px-4 py-3 md:px-5 md:py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                <img src="/images/mascot-sheep-2027.png" alt="" width="360" height="358" loading="lazy" decoding="async" className="w-9 h-9 md:w-10 md:h-10 object-contain shrink-0 drop-shadow-sm" />
+                <img
+                  src="/images/ranking/spot-hitsuji-2027.webp"
+                  alt="親子のひつじと、お正月飾りの水彩イラスト"
+                  width="320"
+                  height="320"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-16 h-16 md:w-20 md:h-20 rounded-xl object-cover shrink-0 border border-amber-300"
+                />
+                <div className="min-w-0">
+                  <div className="text-xs md:text-sm font-extrabold text-violet-700">🌟 特別枠｜2027年は未年</div>
+                  <h3 className="font-display text-lg md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-violet-700 transition-colors">
+                    ひつじの神社4選
+                  </h3>
+                  <p className="text-xs md:text-base text-ink-700 leading-snug">羊神社・七社神社など、ひつじ縁の社</p>
+                </div>
+              </Link>
+            </li>
           </ol>
           <div className="grid gap-4 lg:gap-6">
             {SPOT_GROUPS.map((g, gi) => (
