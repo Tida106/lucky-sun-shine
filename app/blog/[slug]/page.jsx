@@ -300,6 +300,18 @@ export default async function BlogPostPage({ params }) {
             {`最後まで読んでくれてありがとう🌻\n干支にちなんだ授与品は、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\nでも、干支の限定授与品は、なくなり次第おしまいになることも多いから要注意💦\n気になる神社があったら、公式ページで最新の授与状況をチェックして、早めに会いに行ってみてね！💛`}
           </BlogMascotBubble>
         )}
+        {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
+          <RelatedProducts
+            post={post}
+            heading="未年の縁起物をチェック"
+            items={[
+              { title: '未年の干支置物・飾りを楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('干支 置物 未 ひつじ')}/`) },
+              { title: '未年の干支置物・飾りをAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('干支 置物 未 ひつじ')}&tag=${amazonTag}` },
+              { title: 'かわいい御朱印帳を楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('御朱印帳 かわいい')}/`) },
+              { title: 'かわいい御朱印帳をAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('御朱印帳 かわいい')}&tag=${amazonTag}` },
+            ]}
+          />
+        )}
 
         {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && !ETO_ITEM_SLUGS.includes(post.slug) && (
           <>
