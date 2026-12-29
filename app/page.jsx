@@ -495,9 +495,9 @@ export default function HomePage() {
                 <div className="min-w-0">
                   <div className="text-xs md:text-sm font-extrabold text-violet-700">🌟 特別枠｜2027年は未年</div>
                   <h3 className="font-display text-lg md:text-2xl font-extrabold text-ink-900 leading-snug group-hover:text-violet-700 transition-colors">
-                    ひつじの神社4選
+                    ひつじの神社・寺院
                   </h3>
-                  <p className="text-xs md:text-base text-ink-700 leading-snug">羊神社・七社神社など、ひつじ縁の社</p>
+                  <p className="text-xs md:text-base text-ink-700 leading-snug">羊神社・七社神社・下鴨神社ほか</p>
                 </div>
               </Link>
             </li>
