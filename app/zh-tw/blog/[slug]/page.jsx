@@ -209,9 +209,15 @@ export default async function BlogPostPage({ params }) {
 
         <ShareButtons url={`${site.url}/zh-tw/blog/${post.slug}/`} title={post.title} image={`${site.url}/og-image.jpg`} className="mt-12" />
 
-        <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽醬" className="mt-12">
+        {post.slug === "hitsuji-jinja-2027" ? (
+          <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽醬" className="mt-12">
+            {`謝謝你讀到最後🌻\n和當年生肖有關的授與品，是只有那一年才有的吉祥物。2027年羊年，不妨迎一件羊的授與品，展開新的一年✨\n不過生肖限定的授與品，常常送完即止，要特別留意💦\n有興趣的神社，記得先到官方頁面確認最新的授與狀況，早點去見見它們吧！💛`}
+          </BlogMascotBubble>
+        ) : (
+          <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽醬" className="mt-12">
           {`謝謝你讀到最後🌻\n和天然石的相遇都是一期一會。如果現在憑直覺「就是這個！」被某顆石頭吸引，那很可能就是現在的你所需要的命定之石✨\n不過色澤漂亮、讓人一見鍾情的石頭，常常很快就被其他人迎回家囉💦\n為了不讓自己後悔「早知道那時候就看一下了…」，記得先看看現在上架的款式吧！💛`}
         </BlogMascotBubble>
+        )}
 
         <TravelAffiliate slug={post.slug} locale={LOCALE} />
 

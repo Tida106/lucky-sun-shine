@@ -18,6 +18,7 @@ import StoneThumbEnhancer from "@/components/StoneThumbEnhancer";
 import PhoneFortuneCTA from "@/components/PhoneFortuneCTA";
 
 // 記事下を商品リンクではなく電話占いCTAにする占い系記事
+const ETO_ITEM_SLUGS = ["hitsuji-jinja-2027"];
 const FORTUNE_SLUGS = ["kyusei-2027-direction", "eto-ranking-2027", "zodiac-ranking-2027"];
 import RelatedProducts from "@/components/RelatedProducts";
 import RakutenTravelCard from "@/components/RakutenTravelCard";
@@ -294,7 +295,13 @@ export default async function BlogPostPage({ params }) {
           </>
         )}
 
-        {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && (
+        {!isSpotPost && ETO_ITEM_SLUGS.includes(post.slug) && (
+          <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
+            {`最後まで読んでくれてありがとう🌻\n干支にちなんだ授与品は、その年だけの縁起物。2027年の未年は、ひつじの授与品を迎えて新年をはじめてみてね✨\nでも、干支の限定授与品は、なくなり次第おしまいになることも多いから要注意💦\n気になる神社があったら、公式ページで最新の授与状況をチェックして、早めに会いに行ってみてね！💛`}
+          </BlogMascotBubble>
+        )}
+
+        {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && !ETO_ITEM_SLUGS.includes(post.slug) && (
           <>
             {/* ▼通常の記事下固定メッセージ（パワーストーン購入誘導など） */}
             <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
