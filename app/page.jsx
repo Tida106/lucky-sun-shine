@@ -482,7 +482,7 @@ export default function HomePage() {
             })}
             <li>
               <Link prefetch={false} href="/blog/hitsuji-jinja-2027/" className="group flex items-center gap-3 md:gap-4 rounded-2xl border-[3px] border-amber-500 bg-gradient-to-br from-pink-50 via-violet-50 to-yellow-50 px-4 py-3 md:px-5 md:py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
-                <img src="/images/mascot-sheep-2027.png" alt="" width="360" height="358" loading="lazy" decoding="async" className="w-9 h-9 md:w-10 md:h-10 object-contain shrink-0 drop-shadow-sm" />
+                <img src="/images/icon-fuji-sunrise-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async" className="w-12 h-12 md:w-14 md:h-14 object-contain shrink-0 drop-shadow-sm" />
                 <img
                   src="/images/ranking/spot-hitsuji-2027.webp"
                   alt="親子のひつじと、お正月飾りの水彩イラスト"
