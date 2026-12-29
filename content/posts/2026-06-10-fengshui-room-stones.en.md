@@ -1,11 +1,12 @@
 ---
-title: "Complete Feng Shui Guide: Crystal Placement by Room"
+title: "Feng Shui Crystal Placement by Room: Entrance, Bedroom, Kitchen & More"
 description: "This complete guide, from a Feng Shui perspective, explains the optimal crystals and their placement for each of the 7 spaces in your home: entrance, living room, bedroom, home office, kitchen, bathroom, and children's room. It covers everything from combining stones with directions to important purification tips."
 date: "2026-06-10"
 category: "powerstones"
 tags: ["Black Tourmaline", "Rooms", "Home Decor", "Entrance", "Bedroom", "Living Room"]
 author: "Sun-chan"
 draft: false
+updated: "2026-12-29"
 ---
 
 ## Introduction

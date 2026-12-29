@@ -1,8 +1,8 @@
 ---
-title: "能量石可以帶進浴室・溫泉・海裡嗎？附各石頭速查表"
+title: "能量石可以泡澡・泡溫泉・下海嗎？石頭別OK/NG速查表"
 description: "整理了浴室・溫泉・海・泳池各情境下，各石頭的OK/NG速查表，以及忘記取下時的處理方法。也解說怕水的石頭與橡皮繩劣化的注意事項。"
 date: "2026-07-01"
-updated: "2026-10-08"
+updated: "2026-12-29"
 category: "powerstones"
 tags: ["水晶", "手鍊", "淨化方法", "入門"]
 slug: "powerstone-water-guide"

@@ -1,5 +1,5 @@
 ---
-title: "9 Popular Crystals for Protection and Warding Off Evil"
+title: "9 Protective Crystals to Ward Off Bad Luck: Meanings & How to Choose"
 description: >-
   A comprehensive introduction to 9 popular crystals traditionally cherished as talismans for protection, warding off evil, and purification. This article serves as a hub and gateway to individual pages detailing each stone for protection and spiritual cleansing.
 date: '2026-05-26'
@@ -11,6 +11,7 @@ tags:
   - Recommended Stones
   - Summary
 draft: false
+updated: "2026-12-29"
 ---
 
 ## Introduction

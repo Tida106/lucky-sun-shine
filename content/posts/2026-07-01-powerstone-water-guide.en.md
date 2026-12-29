@@ -1,10 +1,11 @@
 ---
-title: "Can You Take Your Crystals into the Bath, Hot Springs, or Ocean? A Guide to Water, Heat, and Salt Concerns"
+title: "Can You Wear Crystals in the Bath, Hot Springs or Ocean? OK vs. NG Chart"
 description: "Is it okay to wear your crystals in the bath, hot springs, ocean, or pool? This comprehensive guide explains the effects of water, heat, salt, and chlorine, provides a quick reference chart for stone-specific dos and don'ts, tips for when you forget to remove them, and warnings about elastic cord degradation."
 date: "2026-07-01"
 category: "powerstones"
 tags: ["Crystal Quartz", "Bracelet", "Purification Methods", "Beginner's Guide"]
 draft: false
+updated: "2026-12-29"
 ---
 
 ## Introduction: The Short Answer is "It's Best to Take Them Off"
