@@ -11,9 +11,9 @@ import KyuseiClientZh from './KyuseiClientZh';
 const LOCALE = 'zh-tw';
 
 export const metadata = {
-  title: '九星氣學本命星查詢｜性格、幸運色、幸運水晶與吉方位',
+  title: '九星氣學本命星查詢｜性格、幸運水晶與2027年吉方位',
   description:
-    '只要輸入生日，就能查出九星氣學的本命星——性格、幸運色、相性良好的本命星、幸運水晶，以及2026年的吉方位。附有1940年到2026年出生者的本命星速查表。',
+    '只要輸入生日，就能查出九星氣學的本命星——性格、幸運色、相性良好的本命星、幸運水晶，以及2027年的吉方位。附有1940年到2026年出生者的本命星速查表。',
   alternates: {
     canonical: '/zh-tw/kyusei/',
     languages: {
@@ -26,7 +26,7 @@ export const metadata = {
   openGraph: {
     title: '九星氣學本命星查詢｜Lucky Sun Shine',
     description:
-      '輸入生日就能查出你的九星氣學本命星——性格、幸運水晶與2026年的吉方位。',
+      '輸入生日就能查出你的九星氣學本命星——性格、幸運水晶與2027年的吉方位。',
     url: `${site.url}/zh-tw/kyusei/`,
     images: [
       {

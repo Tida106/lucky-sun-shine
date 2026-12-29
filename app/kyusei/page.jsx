@@ -7,9 +7,9 @@ import { STARS, getStar, honmeiseiNumber } from '@/lib/kyusei';
 import KyuseiClient from './KyuseiClient';
 
 export const metadata = {
-  title: '九星気学 本命星 早見表｜生年月日でわかる性格・今年の吉方位・ラッキーストーン',
+  title: '九星気学 本命星 早見表｜生年月日でわかる性格・2027年の吉方位・ラッキーストーン',
   description:
-    '生年月日を入力するだけで本命星がわかる九星気学診断。性格・ラッキーカラー・相性の良い本命星・ラッキーストーン・2026年の吉方位をチェック。1940年〜2026年生まれの本命星早見表付き。',
+    '生年月日を入力するだけで本命星がわかる九星気学診断。性格・ラッキーカラー・相性の良い本命星・ラッキーストーン・2027年の吉方位をチェック。1940年〜2026年生まれの本命星早見表付き。',
   alternates: {
     canonical: '/kyusei/',
     languages: {
@@ -19,8 +19,8 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: '九星気学 本命星 早見表｜生年月日でわかる性格・今年の吉方位',
-    description: '生年月日を入力するだけで本命星がわかる九星気学診断。性格・ラッキーストーン・2026年の吉方位をチェック。',
+    title: '九星気学 本命星 早見表｜生年月日でわかる性格・2027年の吉方位',
+    description: '生年月日を入力するだけで本命星がわかる九星気学診断。性格・ラッキーストーン・2027年の吉方位をチェック。',
     url: `${site.url}/kyusei/`,
     images: [
       {

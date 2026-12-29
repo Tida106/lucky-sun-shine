@@ -8,7 +8,8 @@ import { getStarZh, DIRECTION_LABEL_ZH } from '@/lib/kyusei.zh-tw';
 import { STAR_THEME } from '@/lib/kyuseiTheme';
 
 // 吉方位是以固定年份計算的。每年維護此工具時請更新這個數值。
-const THIS_YEAR = 2026;
+const THIS_YEAR = 2026; // 生まれ年の選択肢の上限
+const DIRECTION_YEAR = 2027; // 吉方位を出す対象年
 
 const YEAR_OPTIONS = Array.from({ length: THIS_YEAR - 1920 + 1 }, (_, i) => THIS_YEAR - i);
 const MONTH_OPTIONS = Array.from({ length: 12 }, (_, i) => i + 1);
@@ -45,7 +46,7 @@ export default function KyuseiClientZh({ zhSlugs = [] }) {
     setError('');
     const number = honmeiseiNumber(y, m, d);
     const star = getStarZh(number);
-    const dirs = favorableDirections(number, THIS_YEAR);
+    const dirs = favorableDirections(number, DIRECTION_YEAR);
     setResult({ number, star, dirs });
   };
 
@@ -207,7 +208,7 @@ function ResultCard({ result, onReset, zhSlugs }) {
         {dirs.length > 0 && (
           <div className="mt-4 rounded-xl bg-white/70 border border-white/80 px-4 py-3">
             <p className="text-[11px] font-bold text-ink-500 tracking-widest">
-              {THIS_YEAR}年的吉方位
+              {DIRECTION_YEAR}年的吉方位
             </p>
             <p className="mt-2 font-bold text-ink-900">
               {dirs.map((d) => DIRECTION_LABEL_ZH[d.key]).join('、')}

@@ -10,9 +10,9 @@ import KyuseiClientEn from './KyuseiClientEn';
 const LOCALE = 'en';
 
 export const metadata = {
-  title: 'Nine Star Ki Calculator | Find Your Main Star, Personality, Lucky Directions and Crystals',
+  title: 'Nine Star Ki Calculator 2027 | Main Star, Lucky Directions & Crystals',
   description:
-    'Enter your birth date to find your Nine Star Ki (Kyusei Kigaku) main star — personality, lucky color, compatible stars, lucky crystals, and your favorable directions for 2026. Includes a main-star lookup table for 1940–2026.',
+    'Enter your birth date to find your Nine Star Ki (Kyusei Kigaku) main star — personality, lucky color, compatible stars, lucky crystals, and your favorable directions for 2027. Includes a main-star lookup table for 1940–2026.',
   alternates: {
     canonical: '/en/kyusei/',
     languages: {
@@ -22,9 +22,9 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Nine Star Ki Calculator | Find Your Main Star',
+    title: 'Nine Star Ki Calculator 2027 | Find Your Main Star',
     description:
-      'Enter your birth date to find your Nine Star Ki main star — personality, lucky crystals, and your favorable directions for 2026.',
+      'Enter your birth date to find your Nine Star Ki main star — personality, lucky crystals, and your favorable directions for 2027.',
     url: `${site.url}/en/kyusei/`,
     images: [
       {

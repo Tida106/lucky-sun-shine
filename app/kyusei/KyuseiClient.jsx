@@ -9,7 +9,8 @@ import { STAR_THEME } from '@/lib/kyuseiTheme';
 
 // 吉方位は「今年」固定で案内する機能。来年以降も使い続ける場合は
 // この値を更新すること。
-const THIS_YEAR = 2026;
+const THIS_YEAR = 2026; // 生まれ年の選択肢の上限
+const DIRECTION_YEAR = 2027; // 吉方位を出す対象年
 
 const YEAR_OPTIONS = Array.from({ length: THIS_YEAR - 1920 + 1 }, (_, i) => THIS_YEAR - i);
 const MONTH_OPTIONS = Array.from({ length: 12 }, (_, i) => i + 1);
@@ -44,7 +45,7 @@ export default function KyuseiClient() {
     }
     setError('');
     const r = getKyuseiResult(y, m, d);
-    const dirs = favorableDirections(r.number, THIS_YEAR);
+    const dirs = favorableDirections(r.number, DIRECTION_YEAR);
     setResult({ ...r, dirs });
   };
 
@@ -203,7 +204,7 @@ function ResultCard({ result, onReset }) {
 
         {dirs.length > 0 && (
           <div className="mt-4 rounded-xl bg-white/70 border border-white/80 px-4 py-3">
-            <p className="text-[11px] font-bold text-ink-500 tracking-widest">{THIS_YEAR}年の吉方位</p>
+            <p className="text-[11px] font-bold text-ink-500 tracking-widest">{DIRECTION_YEAR}年の吉方位</p>
             <p className="mt-2 font-bold text-ink-900">
               {dirs.map((d) => d.label).join('・')}
             </p>
