@@ -2,7 +2,7 @@
 title: "Omiwa Shrine Worship Guide"
 description: "This comprehensive guide covers the history, divine blessings, Mount Miwa faith, key worship points, Sai Shrine, the Medicinal Well, sacred mountain ascent (Tohhai), recommended crystals, and surrounding attractions of Omiwa Shrine (1422 Miwa, Sakurai City, Nara Prefecture). It's an essential resource for visiting a sacred site that continues to preserve one of Japan's oldest forms of primitive worship."
 date: "2026-05-10"
-updated: "2026-05-11"
+updated: "2026-12-30"
 category: "powerspots"
 tags: ["Goshuincho", "Nara Prefecture", "Oldest in Japan"]
 author: "Sun-chan"
@@ -15,6 +15,8 @@ viatorSpots:
 ## Introduction
 
 Omiwa Shrine (pronounced O-miwa Jinja) is one of Japan's oldest shrines, unique for having **Mount Miwa (Miwa-yama) itself as its sacred body**. It has no main sanctuary (honden) and has preserved an **ancient form of Shinto worship** for over 1500 years, where visitors directly revere Mount Miwa from behind the worship hall (haiden). **Omononushi-no-Okami**, who appears in the ancient chronicles *Kojiki* and *Nihon Shoki*, is enshrined as the principal deity. The shrine has been revered as a deity of sake brewing, matchmaking, and medicine, making it a hidden yet powerful spiritual spot in Nara. This article covers **Mount Miwa worship, its history, methods for sacred mountain ascent, FAQs, and an editor's note**, all in one convenient guide.
+
+> 🐑 2027 is the Year of the Sheep. Omiwa Shrine has started offering a new Sheep Lucky Charm (1,000 yen). See our <a href="/blog/hitsuji-jinja-2027/" rel="noopener" target="_blank">guide to sheep-themed shrines and temples</a> for details.
 
 ## Table of Contents
 
