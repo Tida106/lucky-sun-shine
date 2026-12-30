@@ -209,7 +209,11 @@ export default async function BlogPostPage({ params }) {
 
         <ShareButtons url={`${site.url}/zh-tw/blog/${post.slug}/`} title={post.title} image={`${site.url}/og-image.jpg`} className="mt-12" />
 
-        {post.slug === "hitsuji-jinja-2027" ? (
+        {post.slug === "fengshui-houseplants-guide" ? (
+          <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽醬" className="mt-12">
+            {`謝謝你讀到最後🌻\n家裡有一盆綠色植物，心情就會變得柔和✨\n挑一盆喜歡的，愉快地展開新的一年吧\n有寵物的家庭，請放在寵物搆不到的地方`}
+          </BlogMascotBubble>
+        ) : post.slug === "hitsuji-jinja-2027" ? (
           <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽醬" className="mt-12">
             {`謝謝你讀到最後🌻\n和當年生肖有關的東西，是只有那一年才有的吉祥物。2027年羊年，不妨迎一件羊的授與品，展開新的一年✨\n神社的授與品，常常送完即止\n也可以看看下方連結裡的羊擺飾和可愛小物！💛`}
           </BlogMascotBubble>

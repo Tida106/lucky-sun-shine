@@ -19,6 +19,7 @@ import PhoneFortuneCTA from "@/components/PhoneFortuneCTA";
 
 // 記事下を商品リンクではなく電話占いCTAにする占い系記事
 const ETO_ITEM_SLUGS = ["hitsuji-jinja-2027"];
+const PLANT_SLUGS = ["fengshui-houseplants-guide"];
 const FORTUNE_SLUGS = ["kyusei-2027-direction", "eto-ranking-2027", "zodiac-ranking-2027"];
 import RelatedProducts from "@/components/RelatedProducts";
 import RakutenTravelCard from "@/components/RakutenTravelCard";
@@ -313,7 +314,25 @@ export default async function BlogPostPage({ params }) {
           />
         )}
 
-        {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && !ETO_ITEM_SLUGS.includes(post.slug) && (
+        {!isSpotPost && PLANT_SLUGS.includes(post.slug) && (
+          <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
+            {`最後まで読んでくれてありがとう🌻\n観葉植物は、お部屋に緑があるだけで、気持ちがやわらぐよね✨\nお気に入りの一鉢を迎えて、気持ちよく新年をはじめてみてね\nペットがいるお家は、ペットが届かない場所に置いてね\n下のリンクから、観葉植物もチェックしてみてね！💛`}
+          </BlogMascotBubble>
+        )}
+        {!isSpotPost && PLANT_SLUGS.includes(post.slug) && (
+          <RelatedProducts
+            post={post}
+            heading="観葉植物をチェック"
+            items={[
+              { title: 'パキラ（観葉植物）を楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('パキラ 観葉植物')}/`) },
+              { title: 'パキラ（観葉植物）をAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('パキラ 観葉植物')}&tag=${amazonTag}` },
+              { title: '観葉植物をまとめて楽天市場で探す', price: 'おすすめアイテム一覧', url: rakutenAf(`https://search.rakuten.co.jp/search/mall/${encodeURIComponent('観葉植物 おしゃれ')}/`) },
+              { title: '観葉植物をまとめてAmazonで探す', price: '関連グッズをチェック', url: `https://www.amazon.co.jp/s?k=${encodeURIComponent('観葉植物 おしゃれ')}&tag=${amazonTag}` },
+            ]}
+          />
+        )}
+
+        {!isSpotPost && !FORTUNE_SLUGS.includes(post.slug) && !ETO_ITEM_SLUGS.includes(post.slug) && !PLANT_SLUGS.includes(post.slug) && (
           <>
             {/* ▼通常の記事下固定メッセージ（パワーストーン購入誘導など） */}
             <BlogMascotBubble tone="cream" src="/images/mascot-sun-thanks.png" alt="太陽ちゃん" className="mt-12">
