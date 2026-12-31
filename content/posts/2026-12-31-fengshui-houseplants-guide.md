@@ -71,9 +71,9 @@ draft: false
 
 ### 6. ガジュマル（どこでも）
 
-<figure class="photo">
-<img src="/images/posts/fengshui-ficus-1200.webp" srcset="/images/posts/fengshui-ficus-640.webp 640w, /images/posts/fengshui-ficus-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="829" loading="lazy" decoding="async" alt="ガジュマル（Ficus microcarpa）の盆栽。ふくらんだ根元が特徴で、同じ株を2方向から撮影した合成写真です">
-<figcaption>ガジュマル（Ficus microcarpa）の盆栽。ふくらんだ根元が特徴で、同じ株を2方向から撮影した合成写真です。Photo: Jules Verne Times Two / <a href="http://julesvernex2.com" rel="noopener" target="_blank">julesvernex2.com</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC-BY-SA-4.0</a>（<a href="https://commons.wikimedia.org/wiki/File:Bonsai_Adam_and_Eve_(PPL2-Enhanced)_julesvernex2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>、リサイズ）</figcaption>
+<figure class="photo sm">
+<img src="/images/posts/fengshui-ficus-480.webp" srcset="/images/posts/fengshui-ficus-260.webp 260w, /images/posts/fengshui-ficus-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="736" loading="lazy" decoding="async" alt="ガジュマルの盆栽（Ficus microcarpa「ギンセン」）。根元がふくらみ、つやのある丸い葉をつけます">
+<figcaption>ガジュマルの盆栽（Ficus microcarpa「ギンセン」）。根元がふくらみ、つやのある丸い葉をつけます。写真：Didier Descouens／<a href="https://commons.wikimedia.org/wiki/File:MHNT_Ficus_microcarpa_Ginseng.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>（リサイズ）</figcaption>
 </figure>
 
 沖縄では、精霊が宿る木と言い伝えられ、「幸せを呼ぶ木」として親しまれます。ふくらんだ根元の形も、人気のポイントです。

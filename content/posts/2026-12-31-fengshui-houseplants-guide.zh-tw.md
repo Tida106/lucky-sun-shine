@@ -71,9 +71,9 @@ draft: false
 
 ### 6. 榕樹（ガジュマル，任何地方）
 
-<figure class="photo">
-<img src="/images/posts/fengshui-ficus-1200.webp" srcset="/images/posts/fengshui-ficus-640.webp 640w, /images/posts/fengshui-ficus-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="829" loading="lazy" decoding="async" alt="榕樹（Ficus microcarpa，日文稱ガジュマル）盆栽。根部膨大，這是同一株從兩個角度拍攝的合成照片">
-<figcaption>榕樹（Ficus microcarpa，日文稱ガジュマル）盆栽。根部膨大，這是同一株從兩個角度拍攝的合成照片. Photo: Jules Verne Times Two / <a href="http://julesvernex2.com" rel="noopener" target="_blank">julesvernex2.com</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC-BY-SA-4.0</a>（<a href="https://commons.wikimedia.org/wiki/File:Bonsai_Adam_and_Eve_(PPL2-Enhanced)_julesvernex2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>，已縮小尺寸）</figcaption>
+<figure class="photo sm">
+<img src="/images/posts/fengshui-ficus-480.webp" srcset="/images/posts/fengshui-ficus-260.webp 260w, /images/posts/fengshui-ficus-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="736" loading="lazy" decoding="async" alt="榕樹（Ficus microcarpa「人參榕」）盆栽。根部膨大，葉片圓潤有光澤">
+<figcaption>榕樹（Ficus microcarpa「人參榕」）盆栽。根部膨大，葉片圓潤有光澤。照片：Didier Descouens／<a href="https://commons.wikimedia.org/wiki/File:MHNT_Ficus_microcarpa_Ginseng.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>（已縮小尺寸）</figcaption>
 </figure>
 
 在沖繩，相傳有精靈棲宿於此樹，是深受喜愛的「帶來幸福之樹」。

@@ -71,9 +71,9 @@ Tough and easy for beginners. Its soft trailing vines are said to create a gentl
 
 ### 6. Ficus microcarpa, "Gajumaru" (anywhere)
 
-<figure class="photo">
-<img src="/images/posts/fengshui-ficus-1200.webp" srcset="/images/posts/fengshui-ficus-640.webp 640w, /images/posts/fengshui-ficus-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="829" loading="lazy" decoding="async" alt="A Ficus microcarpa ("Gajumaru") bonsai with a swollen base, shown from two angles in one composite photo">
-<figcaption>A Ficus microcarpa ("Gajumaru") bonsai with a swollen base, shown from two angles in one composite photo. Photo: Jules Verne Times Two / <a href="http://julesvernex2.com" rel="noopener" target="_blank">julesvernex2.com</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC-BY-SA-4.0</a> (<a href="https://commons.wikimedia.org/wiki/File:Bonsai_Adam_and_Eve_(PPL2-Enhanced)_julesvernex2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, resized)</figcaption>
+<figure class="photo sm">
+<img src="/images/posts/fengshui-ficus-480.webp" srcset="/images/posts/fengshui-ficus-260.webp 260w, /images/posts/fengshui-ficus-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="736" loading="lazy" decoding="async" alt="A Ficus microcarpa "Ginseng" bonsai (gajumaru), with a swollen base and glossy round leaves">
+<figcaption>A Ficus microcarpa "Ginseng" bonsai (gajumaru), with a swollen base and glossy round leaves. Photo: Didier Descouens / <a href="https://commons.wikimedia.org/wiki/File:MHNT_Ficus_microcarpa_Ginseng.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a> (resized)</figcaption>
 </figure>
 
 In Okinawa it is said that spirits dwell in this tree, and it is loved as a tree that brings happiness.

@@ -71,9 +71,9 @@ draft: false
 
 ### 6. ไทรย้อยใบแหลม / กาจูมารุ (Ficus microcarpa) (ที่ไหนก็ได้)
 
-<figure class="photo">
-<img src="/images/posts/fengshui-ficus-1200.webp" srcset="/images/posts/fengshui-ficus-640.webp 640w, /images/posts/fengshui-ficus-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="829" loading="lazy" decoding="async" alt="บอนไซไทรย้อยใบแหลม (Ficus microcarpa) โคนต้นอวบ เป็นภาพประกอบถ่ายจากสองมุมของต้นเดียวกัน">
-<figcaption>บอนไซไทรย้อยใบแหลม (Ficus microcarpa) โคนต้นอวบ เป็นภาพประกอบถ่ายจากสองมุมของต้นเดียวกัน. Photo: Jules Verne Times Two / <a href="http://julesvernex2.com" rel="noopener" target="_blank">julesvernex2.com</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC-BY-SA-4.0</a> (<a href="https://commons.wikimedia.org/wiki/File:Bonsai_Adam_and_Eve_(PPL2-Enhanced)_julesvernex2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, ปรับขนาด)</figcaption>
+<figure class="photo sm">
+<img src="/images/posts/fengshui-ficus-480.webp" srcset="/images/posts/fengshui-ficus-260.webp 260w, /images/posts/fengshui-ficus-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="736" loading="lazy" decoding="async" alt="บอนไซไทรย้อยใบแหลม Ficus microcarpa "Ginseng" โคนต้นอวบ ใบกลมเป็นมัน">
+<figcaption>บอนไซไทรย้อยใบแหลม Ficus microcarpa "Ginseng" โคนต้นอวบ ใบกลมเป็นมัน — ภาพ: Didier Descouens / <a href="https://commons.wikimedia.org/wiki/File:MHNT_Ficus_microcarpa_Ginseng.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a> (ปรับขนาด)</figcaption>
 </figure>
 
 ที่โอกินาวาเชื่อว่ามีวิญญาณสถิตในต้นไม้นี้ และรักกันในฐานะต้นไม้ที่นำความสุขมา
