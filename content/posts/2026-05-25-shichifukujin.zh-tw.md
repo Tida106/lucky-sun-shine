@@ -3,6 +3,7 @@ title: "七福神｜七位神明・御利益・七福神巡禮的樂趣完全指
 description: "完整解說七福神（惠比壽・大黑天・毘沙門天・辯財天・福祿壽・壽老人・布袋）的意義與御利益。涵蓋七福神巡禮的方法、知名路線、御朱印・色紙的蒐集方式、擺飾的挑選與擺放、常見疑問的實用指南。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/shichifukujin-wide.webp"
 category: "lucky-goods"
 tags: ["七福神", "吉祥物", "御朱印", "七福神巡禮"]
 slug: "shichifukujin"

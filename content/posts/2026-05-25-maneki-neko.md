@@ -3,6 +3,7 @@ title: "招き猫の選び方｜色・手の向き・サイズ・置き場所ま
 description: "招き猫の意味と選び方を完全解説。右手挙げ・左手挙げの違い、色別のご利益（白・三毛・金・黒・ピンク等）、サイズと産地、相場の目安、Amazon・楽天など購入先の選び方、お手入れ・処分の作法、よくある疑問まで網羅した実用ガイドです。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/maneki-neko-wide.webp"
 category: "lucky-goods"
 tags: ["招き猫", "縁起物", "金運", "商売繁盛"]
 slug: "maneki-neko"

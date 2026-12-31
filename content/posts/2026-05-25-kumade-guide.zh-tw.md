@@ -3,6 +3,7 @@ title: "熊手的挑選方法｜由來・酉之市・尺寸・擺放方式・處
 description: "完整解說熊手（くまで）的意義與挑選方法。涵蓋酉之市的由來、尺寸與價格行情、每年加大的習俗、購買禮儀（殺價・賀禮・手締め）、擺放方式與方位、處理方法與常見疑問的實用指南。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/kumade-guide-wide.webp"
 category: "lucky-goods"
 tags: ["熊手", "酉之市", "吉祥物", "生意興隆", "財運"]
 slug: "kumade-guide"

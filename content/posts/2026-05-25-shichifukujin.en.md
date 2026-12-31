@@ -3,6 +3,7 @@ title: "Seven Lucky Gods: The Seven Deities, Their Blessings, and a Complete Gui
 description: "A comprehensive guide to the Seven Lucky Gods (Ebisu, Daikokuten, Bishamonten, Benzaiten, Fukurokuju, Jurojin, and Hotei), explaining their meanings and blessings. Learn how to embark on a Seven Lucky Gods pilgrimage, discover famous routes, collect Goshuin and shikishi, choose and display statues, and find answers to common questions."
 date: '2026-05-25'
 updated: "2026-05-25"
+cardImage: "/images/cards/shichifukujin-wide.webp"
 category: "lucky-goods"
 tags: ["Seven Lucky Gods", "Lucky Charms", "Goshuin (Shrine and Temple Seals)", "Seven Lucky Gods Pilgrimage"]
 draft: false

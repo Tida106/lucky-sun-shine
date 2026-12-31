@@ -3,6 +3,7 @@ title: "七福神｜七柱の神様・ご利益・七福神めぐりの楽しみ
 description: "七福神（恵比寿・大黒天・毘沙門天・弁財天・福禄寿・寿老人・布袋）の意味とご利益を完全解説。七福神めぐりのやり方、有名なコース、御朱印・色紙の集め方、置物の選び方と飾り方、よくある疑問まで網羅した実用ガイドです。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/shichifukujin-wide.webp"
 category: "lucky-goods"
 tags: ["七福神", "縁起物", "御朱印", "七福神めぐり"]
 slug: "shichifukujin"

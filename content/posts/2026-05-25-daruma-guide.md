@@ -3,6 +3,7 @@ title: "だるまの選び方｜色・産地・目入れの作法・買える場
 description: "だるまの意味と選び方を完全解説。色別ご利益（赤・白・金・黒・ピンク等）、産地別の特徴（高崎・松川・五色・白河等）、サイズ・願掛けの目入れ作法、相場・購入先、置き方、だるま供養まで網羅した実用ガイドです。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/daruma-guide-wide.webp"
 category: "lucky-goods"
 tags: ["だるま", "縁起物", "願掛け", "厄除け"]
 slug: "daruma-guide"

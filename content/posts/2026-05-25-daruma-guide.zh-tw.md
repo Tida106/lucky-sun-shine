@@ -3,6 +3,7 @@ title: "達摩的挑選方法｜顏色・產地・點眼禮儀・購買地點完
 description: "完整解說達摩的意義與挑選方法。涵蓋各顏色的御利益（紅・白・金・黑・粉紅等）、各產地的特徵（高崎・松川・五色・白河等）、尺寸・許願的點眼禮儀、行情・購買處、擺放方式與達摩供養的實用指南。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/daruma-guide-wide.webp"
 category: "lucky-goods"
 tags: ["達摩", "吉祥物", "許願", "消災厄"]
 slug: "daruma-guide"

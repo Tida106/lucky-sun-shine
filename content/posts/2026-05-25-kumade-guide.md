@@ -3,6 +3,7 @@ title: "熊手の選び方｜由来・酉の市・サイズ・飾り方・処分
 description: "熊手（くまで）の意味と選び方を完全解説。酉の市の由来、サイズと値段の相場、毎年大きくする習わし、買い方のマナー（値切り・ご祝儀・手締め）、飾り方と方角、処分方法、よくある疑問まで網羅した実用ガイドです。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/kumade-guide-wide.webp"
 category: "lucky-goods"
 tags: ["熊手", "酉の市", "縁起物", "商売繁盛", "金運"]
 slug: "kumade-guide"

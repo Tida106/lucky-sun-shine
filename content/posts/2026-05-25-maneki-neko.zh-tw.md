@@ -3,6 +3,7 @@ title: "招財貓的挑選方法｜顏色・手的方向・大小・擺放位置
 description: "完整解說招財貓的意義與挑選方法。涵蓋舉右手・舉左手的差別、各顏色的御利益（白・三花・金・黑・粉紅等）、尺寸與產地、行情參考、Amazon・樂天等購買管道的選擇、保養・處理禮儀與常見疑問的實用指南。"
 date: "2026-05-25"
 updated: "2026-05-25"
+cardImage: "/images/cards/maneki-neko-wide.webp"
 category: "lucky-goods"
 tags: ["招財貓", "吉祥物", "財運", "生意興隆"]
 slug: "maneki-neko"
