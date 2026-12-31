@@ -2,7 +2,7 @@
 title: "Omiwa Shrine Worship Guide"
 description: "This comprehensive guide covers the history, divine blessings, Mount Miwa faith, key worship points, Sai Shrine, the Medicinal Well, sacred mountain ascent (Tohhai), recommended crystals, and surrounding attractions of Omiwa Shrine (1422 Miwa, Sakurai City, Nara Prefecture). It's an essential resource for visiting a sacred site that continues to preserve one of Japan's oldest forms of primitive worship."
 date: "2026-05-10"
-updated: "2026-12-30"
+updated: "2026-12-31"
 category: "powerspots"
 tags: ["Goshuincho", "Nara Prefecture", "Oldest in Japan"]
 author: "Sun-chan"
@@ -27,6 +27,7 @@ Omiwa Shrine (pronounced O-miwa Jinja) is one of Japan's oldest shrines, unique 
 - [Highlights and Must-Sees](#highlight)
 - [How to Ascend Mount Miwa (Tohhai)](#climb)
 - [Key Tips for Your Visit](#point)
+- [Taking Home a Commemorative Sapling](#seedling)
 - [Access Information](#access)
 - [Recommended Crystals](#stones)
 - [Nearby Spots to Visit](#nearby)
@@ -121,6 +122,16 @@ Mount Miwa is accessible for **Tohhai (sacred mountain ascent)** after registeri
 - It's customary to **offer eggs to the Mi-no-Kami Sugi** (offerings available within the shrine grounds).
 - The formal approach is to walk along the approach path starting from the **Grand Torii (32m high)**.
 - Sake brewers have a tradition of taking home **sugidama (cedar balls, indicating freshly brewed sake)**.
+
+## <span id="seedling"></span>Taking Home a Commemorative Sapling
+
+Omiwa Shrine offers saplings known as "commemorative trees" for visitors. An official notice, <a href="https://oomiwa.or.jp/info/%E3%80%8C%E5%8F%82%E6%8B%9D%E8%A8%98%E5%BF%B5%E6%A8%B9%E3%80%8D%EF%BC%88%E8%8B%97%E6%9C%A8%EF%BC%89%E3%81%AE%E9%A0%92%E5%B8%83%E4%B8%80%E6%99%82%E4%B8%AD%E6%AD%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/" rel="noopener" target="_blank">the resumption notice</a> (updated July 16, 2023), says they run out quickly.
+
+- **Species and fee**: the official notice does not say. Visitor blogs report saplings such as sakaki, manryo, senryo and nandina at 500 yen each, paid on the honor system. The saplings on offer seem to differ from year to year.
+- **Whether they are on offer now, the current fee and the place**: unconfirmed. Please check with the shrine before you go.
+- **Can you buy them online?** We could not find any mail-order listing for the saplings on the official site (unconfirmed). Sellers sometimes list them on flea-market sites, but that is a separate sale, not a shrine offering.
+
+Please raise your sapling with care, like a sacred tree for your own home. For choosing houseplants, see our <a href="/blog/fengshui-houseplants-guide/" rel="noopener" target="_blank">houseplant guide</a>.
 
 ## <span id="access"></span>Access Information
 

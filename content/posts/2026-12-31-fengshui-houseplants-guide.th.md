@@ -26,25 +26,55 @@ draft: false
 
 ### 1. ปาจิร่า / ต้นเงิน (ทางเข้า)
 
+<figure class="photo">
+<img src="/images/posts/fengshui-pachira-1200.webp" srcset="/images/posts/fengshui-pachira-640.webp 640w, /images/posts/fengshui-pachira-1200.webp 1024w" sizes="(min-width: 768px) 720px, 100vw" width="1024" height="751" loading="lazy" decoding="async" alt="ปาจิร่าในกระถาง ใบเรียวยาวแผ่ออกเหมือนฝ่ามือ">
+<figcaption>ปาจิร่าในกระถาง ใบเรียวยาวแผ่ออกเหมือนฝ่ามือ — ภาพ: Trovoal / <a href="https://commons.wikimedia.org/wiki/File:PACHIRA_AQUATICA.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 เรียกกันว่า "ต้นเงิน" เชื่อว่าเสริมโชคลาภด้านการเงิน เติบโตได้ดีแม้ทางเข้าที่แดดน้อย
 
 ### 2. ลิ้นมังกร (ทางเข้า)
+
+<figure class="photo sm">
+<img src="/images/posts/fengshui-sansevieria-480.webp" srcset="/images/posts/fengshui-sansevieria-260.webp 260w, /images/posts/fengshui-sansevieria-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="640" loading="lazy" decoding="async" alt="ลิ้นมังกรสายพันธุ์ "Hahnii" (รังนก) ในกระถาง ลำต้นเตี้ย ใบแหลมแผ่เป็นกระจุก">
+<figcaption>ลิ้นมังกรสายพันธุ์ "Hahnii" (รังนก) ในกระถาง ลำต้นเตี้ย ใบแหลมแผ่เป็นกระจุก — ภาพ: Slyronit / <a href="https://commons.wikimedia.org/wiki/File:Bird%E2%80%99s_Nest_Snake_Plant_(Sansevieria_trifasciata_hahnii).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 ใบแหลมตั้งตรง เชื่อว่าช่วยขับไล่พลังไม่ดี ทนแล้ง รดน้ำน้อย
 
 ### 3. มอนสเตอร่า (ห้องนั่งเล่น)
 
+<figure class="photo sm">
+<img src="/images/posts/fengshui-monstera-480.webp" srcset="/images/posts/fengshui-monstera-260.webp 260w, /images/posts/fengshui-monstera-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="721" loading="lazy" decoding="async" alt="มอนสเตอร่า อะแดนโซนี (Monstera adansonii) กระถางเล็ก ใบมีรูเป็นเอกลักษณ์">
+<figcaption>มอนสเตอร่า อะแดนโซนี (Monstera adansonii) กระถางเล็ก ใบมีรูเป็นเอกลักษณ์ — ภาพ: Mickaël Schauli / <a href="https://commons.wikimedia.org/wiki/File:Monstera_adansonii_-_Micka%C3%ABl_Schauli_-_4.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ใบใหญ่แผ่กว้าง เชื่อว่าช่วยให้ความสัมพันธ์และครอบครัวกลมเกลียว
 
 ### 4. ต้นไม้นำโชค / Dracaena fragrans (ห้องนั่งเล่น)
+
+<figure class="photo">
+<img src="/images/posts/fengshui-dracaena-1200.webp" srcset="/images/posts/fengshui-dracaena-640.webp 640w, /images/posts/fengshui-dracaena-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="ต้นไม้นำโชค (Dracaena fragrans) ในกระถาง มียอดอ่อนสีเขียวสดบนลำต้นอวบ">
+<figcaption>ต้นไม้นำโชค (Dracaena fragrans) ในกระถาง มียอดอ่อนสีเขียวสดบนลำต้นอวบ — ภาพ: Mokkie / <a href="https://commons.wikimedia.org/wiki/File:Dracaena_fragrans_2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a> (ปรับขนาด)</figcaption>
+</figure>
 
 เหมาะเป็นของขวัญบ้านใหม่ หลีกเลี่ยงแดดจัด วางในที่สว่างรำไร
 
 ### 5. พลูด่าง (ห้องนอน)
 
+<figure class="photo sm">
+<img src="/images/posts/fengshui-pothos-480.webp" srcset="/images/posts/fengshui-pothos-260.webp 260w, /images/posts/fengshui-pothos-480.webp 480w" sizes="(min-width: 768px) 200px, 260px" width="480" height="640" loading="lazy" decoding="async" alt="พลูด่าง (Golden Pothos) ในกระถาง ใบรูปหัวใจมีลายสีเหลือง">
+<figcaption>พลูด่าง (Golden Pothos) ในกระถาง ใบรูปหัวใจมีลายสีเหลือง — ภาพ: ChiK / <a href="https://commons.wikimedia.org/wiki/File:Golden_Pothos_20251004.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a> (ปรับขนาด)</figcaption>
+</figure>
+
 ทนทาน ดูแลง่าย เถาที่ห้อยลงเชื่อว่าสร้างบรรยากาศอ่อนโยน บางสำนักฮวงจุ้ยไม่แนะนำให้วางต้นไม้ในห้องนอน
 
 ### 6. ไทรย้อยใบแหลม / กาจูมารุ (Ficus microcarpa) (ที่ไหนก็ได้)
+
+<figure class="photo">
+<img src="/images/posts/fengshui-ficus-1200.webp" srcset="/images/posts/fengshui-ficus-640.webp 640w, /images/posts/fengshui-ficus-1200.webp 1200w" sizes="(min-width: 768px) 720px, 100vw" width="1200" height="829" loading="lazy" decoding="async" alt="บอนไซไทรย้อยใบแหลม (Ficus microcarpa) โคนต้นอวบ เป็นภาพประกอบถ่ายจากสองมุมของต้นเดียวกัน">
+<figcaption>บอนไซไทรย้อยใบแหลม (Ficus microcarpa) โคนต้นอวบ เป็นภาพประกอบถ่ายจากสองมุมของต้นเดียวกัน. Photo: Jules Verne Times Two / <a href="http://julesvernex2.com" rel="noopener" target="_blank">julesvernex2.com</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC-BY-SA-4.0</a> (<a href="https://commons.wikimedia.org/wiki/File:Bonsai_Adam_and_Eve_(PPL2-Enhanced)_julesvernex2.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, ปรับขนาด)</figcaption>
+</figure>
 
 ที่โอกินาวาเชื่อว่ามีวิญญาณสถิตในต้นไม้นี้ และรักกันในฐานะต้นไม้ที่นำความสุขมา
 
@@ -68,6 +98,15 @@ draft: false
 - ทางเข้า: ดู<a href="/blog/genkan-powerstone-guide/" rel="noopener" target="_blank">บทความหินมงคลที่ทางเข้า</a> และ<a href="/blog/fengshui-entrance-stones/" rel="noopener" target="_blank">บทความฮวงจุ้ยกับหินที่ทางเข้า</a>
 - ห้องนอน: ดู<a href="/blog/fengshui-bedroom-stones/" rel="noopener" target="_blank">บทความฮวงจุ้ยกับหินในห้องนอน</a>
 - เด็ดใบแห้งออกเร็ว และอย่าให้น้ำขังในจานรอง
+
+## รับต้นกล้ามงคลจากศาลเจ้า
+
+นอกจากไม้ประดับ บางศาลเจ้ายังแจกต้นกล้าไม้มงคล จำนวนและช่วงเวลามีจำกัด และบางช่วงไม่มีแจก ควรตรวจสอบกับเว็บไซต์ทางการหรือสำนักงานศาลเจ้าก่อนไป ที่ตรวจสอบได้มี 2 แห่ง
+
+- **ศาลเจ้าโอมิวะ (ซากุราอิ จังหวัดนารา)**: มีต้นกล้า "ต้นไม้ที่ระลึกการสักการะ" เว็บไซต์ทางการมี<a href="https://oomiwa.or.jp/info/%E3%80%8C%E5%8F%82%E6%8B%9D%E8%A8%98%E5%BF%B5%E6%A8%B9%E3%80%8D%EF%BC%88%E8%8B%97%E6%9C%A8%EF%BC%89%E3%81%AE%E9%A0%92%E5%B8%83%E4%B8%80%E6%99%82%E4%B8%AD%E6%AD%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/" rel="noopener" target="_blank">ประกาศเรื่องการกลับมาแจก</a> (อัปเดต 16 กรกฎาคม 2023) ระบุว่าหมดแล้วจบ ประกาศไม่ได้ระบุชนิดต้นไม้และค่าบูชา บล็อกของผู้มาสักการะระบุว่ามีต้นกล้าเช่น ซากากิ มันเรียว เซ็นเรียว และนันเท็น ต้นละ 500 เยน (ใส่เงินเอง) ยังไม่ยืนยันว่าตอนนี้ยังแจกอยู่หรือไม่ และค่าบูชาปัจจุบัน ดูรายละเอียดที่<a href="/blog/omiwa-jinja/" rel="noopener" target="_blank">บทความศาลเจ้าโอมิวะ</a>
+- **ศาลเจ้าโอกาดะ (คิตะคิวชู จังหวัดฟุกุโอกะ)**: เคยแจกต้นกล้าแปะก๊วยฟรีแบบจำกัดจำนวน (<a href="https://okadagu.jp/archives/5275" rel="noopener" target="_blank">โพสต์ในบล็อกทางการ</a> เดือนกันยายน 2023) ยังไม่ยืนยันว่าปีนี้มีหรือไม่
+
+หากเลี้ยงสัตว์ ควรถามสัตวแพทย์ก่อนว่าต้นกล้าที่ได้รับปลอดภัยต่อสุนัขและแมวหรือไม่
 
 ## สรุป
 
