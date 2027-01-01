@@ -239,6 +239,7 @@ For me, Sun-chan, Kumano Hongu Taisha is truly "the shrine where you leave your 
 
 ## <span id="related"></span>Related Articles You Might Like
 
+- [Shrines With Anime and Manga Collab Lucky Charms](/blog/anime-collab-omamori-shrines/) — Collaboration items on offer now, from Takarazuka Shrine to Shinsengumi sites
 - [Ise Jingu Shrine Pilgrimage Guide](/blog/ise-jingu-power-spot/) — Japan's Most Sacred Site
 - [Izumo Taisha Shrine Pilgrimage Guide](/blog/izumo-taisha/) — The Home of Matchmaking
 - [Obsidian: Meaning and Effects](/blog/obsidian/) — The Stone of Rebirth and Truth

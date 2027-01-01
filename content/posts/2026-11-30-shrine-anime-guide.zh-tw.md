@@ -240,6 +240,7 @@ A. 可以。每個地方都以神社・寺院的歷史與景色為魅力。即�
 
 ## 一起來看看這些相關文章
 
+- [動漫聯名御守神社總整理](/blog/anime-collab-omamori-shrines/) — 寶塚神社、新選組相關寺社等目前授與中的聯名授與品
 - [神社參拜基本完全指南](/blog/shrine-visit-basics/) — 禮儀與規矩的基本
 - [結緣神社彙整](/blog/shrine-enmusubi-guide/) — 依目的挑選結緣的神社
 - [關東能量景點神社彙整](/blog/shrine-kanto-guide/) — 也包含淺草・日光・大洗地區的神社

@@ -235,6 +235,7 @@ A. 一般的御朱印會蓋上**八咫烏的朱印**。本宮大社・大齋原�
 
 ## <span id="related"></span>一起來看看這些相關文章
 
+- [動漫聯名御守神社總整理](/blog/anime-collab-omamori-shrines/) — 寶塚神社、新選組相關寺社等目前授與中的聯名授與品
 - [伊勢神宮參拜指南](/blog/ise-jingu-power-spot/) — 日本最高等級的聖地
 - [出雲大社 完全指南](/blog/izumo-taisha/) — 結緣的本據地
 - [黑曜石的意義與效果](/blog/obsidian/) — 重生與真實之石

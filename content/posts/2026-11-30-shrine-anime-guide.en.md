@@ -240,6 +240,7 @@ A. Yes. Every place is appealing for its history and scenery as a shrine or temp
 
 ## Related Articles
 
+- [Shrines With Anime and Manga Collab Lucky Charms](/blog/anime-collab-omamori-shrines/) — Collaboration items on offer now, from Takarazuka Shrine to Shinsengumi sites
 - [Complete Guide to Basic Shrine Etiquette](/blog/shrine-visit-basics/) — the basics of manners
 - [Guide to Shrines for Love and Relationships](/blog/shrine-enmusubi-guide/) — choose shrines by purpose
 - [Kanto Region Power Spot Shrines Guide](/blog/shrine-kanto-guide/) — including shrines around Asakusa, Nikko and Oarai

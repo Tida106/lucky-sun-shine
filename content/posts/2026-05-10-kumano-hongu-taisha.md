@@ -235,6 +235,7 @@ A. 通常の御朱印に **八咫烏の朱印** が押されます。本宮大�
 
 ## <span id="related"></span>合わせて読みたい関連記事
 
+- [アニメ・漫画コラボのお守りがある神社まとめ](/blog/anime-collab-omamori-shrines/) — 宝塚神社・新選組ゆかりの寺社など、いま授与中のコラボ授与品
 - [伊勢神宮の参拝ガイド](/blog/ise-jingu-power-spot/) — 日本最高峰の聖地
 - [出雲大社の参拝ガイド](/blog/izumo-taisha/) — 縁結びの本拠地
 - [オブシディアンの意味と効果](/blog/obsidian/) — 蘇りと真実の石
