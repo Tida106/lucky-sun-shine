@@ -2,6 +2,7 @@
 title: "Bracelet Omamori from Shrines: 5 Shrines in Japan That Offer Wearable Charms"
 description: "Five Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi and Asagaya Shinmeigu. How to choose, wear and care for one, and what to do after a year."
 date: "2026-12-04"
+updated: "2027-01-01"
 category: "lucky-goods"
 tags: ["Omamori", "Bracelet", "Shrine", "Amulet", "Japan"]
 slug: "omamori-bracelet-shrines"
@@ -80,6 +81,22 @@ Kinds include Tsukuyomi, Tsukuyomi (new), Rainbow Torii and Susanoo. The shrine 
 **Offering**: the page text gives no amount; it points to a table in the mail-order form. We therefore do not list a price.
 
 - <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Kanmusubi (official, Japanese)</a>
+
+## <span id="abemonjuin"></span>[New Year only] Abe Monjuin (Nara)｜Kaiun Red Juzu
+
+The five places above are shrines. As a bonus, here is **a New Year commemorative gift from a temple**.
+
+Abe Monjuin in Sakurai, Nara, is known as one of Japan's three great Monju (Manjushri) temples. According to its official "2027 New Year visit" notice, the commemorative gift for people who visit the main hall is a special **"Kaiun Red Juzu"** (lucky red prayer beads) this New Year.
+
+- **Period**: December 30 to January 5
+- **Who gets one**: people who visit the main hall. Admission to the main hall is 700 yen for adults and 500 yen for elementary school children, and it includes a commemorative gift (official visitor guide)
+- **Note**: the official page says the item may change depending on the number available. Even within the period, the beads may run out or be replaced by another item
+- **Not confirmed**: the material, size and number of the beads are not given on the official page
+
+Unlike a shrine's offering (a charm you receive with a donation), this is **a limited-time gift that comes with the admission fee**. It is not a charm you can buy, so it is not in the table above. Checked on January 1, 2027.
+
+- <a href="https://www.abemonjuin.or.jp/news-hatsumode/" rel="noopener" target="_blank">2027 New Year visit notice (official, Japanese)</a>
+- <a href="https://www.abemonjuin.or.jp/guide/" rel="noopener" target="_blank">Visitor guide (official, Japanese)</a>
 
 ## Choosing by what you hope for
 
