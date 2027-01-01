@@ -131,6 +131,8 @@ draft: false
 
 いただいた苗は、お家の「ご神木」のように大切に育ててください。観葉植物の選び方は<a href="/blog/fengshui-houseplants-guide/" rel="noopener" target="_blank">観葉植物の記事</a>も参考にどうぞ。
 
+> 🛒 **ご自宅で育てる苗を探してみたい方へ**　<a href="https://hb.afl.rakuten.co.jp/hgc/49d07b81.208f8a99.49d07b82.80a916ab/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A6%258A%2520%25E8%258B%2597%2F&link_type=text" rel="sponsored noopener" target="_blank">楽天市場で榊の苗を探す</a>　／　<a href="https://www.amazon.co.jp/s?k=%E6%A6%8A%20%E8%8B%97&tag=luckysunshine-22" rel="sponsored noopener" target="_blank">Amazonで榊の苗を探す</a>　／　<a href="https://hb.afl.rakuten.co.jp/hgc/49d07b81.208f8a99.49d07b82.80a916ab/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2597%25E5%25A4%25A9%2520%25E5%258D%2583%25E4%25B8%25A1%2520%25E4%25B8%2587%25E4%25B8%25A1%2520%25E8%258B%2597%2F&link_type=text" rel="sponsored noopener" target="_blank">楽天市場で南天・千両・万両を探す</a>　／　<a href="https://www.amazon.co.jp/s?k=%E5%8D%97%E5%A4%A9%20%E5%8D%83%E4%B8%A1%20%E4%B8%87%E4%B8%A1%20%E8%8B%97&tag=luckysunshine-22" rel="sponsored noopener" target="_blank">Amazonで南天・千両・万両を探す</a>
+
 ## <span id="access"></span>アクセス
 
 JR桜井線「**三輪**」駅から徒歩約5分。車は西名阪自動車道「**天理IC**」から約25分。**JR奈良駅から30分**、**近鉄奈良駅から40分**。

@@ -109,6 +109,8 @@ draft: false
 
 ペットがいる家庭では、授かった苗が犬や猫に安全かどうかを、事前に獣医師へ確認してください。
 
+> 🛒 **ご自宅で育てる苗を探してみたい方へ**　<a href="https://hb.afl.rakuten.co.jp/hgc/49d07b81.208f8a99.49d07b82.80a916ab/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A6%258A%2520%25E8%258B%2597%2F&link_type=text" rel="sponsored noopener" target="_blank">楽天市場で榊の苗を探す</a>　／　<a href="https://www.amazon.co.jp/s?k=%E6%A6%8A%20%E8%8B%97&tag=luckysunshine-22" rel="sponsored noopener" target="_blank">Amazonで榊の苗を探す</a>　／　<a href="https://hb.afl.rakuten.co.jp/hgc/49d07b81.208f8a99.49d07b82.80a916ab/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2597%25E5%25A4%25A9%2520%25E5%258D%2583%25E4%25B8%25A1%2520%25E4%25B8%2587%25E4%25B8%25A1%2520%25E8%258B%2597%2F&link_type=text" rel="sponsored noopener" target="_blank">楽天市場で南天・千両・万両を探す</a>　／　<a href="https://www.amazon.co.jp/s?k=%E5%8D%97%E5%A4%A9%20%E5%8D%83%E4%B8%A1%20%E4%B8%87%E4%B8%A1%20%E8%8B%97&tag=luckysunshine-22" rel="sponsored noopener" target="_blank">Amazonで南天・千両・万両を探す</a>
+
 ## まとめ
 
 家の入口、くつろぐ場所、眠る場所で、置く植物を選び分けると、お世話も楽しくなります。ペットと暮らす方は、パキラから始めるのがおすすめです。
