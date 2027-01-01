@@ -111,4 +111,4 @@ draft: false
 
 アニメ聖地の神社は<a href="/blog/shrine-anime-guide/" rel="noopener" target="_blank">アニメ聖地巡礼×神社まとめ</a>、個性的なお守りは<a href="/blog/amulets-10sen/" rel="noopener" target="_blank">進化系・個性派お守り10選</a>も、あわせてどうぞ。
 
-ドラマ・映画の聖地巡礼は、<a href="/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">大河ドラマ『逆賊の幕臣』ゆかりの寺（東善寺）</a>もどうぞ。
+ドラマ・映画の聖地巡礼は、<a href="/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">映画・ドラマの聖地巡礼（大河『逆賊の幕臣』の東善寺・ロケ地）</a>もどうぞ。

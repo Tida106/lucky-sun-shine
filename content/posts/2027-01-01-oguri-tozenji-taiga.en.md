@@ -1,6 +1,6 @@
 ---
-title: "Temples Linked to the NHK Taiga Drama 'Gyakuzoku no Bakushin': Tozenji and Oguri Kozukenosuke in Kurabuchi, Gunma"
-description: "A guide to the Kurabuchi area of Takasaki, Gunma, linked to Oguri Kozukenosuke, hero of the 2027 NHK Taiga drama. Tozenji temple with his grave, the new memorial museum opening January 10, the monument and how to get there."
+title: "Temples and Shrines Used in Films and Dramas: Tozenji for the Taiga Drama 'Gyakuzoku no Bakushin', Manpukuji for 'Kurorojo' and More"
+description: "Tozenji in Takasaki, Gunma, tied to the NHK Taiga drama starting January 10, 2027, plus temples and a shrine used as locations in the films Kurorojo and Kokuho, the drama Chiran and the Netflix series Ikusagami, with visiting details."
 date: "2027-01-01"
 category: "powerspots"
 tags: ["Taiga Drama", "Oguri Tadamasa", "Tozenji", "Gunma", "Pilgrimage"]
@@ -10,7 +10,7 @@ draft: false
 ---
 The NHK Taiga historical drama "Gyakuzoku no Bakushin" starts on January 10, 2027. Its hero is the late-Edo shogunate retainer Oguri Kozukenosuke Tadamasa. He spent his last days in Kurabuchi, in Takasaki, Gunma.
 
-This page covers Tozenji temple, where his grave stands, the Oguri Kozukenosuke Memorial Museum that opens the same day, and the historic sites left in Kurabuchi. We wrote only what we could confirm, such as the Takasaki city pages, and mark anything else as "not confirmed."
+The first half covers Tozenji temple, where his grave stands, the Oguri Kozukenosuke Memorial Museum that opens the same day, and the historic sites left in Kurabuchi. We wrote only what we could confirm, such as the Takasaki city pages, and mark anything else as "not confirmed."
 
 ## Quick Guide
 
@@ -65,6 +65,17 @@ We could not confirm viewing hours or parking for these sites.
 - **Car**: about 28 km and 50 minutes from Maebashi IC. This figure comes from a 2001 map and may be out of date
 
 The museum and the services have only just started in January 2027, so it may be crowded. Please check the latest information on Takasaki city's tourism pages before you go.
+
+## <span id="location"></span>Temples and Shrines Used as Film and Drama Locations
+
+These are locations of works that have already been released or streamed. Visiting hours and fees follow the <a href="https://www.keihan.co.jp/k-press/feature/202611-toku.php" rel="noopener" target="_blank">Keihan Railway feature page</a> (Japanese) and may change.
+
+- **Manpukuji (Uji, Kyoto) in the film "Kurorojo"**: the national treasure Hatto hall stood in for the private chapel of Arioka Castle, and scenes such as the talk between Araki Murashige (Motoki Masahiro) and Chiyoho (Yoshitaka Yuriko) were shot here. The inside of the hall is normally closed to the public. Reception 9:00 to 16:30; adults 500 yen, elementary and junior high students 300 yen. 34 Gokasho Sanbanwari, Uji; about 5 minutes on foot east of Obaku Station (tel. 0774-32-3900). The film's Blu-ray and DVD went on sale on November 6, 2026
+- **Konkai Komyoji (Sakyo-ku, Kyoto) in the drama "Chiran: Shinsengumi Chinkonka"**: streaming exclusively on U-NEXT. The temple's main gate appears in the opening, where Hijikata Toshizo (Yamada Yuki) and others walk through it, and in the audience scene with Matsudaira Katamori (Matsumoto Jun). 121 Kurodani-cho; take a bus from Jingu-Marutamachi Station to Okazaki-michi, then walk about 10 minutes north (tel. 075-771-2204). The autumn special viewing ended on December 6, 2026; regular visiting hours are not confirmed
+- **Saikyoji (Otsu, Shiga) in the Netflix series "Ikusagami"**: the scene in episode 6 where Okabe Gentosai corners Kinugasa Saihachi was filmed here. 5-13-1 Sakamoto; reception 9:00 to 16:30; adults 500 yen, junior high students 300 yen, elementary students 200 yen. About 20 minutes on foot north of Sakamoto-Hieizanguchi Station (tel. 077-578-0013). The special opening of the guest hall ended on December 6, 2026
+- **Mitsumori Daimyojin (Kamigyo-ku, Kyoto; inside the Kamishichiken Kaburenjo grounds) in the film "Kokuho"**: it appears in the scene where the hero Kikuo visits the shrine with his daughter. 742 Shinseicho; take a bus from Demachiyanagi Station to Kamishichiken, then walk about 5 minutes northwest (tel. 075-461-0148, Kamishichiken Kaburenkai). Visiting hours and fees are not given on the page (not confirmed)
+
+Konkai Komyoji is also one of the venues for "Kaze wo Tsugu Mono" in our <a href="/en/blog/anime-collab-omamori-shrines/" rel="noopener" target="_blank">anime collaboration guide</a>.
 
 ## Summary
 

@@ -112,4 +112,4 @@ Right now, Takarazuka Shrine's "The Rose of Versailles," the Shinsengumi sites o
 
 For anime pilgrimage shrines, see our <a href="/en/blog/shrine-anime-guide/" rel="noopener" target="_blank">anime pilgrimage shrine guide</a>.
 
-For drama and film pilgrimage, see <a href="/en/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">temples linked to the Taiga drama "Gyakuzoku no Bakushin"</a>.
+For drama and film pilgrimage, see <a href="/en/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">drama and film pilgrimage: Tozenji for "Gyakuzoku no Bakushin" and filming locations</a>.

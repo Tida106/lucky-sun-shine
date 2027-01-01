@@ -112,4 +112,4 @@ draft: false
 
 想看動漫聖地的神社，也請參考<a href="/zh-tw/blog/shrine-anime-guide/" rel="noopener" target="_blank">動漫聖地巡禮×神社總整理</a>。
 
-想看電視劇、電影的聖地巡禮，請參考<a href="/zh-tw/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">大河劇《逆賊的幕臣》相關寺院</a>。
+想看電視劇、電影的聖地巡禮，請參考<a href="/zh-tw/blog/oguri-tozenji-taiga/" rel="noopener" target="_blank">電影・電視劇聖地巡禮（大河劇《逆賊的幕臣》的東善寺與取景地）</a>。
