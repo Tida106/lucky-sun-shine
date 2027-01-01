@@ -2,7 +2,7 @@
 title: "Kumano Hongu Taisha Shrine Pilgrimage Guide"
 description: "This comprehensive guide covers everything about Kumano Hongu Taisha Shrine (Hongu, Tanabe City, Wakayama Prefecture), including its history, blessings, key pilgrimage points, the Otorii Gate at Oyunohara, the Yatagarasu legend, the Kumano Kodo, recommended crystals, and nearby attractions. It is an essential resource for visiting the core of the 'Sacred Sites and Pilgrimage Routes in the Kii Mountain Range' World Heritage site."
 date: "2026-05-10"
-updated: "2026-05-11"
+updated: "2027-01-01"
 category: "powerspots"
 tags: ["Goshuincho", "Wakayama Prefecture", "Kumano Kodo"]
 draft: false
@@ -26,6 +26,7 @@ Hello everyone! Sun-chan here! Kumano Hongu Taisha Shrine, nestled in Hongu-cho,
 - [The Legend of Yatagarasu (the Three-Legged Crow)](#yatagarasu)
 - [Highlights](#highlight)
 - [Key Pilgrimage Points](#point)
+- ["Wa no Mamori" Lucky Charm](#wa)
 - [Access](#access)
 - [Recommended Crystals](#stones)
 - [Nearby Spots to Visit](#nearby)
@@ -163,6 +164,18 @@ Let us walk from the entrance torii to the halls through photographs.
 - Combine your visit with **Kumano Hayatama Taisha and Kumano Nachi Taisha** for the "**Kumano Sanzan Pilgrimage**."
 - Perform a ritual purification (misogi) at **Tsubo-yu in Yunomine Onsen** (a World Heritage site).
 - You can even **mail letters from the Yatagarasu Post Box**!
+
+## <span id="wa"></span>"Wa no Mamori": A Lucky Charm from Kumano Hongu Taisha
+
+Kumano Hongu Taisha offers a lucky charm (omamori) called "Wa no Mamori." According to the <a href="https://www.hongutaisha.jp/wanomamori/" rel="noopener" target="_blank">official page</a>, it was made in honor of the link between the Kumano Kodo and the pilgrimage road to Santiago de Compostela in Spain, with a wish for harmony among people around the world.
+
+- **Design**: by the manga artist Hirohiko Araki. One side evokes the Kumano Kodo, with the three-legged crow Yatagarasu on a young green background. The other side evokes the Santiago pilgrimage road, with lavender and a scallop shell.
+- **The wish behind it**: deeper love and friendship with family, partners and friends, and a world where people can walk in peace across borders. It is recommended for anyone taking on a challenge, such as travel, work or romance.
+- **Offering fee**: 2,000 yen
+- **Where to get it**: at the shrine's offering office, available at any time.
+- **By mail**: mail-order is also accepted. Inquiries go to the shrine office by phone (0735-42-0009).
+
+Details and fees can change, so please check the official page before you go.
 
 ## <span id="access"></span>Access
 
