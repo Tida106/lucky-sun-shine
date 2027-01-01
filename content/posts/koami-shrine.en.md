@@ -2,6 +2,7 @@
 title: "A Hidden Oasis Between Skyscrapers"
 description: "Koami Shrine in Tokyo's Nihonbashi, known for 'strong luck and protection.' Learn its history and the traditions of washing money."
 date: "2026-09-25"
+updated: "2027-01-01"
 author: "Sun-chan"
 category: "powerspots"
 tags: ["Koami Shrine", "Money Luck", "Protection from Misfortune", "Tokyo"]
@@ -93,6 +94,19 @@ A statue of Fukurokuju, one of the Seven Lucky Gods, also stands in the grounds,
 </figure>
 
 As in this photo, a line can form in front of the torii when many visitors arrive. Cones and signs are set out on the road, and the signs ask visitors not to take photos on the road (道路での写真撮影ご遠慮ください). Please follow the signs and be mindful of those around you so everyone can pray in peace ⛩️
+
+## 4. A Bracelet You Can Wear: Koami Shrine's Wrist Charms and Other Offerings
+
+The official list of offerings (PDF) shows 39 kinds of charms, plus **bracelet charms**, talismans (ofuda) and goshuin stamps and books.
+
+- **Bracelet charms**: four kinds are shown with photos: crystal with a dragon pattern (12 mm), yellow tiger's eye (10 mm), Four Gods (8 mm) and red agate (8 mm). The list says other kinds exist and points you to the amulet office for details. It only says the offering differs by stone and gives no amounts.
+- **Examples of charms (offering amounts on the official list)**: Dragon charm (red or white) 1,000 yen each; Horned owl charm 800 yen; Economic fortune card charm 1,000 yen; Snake charm (yellow or pink) 800 yen each; Good luck charm 1,000 yen; Blessed coin 500 yen.
+- **Please note**: we checked on January 1, 2027. The file name of the list carries a date of December 2024, and the official site also has a notice about revised offering amounts for some charms. Kinds and amounts can change, so please confirm at the amulet office.
+
+If you want to compare bracelet charms from different shrines, see our guide: <a href="/en/blog/omamori-bracelet-shrines/" target="_blank">Bracelet Omamori from Shrines: 6 Shrines in Japan</a>.
+
+- <a href="https://www.koamijinja.or.jp/pdf/koamijinjya_ItemOfBlessing.pdf" rel="noopener" target="_blank">Offerings list (official PDF)</a>
+- <a href="https://www.koamijinja.or.jp/" rel="noopener" target="_blank">Koami Shrine official site (Japanese)</a>
 
 ## In Closing
 Koami Shrine is a true oasis, packed into the middle of a bustling city — full of the strength that has carried it through every hardship, and the gentle warmth that puts visitors' hearts and finances at ease.

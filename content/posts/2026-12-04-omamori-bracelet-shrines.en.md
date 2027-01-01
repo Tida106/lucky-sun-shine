@@ -1,6 +1,6 @@
 ---
-title: "Bracelet Omamori from Shrines: 5 Shrines in Japan That Offer Wearable Charms"
-description: "Five Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi and Asagaya Shinmeigu. How to choose, wear and care for one, and what to do after a year."
+title: "Bracelet Omamori from Shrines: 6 Shrines in Japan That Offer Wearable Charms"
+description: "Six Japanese shrines whose official pages list bracelet-style omamori: Omiwa, Isonokami, Kamigamo, Akagi, Asagaya Shinmeigu and Koami. How to choose, wear and care for one, and what to do after a year."
 date: "2026-12-04"
 updated: "2027-01-01"
 category: "lucky-goods"
@@ -13,9 +13,9 @@ draft: false
 
 Hello, this is Sun-chan from Lucky Sun Shine ☀️
 
-Instead of keeping an omamori in a bag, some people prefer to wear it on the wrist every day. This guide covers **five shrines whose official pages list a bracelet-style charm**. Offering amounts (hatsuho-ryo) can change, so each entry notes what the official page said.
+Instead of keeping an omamori in a bag, some people prefer to wear it on the wrist every day. This guide covers **six shrines whose official pages list a bracelet-style charm**. Offering amounts (hatsuho-ryo) can change, so each entry notes what the official page said.
 
-> Checked on December 4, 2026. Please confirm with each shrine before you go.
+> Checked on December 4, 2026 (Koami Shrine and Abe Monjuin: January 1, 2027). Please confirm with each shrine before you go.
 
 ## Quick comparison
 
@@ -26,6 +26,7 @@ Instead of keeping an omamori in a bag, some people prefer to wear it on the wri
 | [Kamigamo Shrine](#kamigamo) | Kyoto | Afuhi Mamori | ¥2,000 per color |
 | [Akagi Shrine](#akagi) | Tokyo (Kagurazaka) | Mizuhiki bracelet (12 kinds) | ¥1,000 each |
 | [Asagaya Shinmeigu](#asagaya) | Tokyo (Suginami) | Kanmusubi lace bracelet | No amount in the page text |
+| [Koami Shrine](#koami) | Tokyo (Nihonbashi) | Bracelet charms (crystal with dragon pattern, yellow tiger's eye, Four Gods, red agate and more) | No amount in the official list (varies by stone) |
 
 ## What a shrine bracelet is
 
@@ -82,9 +83,27 @@ Kinds include Tsukuyomi, Tsukuyomi (new), Rainbow Torii and Susanoo. The shrine 
 
 - <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Kanmusubi (official, Japanese)</a>
 
+## <span id="koami"></span>Koami Shrine (Tokyo, Nihonbashi)｜Bracelet charms
+
+Koami Shrine in Nihonbashi-Koamicho is known for "strong luck and protection." Its official list of offerings (PDF) shows **four bracelet charms with photos**:
+
+- Crystal with a dragon pattern (12 mm)
+- Yellow tiger's eye (10 mm)
+- Four Gods (8 mm)
+- Red agate (8 mm)
+
+The list says there are other kinds too, so **other kinds and their offering amounts are confirmed at the amulet office**.
+
+**Offering**: the official list only says the amount differs by stone and gives no figures. We therefore do not list a price.
+
+**Note**: the file name of this list carries a date of December 2024, and the official site also has a notice about revised offering amounts for some charms. Please confirm the latest kinds and amounts at the shrine.
+
+- <a href="https://www.koamijinja.or.jp/pdf/koamijinjya_ItemOfBlessing.pdf" rel="noopener" target="_blank">Offerings list (official PDF, Japanese and English)</a>
+- <a href="/en/blog/koami-shrine/" target="_blank">Koami Shrine visiting guide (our article)</a>
+
 ## <span id="abemonjuin"></span>[New Year only] Abe Monjuin (Nara)｜Kaiun Red Juzu
 
-The five places above are shrines. As a bonus, here is **a New Year commemorative gift from a temple**.
+The six places above are shrines. As a bonus, here is **a New Year commemorative gift from a temple**.
 
 Abe Monjuin in Sakurai, Nara, is known as one of Japan's three great Monju (Manjushri) temples. According to its official "2027 New Year visit" notice, the commemorative gift for people who visit the main hall is a special **"Kaiun Red Juzu"** (lucky red prayer beads) this New Year.
 
@@ -152,10 +171,10 @@ It is generally considered fine. See <a href="/en/blog/omamori-guide/" target="_
 ## Summary
 
 - Shrine bracelets are **charms offered by shrines**.
-- This guide covers **five shrines** confirmed on official pages.
+- This guide covers **six shrines** confirmed on official pages.
 - Amounts change, so **check the official page first**.
 - Return the charm to the shrine after about a year.
 
 May you find the right one. May your days be bright as the sun ☀️
 
-Official pages: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Asagaya Shinmeigu</a>
+Official pages: <a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">Omiwa</a>, <a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">Isonokami</a>, <a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">Kamigamo</a>, <a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">Akagi</a>, <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">Asagaya Shinmeigu</a>, <a href="https://www.koamijinja.or.jp/pdf/koamijinjya_ItemOfBlessing.pdf" rel="noopener" target="_blank">Koami Shrine</a>

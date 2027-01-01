@@ -1,6 +1,6 @@
 ---
-title: "神社的手環型御守推薦5選｜腕輪守・神結等可授與的神社與選法、配戴方式"
-description: "整理官方頁面可確認的5間神社的手環型御守：大神神社、石上神宮、上賀茂神社、赤城神社、阿佐谷神明宮。選法、配戴方式、保養與一年後的處理一次看。"
+title: "神社的手環型御守推薦6選｜腕輪守・神結等可授與的神社與選法、配戴方式"
+description: "整理官方頁面可確認的6間神社的手環型御守：大神神社、石上神宮、上賀茂神社、赤城神社、阿佐谷神明宮、小網神社。選法、配戴方式、保養與一年後的處理一次看。"
 date: "2026-12-04"
 updated: "2027-01-01"
 category: "lucky-goods"
@@ -13,9 +13,9 @@ draft: false
 
 大家好，我是 Lucky Sun Shine 的太陽醬☀️
 
-與其把御守放在包包裡，不如**戴在手腕上，每天一起度過**。這篇整理了**官方頁面可確認有手環型御守的5間神社**。初穗料（領受御守時奉納的金額）可能調整，因此每項都註明官方頁面的內容。
+與其把御守放在包包裡，不如**戴在手腕上，每天一起度過**。這篇整理了**官方頁面可確認有手環型御守的6間神社**。初穗料（領受御守時奉納的金額）可能調整，因此每項都註明官方頁面的內容。
 
-> 確認日期：2026年12月4日。出發前請再次確認各神社的官方資訊。
+> 確認日期：2026年12月4日（小網神社與安倍文殊院為2027年1月1日）。出發前請再次確認各神社的官方資訊。
 
 ## 一覽表
 
@@ -26,6 +26,7 @@ draft: false
 | [上賀茂神社](#kamigamo) | 京都 | あふひまもり | 各色2,000日圓 |
 | [赤城神社](#akagi) | 東京・神樂坂 | 水引手環（共12種） | 各1,000日圓 |
 | [阿佐谷神明宮](#asagaya) | 東京・杉並 | 神結（神むすび） | 官方本文未記載金額 |
+| [小網神社](#koami) | 東京・日本橋 | 腕輪守（龍紋水晶・黃虎眼石・四神・紅瑪瑙等） | 官方清單未記載金額（依石材而異） |
 
 ## 神社的手環是什麼
 
@@ -82,9 +83,27 @@ draft: false
 
 - <a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">神結（官方・日文）</a>
 
+## <span id="koami"></span>小網神社（東京・日本橋）｜腕輪守
+
+以「強運厄除」聞名、位於日本橋小網町的神社。官方的授與品清單（PDF）中，附照片列出了**4種腕輪守**：
+
+- 龍紋水晶（12mm）
+- 黃虎眼石（10mm）
+- 四神（8mm）
+- 紅瑪瑙（8mm）
+
+清單上寫著「另有其他種類」，**其他種類與初穗料需在授與所確認**。
+
+**初穗料**：官方清單只寫「初穗料依石材而異」，沒有記載金額。因此本文不列出金額。
+
+**注意**：這份清單的檔名日期為2024年12月，官方網站也有部分御守調整初穗料的公告。最新的種類與金額，請在授與所確認。
+
+- <a href="https://www.koamijinja.or.jp/pdf/koamijinjya_ItemOfBlessing.pdf" rel="noopener" target="_blank">授與品清單（官方PDF）</a>
+- <a href="/zh-tw/blog/koami-shrine/" target="_blank">小網神社參拜指南（本站文章）</a>
+
 ## <span id="abemonjuin"></span>【新年限定】安倍文殊院（奈良）｜開運赤色念珠
 
-以上5處都是神社的授與品，這裡另外介紹**寺院的新年限定參拜紀念品**。
+以上6處都是神社的授與品，這裡另外介紹**寺院的新年限定參拜紀念品**。
 
 奈良縣櫻井市的安倍文殊院，是日本三文殊之一。依官方網站「2027年初詣」的公告，今年新年贈送給參拜本堂者的參拜紀念品，特別是**「開運赤色念珠」**。
 
@@ -150,10 +169,10 @@ draft: false
 ## 總結
 
 - 神社的手環是**神社授與的御守**。
-- 本文介紹官方頁面可確認的**5間神社**。
+- 本文介紹官方頁面可確認的**6間神社**。
 - 初穗料會變動，**出發前請看官方資訊**。
 - 一年左右歸還給授與的神社。
 
 希望你找到喜歡的那一條。願你的每一天都像太陽般明亮☀️
 
-官方頁面：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐谷神明宮</a>
+官方頁面：<a href="https://oomiwa.or.jp/juyohin/pickup/" rel="noopener" target="_blank">大神神社</a>、<a href="http://www.isonokami.jp/sanpai/d3.html" rel="noopener" target="_blank">石上神宮</a>、<a href="https://www.kamigamojinja.jp/sanpai/juyohin/" rel="noopener" target="_blank">上賀茂神社</a>、<a href="https://www.akagi-jinja.jp/amulet/" rel="noopener" target="_blank">赤城神社</a>、<a href="https://shinmeiguu.com/kanmusubi/" rel="noopener" target="_blank">阿佐谷神明宮</a>、<a href="https://www.koamijinja.or.jp/pdf/koamijinjya_ItemOfBlessing.pdf" rel="noopener" target="_blank">小網神社</a>
